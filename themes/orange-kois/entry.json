@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Orange Kois",
+  "repo": "nabielyr/orange-kois",
+  "commit": "5b0c19a184b5c301fd15df13ef5d0e251dd6c37e",
+  "author": "nabielyr",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "Orange Kois: a pixel-art koi pond theme for the Code tab of the Claude desktop app",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "orange-kois",
+      "path": "themes/orange-kois",
+      "themes": [
+        {
+          "id": "orange-kois",
+          "title": "Orange Kois",
+          "window": "dark",
+          "preview": "previews/orange-kois.webp",
+          "video": "previews/orange-kois.mp4"
+        }
+      ]
+    }
+  ]
+}

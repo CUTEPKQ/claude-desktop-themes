@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Hive Night",
+  "repo": "Errr0rr404/hive-night",
+  "commit": "b53300d4186908ffb82fd3d05db39aafc78d2618",
+  "author": "Errr0rr404",
+  "license": "MIT",
+  "status": "pending",
+  "reviewed": "2026-11-16",
+  "summary": "A free hexagon backdrop theme for the Claude desktop app",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "hive-night",
+      "themes": [
+        {
+          "id": "hive-night",
+          "title": "Hive Night",
+          "window": "dark",
+          "preview": "previews/hive-night.webp",
+          "video": "previews/hive-night.mp4"
+        }
+      ]
+    }
+  ]
+}

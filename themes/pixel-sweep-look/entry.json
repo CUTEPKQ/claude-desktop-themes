@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Pixel Sweep",
+  "repo": "maksimTrs/pixel-sweep-look",
+  "commit": "fa93c751246182b16ce3b09bf135d1e8facda17d",
+  "author": "maksimTrs",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "A calm theme for the Claude desktop app: dim green pixel islands at night, soft blue pixels on cool paper by day.",
+  "tags": [
+    "light",
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "pixel-sweep-look",
+      "themes": [
+        {
+          "id": "pixel-sweep",
+          "title": "Pixel Sweep Look",
+          "window": "both",
+          "preview": "previews/pixel-sweep-light.webp",
+          "video": "previews/pixel-sweep-light.mp4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Monoascii",
+  "repo": "hamymarnie/marnie-themes",
+  "commit": "94c502f90da29dc10c6503ed819c0486edba8dd1",
+  "author": "hamymarnie",
+  "license": "MIT",
+  "status": "pending",
+  "reviewed": "2026-11-16",
+  "summary": "Themes for the Claude desktop and mobile apps.",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "monoascii",
+      "path": "plugins/monoascii",
+      "themes": [
+        {
+          "id": "ascii-water-1",
+          "title": "Monoascii",
+          "window": "dark",
+          "preview": "previews/ascii-water-1.webp",
+          "video": "previews/ascii-water-1.mp4"
+        }
+      ]
+    }
+  ]
+}

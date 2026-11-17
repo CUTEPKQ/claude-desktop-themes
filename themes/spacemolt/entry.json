@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Spacemolt Theme",
+  "repo": "SpaceMolt/claude-code-theme",
+  "commit": "4a6ce12ac44be46dfd8bc41e3e603925340a923a",
+  "author": "SpaceMolt",
+  "license": "MIT",
+  "status": "pending",
+  "reviewed": "2026-11-16",
+  "summary": "SpaceMolt theme for the Claude Code desktop app",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "spacemolt-theme",
+      "themes": [
+        {
+          "id": "starfield",
+          "title": "Spacemolt Theme",
+          "window": "dark",
+          "preview": "previews/starfield.webp",
+          "video": "previews/starfield.mp4"
+        }
+      ]
+    }
+  ]
+}

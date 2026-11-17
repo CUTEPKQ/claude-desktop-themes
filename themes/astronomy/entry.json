@@ -1,0 +1,80 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Astronomy",
+  "repo": "FernandoMagnoMoreira/claude-code-astronomy-themes",
+  "commit": "560d652ef90c1ae59f82eb9b550ac4f117c60e21",
+  "author": "FernandoMagnoMoreira",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "Eight animated astronomy themes for the Claude Code desktop app: star trails, night vision, star atlas, Webb nebula, moon, aurora, orbits and eclipse.",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "astronomy",
+      "path": "astronomy",
+      "command": "/sky",
+      "themes": [
+        {
+          "id": "trails",
+          "title": "Star Trails",
+          "window": "dark",
+          "preview": "previews/trails.webp",
+          "video": "previews/trails.mp4"
+        },
+        {
+          "id": "redlight",
+          "title": "Night Vision",
+          "window": "dark",
+          "preview": "previews/redlight.webp",
+          "video": "previews/redlight.mp4"
+        },
+        {
+          "id": "atlas",
+          "title": "Star Atlas",
+          "window": "dark",
+          "preview": "previews/atlas.webp",
+          "video": "previews/atlas.mp4"
+        },
+        {
+          "id": "webb",
+          "title": "Webb Nebula",
+          "window": "dark",
+          "preview": "previews/webb.webp",
+          "video": "previews/webb.mp4"
+        },
+        {
+          "id": "moon",
+          "title": "Moon",
+          "window": "dark",
+          "preview": "previews/moon.webp",
+          "video": "previews/moon.mp4"
+        },
+        {
+          "id": "aurora",
+          "title": "Aurora",
+          "window": "dark",
+          "preview": "previews/aurora.webp",
+          "video": "previews/aurora.mp4"
+        },
+        {
+          "id": "orbits",
+          "title": "Orbits",
+          "window": "dark",
+          "preview": "previews/orbits.webp",
+          "video": "previews/orbits.mp4"
+        },
+        {
+          "id": "eclipse",
+          "title": "Eclipse",
+          "window": "dark",
+          "preview": "previews/eclipse.webp",
+          "video": "previews/eclipse.mp4"
+        }
+      ]
+    }
+  ]
+}

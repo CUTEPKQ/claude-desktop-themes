@@ -1,0 +1,1392 @@
+{
+  "name": "desktop-themes-gallery",
+  "description": "Reviewed theme mods for the Code tab of the Claude desktop app, each pinned to the commit that was reviewed.",
+  "owner": {
+    "name": "CUTEPKQ",
+    "url": "https://github.com/CUTEPKQ"
+  },
+  "plugins": [
+    {
+      "name": "ashen-ruins",
+      "description": "Ashen Ruins: an animated low-poly theme mod for the Claude Code desktop app",
+      "source": {
+        "source": "github",
+        "repo": "lincleejun/ashen-ruins",
+        "sha": "86505289c7f4e40bb0c2b5fad083462a10f6c424"
+      },
+      "homepage": "https://github.com/lincleejun/ashen-ruins"
+    },
+    {
+      "name": "astroduck",
+      "description": "A black theme for the Claude desktop app with an animated pixel sky: planets, galaxies, black holes and astroducks",
+      "source": {
+        "source": "github",
+        "repo": "AyushChaurasia18/astroduck",
+        "sha": "56615d6adf30f25af0ac7aa185ceb96abdbeedaa"
+      },
+      "homepage": "https://github.com/AyushChaurasia18/astroduck"
+    },
+    {
+      "name": "astronomy",
+      "description": "Eight animated astronomy themes for the Claude Code desktop app: star trails, night vision, star atlas, Webb nebula, moon, aurora, orbits and eclipse.",
+      "source": {
+        "source": "git-subdir",
+        "url": "FernandoMagnoMoreira/claude-code-astronomy-themes",
+        "path": "astronomy",
+        "sha": "560d652ef90c1ae59f82eb9b550ac4f117c60e21"
+      },
+      "homepage": "https://github.com/FernandoMagnoMoreira/claude-code-astronomy-themes"
+    },
+    {
+      "name": "black-hole",
+      "description": "A black hole with a glowing accretion disk behind the chat.",
+      "source": {
+        "source": "github",
+        "repo": "kimjione1206/black-hole-theme",
+        "sha": "8e8bae62bfb9bf1a9a2b20f7b14b71f803eb4851"
+      },
+      "homepage": "https://github.com/kimjione1206/black-hole-theme"
+    },
+    {
+      "name": "brie-mine",
+      "description": "A buttery cheese-and-pink theme for the Claude desktop and mobile apps",
+      "source": {
+        "source": "github",
+        "repo": "JStanoeva/brie-mine",
+        "sha": "30aba6ca6e1956381e4dad90ae0bd45bb9f0a052"
+      },
+      "homepage": "https://github.com/JStanoeva/brie-mine"
+    },
+    {
+      "name": "cielo-estrellado",
+      "description": "Night-blue theme for the Claude Code desktop app with a starry sky backdrop drawn as pure vectors",
+      "source": {
+        "source": "github",
+        "repo": "joselito404/cielo-estrellado",
+        "sha": "a15d512414fd48cd6722be91d4a4e8ebd8c924de"
+      },
+      "homepage": "https://github.com/joselito404/cielo-estrellado"
+    },
+    {
+      "name": "code-and-cosmos",
+      "description": "Animated code rain and black hole themes for the Claude Code desktop app, plus the app's hidden limits for animated scenes.",
+      "source": {
+        "source": "github",
+        "repo": "sobrien032/code-and-cosmos",
+        "sha": "fe10a5d00d48aea92d9454cdb5cabe6bfb605cac"
+      },
+      "homepage": "https://github.com/sobrien032/code-and-cosmos"
+    },
+    {
+      "name": "cyberpunk-themes",
+      "description": "Claude Code themes: 7 animated pixel-art cyberpunk themes for the Claude Code desktop app. Install once, switch with /neon.",
+      "source": {
+        "source": "git-subdir",
+        "url": "nocashflow/claude-cyberpunk-themes",
+        "path": "plugins/cyberpunk-themes",
+        "sha": "97d567bc858780ebd926a5fd3553d86d57fff780"
+      },
+      "homepage": "https://github.com/nocashflow/claude-cyberpunk-themes"
+    },
+    {
+      "name": "deep-sea",
+      "description": "Animated deep-sea theme for the Claude desktop app: dot-matrix sea animals in shades of blue on black.",
+      "source": {
+        "source": "github",
+        "repo": "breyr/claude-deep-sea-theme",
+        "sha": "c9859f1b2da5b7d7dc9ae2baed7ff17d6586a1c4"
+      },
+      "homepage": "https://github.com/breyr/claude-deep-sea-theme"
+    },
+    {
+      "name": "desktop-backdrops",
+      "description": "Animated backdrops for the Claude desktop app (Code tab), plus a skill that designs new ones from your reference images. Unofficial.",
+      "source": {
+        "source": "github",
+        "repo": "leifshen/claude-desktop-backdrops",
+        "sha": "a7632fee7af4dce1b1db43f790137e47ed03d239"
+      },
+      "homepage": "https://github.com/leifshen/claude-desktop-backdrops"
+    },
+    {
+      "name": "dunes-lite",
+      "description": "A still, dithered desert night.",
+      "source": {
+        "source": "git-subdir",
+        "url": "anaCS-26/claude-themes",
+        "path": "dunes-lite",
+        "sha": "b726fe3376d78d28a403c58aeb5d38a81eb4a2a4"
+      },
+      "homepage": "https://github.com/anaCS-26/claude-themes"
+    },
+    {
+      "name": "dungeon-crypt",
+      "description": "A pixel-art dungeon crypt skin for the Claude desktop and mobile apps",
+      "source": {
+        "source": "github",
+        "repo": "danieljan-design/dungeon-crypt",
+        "sha": "e5c88bc4d98622d43212a79619d48c3346a57cf6"
+      },
+      "homepage": "https://github.com/danieljan-design/dungeon-crypt"
+    },
+    {
+      "name": "end-portal",
+      "description": "Square stars drift up through layers of black, after the End Portal in Minecraft.",
+      "source": {
+        "source": "github",
+        "repo": "A-z-i-z-z/end-portal-claude-theme",
+        "sha": "0850430ad1d7a68ae4ce7a85ff1f9b260d0ca033"
+      },
+      "homepage": "https://github.com/A-z-i-z-z/end-portal-claude-theme"
+    },
+    {
+      "name": "galaxy",
+      "description": "Galaxy: a deep-space theme for the Claude desktop app with a twinkling starfield",
+      "source": {
+        "source": "github",
+        "repo": "AbdullahElTiby/claude-galaxy-theme",
+        "sha": "d0664964b9952901a4903f24d98c722d8fdc6e6e"
+      },
+      "homepage": "https://github.com/AbdullahElTiby/claude-galaxy-theme"
+    },
+    {
+      "name": "horizon",
+      "description": "A dithered planet-limb backdrop for Claude Code Desktop, lit for the time of day",
+      "source": {
+        "source": "github",
+        "repo": "Haworthiasa/horizon-claude",
+        "sha": "1d1f5be9f7143c3b0f5df93f8e72dea1d265d5f5"
+      },
+      "homepage": "https://github.com/Haworthiasa/horizon-claude"
+    },
+    {
+      "name": "hud-cyberpunk",
+      "description": "Seven animated cyberpunk HUD themes for the Claude Code desktop app, built as mods.",
+      "source": {
+        "source": "git-subdir",
+        "url": "FernandoMagnoMoreira/claude-code-cyberpunk-hud",
+        "path": "hud-cyberpunk",
+        "sha": "0a9a02cbb6f32724915e1e8511cd65c239508ed0"
+      },
+      "homepage": "https://github.com/FernandoMagnoMoreira/claude-code-cyberpunk-hud"
+    },
+    {
+      "name": "koi-backdrop",
+      "description": "A calm ASCII Koi pond behind your conversations in the Claude desktop app.",
+      "source": {
+        "source": "github",
+        "repo": "pursurer/claude-koi-backdrop",
+        "sha": "dcab36bcafa894421436bd8b16c31d88c17ef407"
+      },
+      "homepage": "https://github.com/pursurer/claude-koi-backdrop"
+    },
+    {
+      "name": "lich-king",
+      "description": "Unofficial Wrath of the Lich King theme for Claude Code: Frostmourne-ice palette and an animated Icecrown night backdrop",
+      "source": {
+        "source": "github",
+        "repo": "snerror/lich-king-theme",
+        "sha": "1258fc9cc835f85c7258047897d25dc08251af39"
+      },
+      "homepage": "https://github.com/snerror/lich-king-theme"
+    },
+    {
+      "name": "look-absent-contrast-rainglow",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-absent-contrast-rainglow",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-absent-light-rainglow",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-absent-light-rainglow",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-amber-crt",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-amber-crt",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-andromeda",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-andromeda",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-atom-one-light",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-atom-one-light",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-august-arstotzka",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-august-arstotzka",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-ayu-light",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-ayu-light",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-ayu-mirage",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-ayu-mirage",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-bear-theme",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-bear-theme",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-black",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-black",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-cobalt-next",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-cobalt-next",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-cobalt2",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-cobalt2",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-code-blue",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-code-blue",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-codestackr-theme",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-codestackr-theme",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-darcula",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-darcula",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-dark-low-contrast",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-dark-low-contrast",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-deep-sea",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-deep-sea",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-dracula",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-dracula",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-electron",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-electron",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-everforest",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-everforest",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-everforest-light",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-everforest-light",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-field-lights",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-field-lights",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-firefly-pro",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-firefly-pro",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-firefox-dark",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-firefox-dark",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-firefox-light",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-firefox-light",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-frappe",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-frappe",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-github-dark",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-github-dark",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-github-light",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-github-light",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-gitpod-dark",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-gitpod-dark",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-gitpod-light",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-gitpod-light",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-gruvbox",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-gruvbox",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-gruvbox-light",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-gruvbox-light",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-hack-the-box",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-hack-the-box",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-halcyon",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-halcyon",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-horizon",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-horizon",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-horizon-bright",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-horizon-bright",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-jellyfish",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-jellyfish",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-kanagawa",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-kanagawa",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-latte",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-latte",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-lunar-pink",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-lunar-pink",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-macchiato",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-macchiato",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-macos-modern-dark-ventura-xcode-civic",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-macos-modern-dark-ventura-xcode-civic",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-macos-modern-light-ventura-xcode",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-macos-modern-light-ventura-xcode",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-material-ocean",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-material-ocean",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-matrix",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-matrix",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-mayukai-mirage",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-mayukai-mirage",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-min-dark",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-min-dark",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-min-light",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-min-light",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-mint-chocolate",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-mint-chocolate",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-mocha",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-mocha",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-monokai",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-monokai",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-monokai-vibrant",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-monokai-vibrant",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-narutodark",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-narutodark",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-netbeans-light-theme",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-netbeans-light-theme",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-night-owl",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-night-owl",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-night-pink",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-night-pink",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-nightfox",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-nightfox",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-noctis",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-noctis",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-noctis-lux",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-noctis-lux",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-nord",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-nord",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-nord-snow",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-nord-snow",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-one-dark",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-one-dark",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-one-monokai",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-one-monokai",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-oxocarbon",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-oxocarbon",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-palenight-theme",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-palenight-theme",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-paper",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-paper",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-pink-cat-boo",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-pink-cat-boo",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-pitch-black",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-pitch-black",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-plastic",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-plastic",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-poimandres",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-poimandres",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-pop-n-lock-theme-by-luxcium",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-pop-n-lock-theme-by-luxcium",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-pycharm-original-theme",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-pycharm-original-theme",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-quiet-light-for-vsc",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-quiet-light-for-vsc",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-radical",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-radical",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-rose-pine",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-rose-pine",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-rose-pine-dawn",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-rose-pine-dawn",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-sakura",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-sakura",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-slack-theme-aubergine",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-slack-theme-aubergine",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-slack-theme-aubergine-felipe-mendes",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-slack-theme-aubergine-felipe-mendes",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-snazzy-light",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-snazzy-light",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-snazzy-operator",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-snazzy-operator",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-solarized-dark",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-solarized-dark",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-solarized-light",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-solarized-light",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-synthwave",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-synthwave",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-tokyo-night",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-tokyo-night",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-tokyo-night-storm",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-tokyo-night-storm",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-ui-one-dark",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-ui-one-dark",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-ui-one-light",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-ui-one-light",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-vim-dark-medium",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-vim-dark-medium",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-vim-light-medium",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-vim-light-medium",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-vue-theme",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-vue-theme",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-winter-is-coming-dark-blue",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-winter-is-coming-dark-blue",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-winter-is-coming-light",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-winter-is-coming-light",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-xcode-classic-dark",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-xcode-classic-dark",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "look-zenburn",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/look-zenburn",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "neon-city",
+      "description": "Neon City: a cyberpunk theme for Claude (desktop & mobile) with an animated rain backdrop",
+      "source": {
+        "source": "github",
+        "repo": "FlorentGru/neon-city",
+        "sha": "c63b941c974801af5ce7946ceb7ee43f83d64a47"
+      },
+      "homepage": "https://github.com/FlorentGru/neon-city"
+    },
+    {
+      "name": "netrunner",
+      "description": "Seven animated cyberpunk HUD themes for the Claude Code desktop app, built as mods.",
+      "source": {
+        "source": "git-subdir",
+        "url": "FernandoMagnoMoreira/claude-code-cyberpunk-hud",
+        "path": "netrunner",
+        "sha": "0a9a02cbb6f32724915e1e8511cd65c239508ed0"
+      },
+      "homepage": "https://github.com/FernandoMagnoMoreira/claude-code-cyberpunk-hud"
+    },
+    {
+      "name": "night-meadow",
+      "description": "A pixel-art night meadow behind the chat: twinkling stars, fireflies and the odd shooting star.",
+      "source": {
+        "source": "github",
+        "repo": "zxmio/ClaudeTheme-Night-Meadow",
+        "sha": "53d603edf2202d65d0980dc662b79ed59c58c4aa"
+      },
+      "homepage": "https://github.com/zxmio/ClaudeTheme-Night-Meadow"
+    },
+    {
+      "name": "orange-kois",
+      "description": "Orange Kois: a pixel-art koi pond theme for the Code tab of the Claude desktop app",
+      "source": {
+        "source": "git-subdir",
+        "url": "nabielyr/orange-kois",
+        "path": "themes/orange-kois",
+        "sha": "5b0c19a184b5c301fd15df13ef5d0e251dd6c37e"
+      },
+      "homepage": "https://github.com/nabielyr/orange-kois"
+    },
+    {
+      "name": "pamukkale",
+      "description": "The white travertine terraces of Pamukkale, by day in light windows and under the moon in dark ones.",
+      "source": {
+        "source": "github",
+        "repo": "afsozer/pamukkale-tema",
+        "sha": "33b9ad24c02f8742a08048ad931d63ce6ef26a6d"
+      },
+      "homepage": "https://github.com/afsozer/pamukkale-tema"
+    },
+    {
+      "name": "penumbra-light",
+      "description": "The Penumbra Light palette for the Claude desktop app.",
+      "source": {
+        "source": "github",
+        "repo": "choyongjoon/claude-penumbra-light",
+        "sha": "b74d2abacacda0c76ba64b834074449ad552a109"
+      },
+      "homepage": "https://github.com/choyongjoon/claude-penumbra-light"
+    },
+    {
+      "name": "pink-white",
+      "description": "A soft pink look for the Claude desktop app: a drifting pink wash behind the window and frosted white panels (Claude Code mod).",
+      "source": {
+        "source": "github",
+        "repo": "SamDScaread/claude-pink-white",
+        "sha": "1c21a2d0752b007b3a8d6004b77d38dc7a6d35cc"
+      },
+      "homepage": "https://github.com/SamDScaread/claude-pink-white"
+    },
+    {
+      "name": "pixel-sweep-look",
+      "description": "A calm theme for the Claude desktop app: dim green pixel islands at night, soft blue pixels on cool paper by day.",
+      "source": {
+        "source": "github",
+        "repo": "maksimTrs/pixel-sweep-look",
+        "sha": "fa93c751246182b16ce3b09bf135d1e8facda17d"
+      },
+      "homepage": "https://github.com/maksimTrs/pixel-sweep-look"
+    },
+    {
+      "name": "project-scener",
+      "description": "Give every project its own look in the Claude desktop and mobile apps: a moving backdrop with matching colors. A Claude Code plugin.",
+      "source": {
+        "source": "github",
+        "repo": "alihaluk/project-scener",
+        "sha": "32d5bdfa67a10df69bda6d155028c0451a56c6ce"
+      },
+      "homepage": "https://github.com/alihaluk/project-scener"
+    },
+    {
+      "name": "quiet-sky",
+      "description": "A deep-space backdrop for the Claude desktop app: stars, idling ASCII planets and roaming asteroids behind the chat.",
+      "source": {
+        "source": "github",
+        "repo": "AddDamm86/quiet-sky",
+        "sha": "08fe01319df86d1a324586aa4aae9b719bb37204"
+      },
+      "homepage": "https://github.com/AddDamm86/quiet-sky"
+    },
+    {
+      "name": "stardust-tank",
+      "description": "A dark ASCII theme for the Claude desktop app: a tank of drifting stardust with ASCII goldfish.",
+      "source": {
+        "source": "github",
+        "repo": "kurpsaki/stardust-tank",
+        "sha": "e85bae0258647c70675511ead698f6f3b6b25a47"
+      },
+      "homepage": "https://github.com/kurpsaki/stardust-tank"
+    },
+    {
+      "name": "sunny-day-mascot",
+      "description": "A sunny-day animated theme for the Claude desktop app, with the orange mascot playing outside",
+      "source": {
+        "source": "github",
+        "repo": "richyuen/sunny-day-mascot",
+        "sha": "7685516332e4cc1128e0435843e3c4ed941e1972"
+      },
+      "homepage": "https://github.com/richyuen/sunny-day-mascot"
+    },
+    {
+      "name": "synthwave84",
+      "description": "SynthWave '84 theme for Claude Desktop: the neon colors of the theme by Robb Owen, over an animated retro grid at sunset.",
+      "source": {
+        "source": "github",
+        "repo": "stillgbx/synthwave-claude",
+        "sha": "f8178cb45876c1b9dd9ebb196072ffc6dbaee759"
+      },
+      "homepage": "https://github.com/stillgbx/synthwave-claude"
+    },
+    {
+      "name": "wardrobe",
+      "description": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+      "source": {
+        "source": "git-subdir",
+        "url": "briannaworkman/looks",
+        "path": "plugins/wardrobe",
+        "sha": "19059dff6c09f68082cfda37ba1930b51f876bb0"
+      },
+      "homepage": "https://github.com/briannaworkman/looks"
+    },
+    {
+      "name": "zifiri",
+      "description": "A true-black theme: pitch-black surfaces and dimmed borders, no backdrop scene.",
+      "source": {
+        "source": "github",
+        "repo": "afsozer/zifiri-tema",
+        "sha": "b8a15cfcbd4eb080d8812ffd1c56c346288ec645"
+      },
+      "homepage": "https://github.com/afsozer/zifiri-tema"
+    }
+  ]
+}

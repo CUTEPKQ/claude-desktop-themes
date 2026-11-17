@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Koi Pond",
+  "repo": "pursurer/claude-koi-backdrop",
+  "commit": "dcab36bcafa894421436bd8b16c31d88c17ef407",
+  "author": "pursurer",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "A calm ASCII Koi pond behind your conversations in the Claude desktop app.",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "koi-backdrop",
+      "themes": [
+        {
+          "id": "koi",
+          "title": "Koi Backdrop",
+          "window": "dark",
+          "preview": "previews/koi.webp",
+          "video": "previews/koi.mp4"
+        }
+      ]
+    }
+  ]
+}

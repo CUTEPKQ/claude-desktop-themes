@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Astroduck",
+  "repo": "AyushChaurasia18/astroduck",
+  "commit": "56615d6adf30f25af0ac7aa185ceb96abdbeedaa",
+  "author": "AyushChaurasia18",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "A black theme for the Claude desktop app with an animated pixel sky: planets, galaxies, black holes and astroducks",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "astroduck",
+      "themes": [
+        {
+          "id": "astroduck-normal-animated",
+          "title": "Astroduck",
+          "window": "dark",
+          "preview": "previews/astroduck-normal-animated.webp",
+          "video": "previews/astroduck-normal-animated.mp4"
+        }
+      ]
+    }
+  ]
+}

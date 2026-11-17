@@ -1,0 +1,36 @@
+Validating plugin manifest: /Users/fyx/Workspace/claude-desktop-themes/research/clones/hamzafer__claude-code-mods/mods/next-steps/.claude-plugin/plugin.json
+
+  ❯ types ./types/index.d.ts declares on $: nothing (no EngineInterface member)
+  ❯ types ./types/index.d.ts declares state: next-steps.steps, next-steps.active
+
+Validating hooks: /Users/fyx/Workspace/claude-desktop-themes/research/clones/hamzafer__claude-code-mods/mods/next-steps/hooks/hooks.json
+
+⚠ Found 1 warning:
+
+  ❯ modules../register.tsx: on ui.render{component=AbovePromptList}: no component is named AbovePromptList, so it never runs
+
+  ❯ ./register.tsx hooks: prompt.submit, turn.start, turn.complete, prompt.edit, ui.render{component=AbovePrompt}, ui.render{component=AbovePromptList}
+  ❯ ./register.tsx gating hook without .catch: prompt.submit
+  ❯ ./register.tsx calls: $.agent.list (via suggest), $.env.get (via readBandOrder), $.fs.exists (via readBandOrder), $.fs.read (via readBandOrder), $.model.complete (via suggest), $.session.messages (via suggest), $.state.get, $.state.set, $.ui.resolve
+  ❯ ./register.tsx env writes: nothing
+  ❯ ./register.tsx env reads: CLAUDE_CONFIG_DIR, HOME
+  ❯ ./register.tsx state writes: next-steps.active, next-steps.steps
+  ❯ ./register.tsx state reads: next-steps.active, next-steps.steps
+
+Plugin directory checks for /Users/fyx/Workspace/claude-desktop-themes/research/clones/hamzafer__claude-code-mods/mods/next-steps. The plugin directory is the catalog that plugins are submitted to; this is a subset of what it runs.
+
+⚠ Found 1 plugin directory warning:
+
+  ❯ .claude-plugin/plugin.json icon: No icon (ICON_MISSING). No icon found in the plugin. The validator looked for `icon` in plugin.json and for a file at .claude-plugin/icon.png or .svg, assets/icon.png or .svg, or a similar path.
+    Fix: Add a square PNG to the plugin folder at .claude-plugin/icon.png, or set `icon` in plugin.json to the path of a square PNG or JPEG in the plugin: 512 to 2048 px on each side, under 2 MB. SVG and WebP are not accepted. That file may become the listing icon only once: the first time the plugin is saved or submitted in the developer portal. Adding or changing it later does not change the icon.
+
+About these checks:
+
+  ❯ The repository root was taken to be /Users/fyx/Workspace/claude-desktop-themes/research/clones/hamzafer__claude-code-mods, the nearest parent folder with a .git folder or file. README.md and LICENSE were taken from it, because this plugin folder has none of its own. For a plugin submitted from a git repository, the repository root is the top folder of that repository, with only what is committed there, so check that the folder named above is that top folder.
+  ❯ hooks/hooks.json names a hooks module (a code file listed under `modules`). The plugin directory has rules of its own for such code, and these checks apply none of them, so passing here does not mean the directory accepts the plugin. The developer portal's own validation applies those rules.
+
+These plugin directory checks do not change the result below.
+
+The directory also runs a safety scan and a policy review that this command does not.
+
+✔ Validation passed with warnings

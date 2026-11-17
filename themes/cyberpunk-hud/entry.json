@@ -1,0 +1,79 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Cyberpunk HUD",
+  "repo": "FernandoMagnoMoreira/claude-code-cyberpunk-hud",
+  "commit": "0a9a02cbb6f32724915e1e8511cd65c239508ed0",
+  "author": "FernandoMagnoMoreira",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "Seven animated cyberpunk HUD themes for the Claude Code desktop app, built as mods.",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "hud-cyberpunk",
+      "path": "hud-cyberpunk",
+      "command": "/hud",
+      "themes": [
+        {
+          "id": "journal",
+          "title": "Mission Journal",
+          "window": "dark",
+          "preview": "previews/journal.webp",
+          "video": "previews/journal.mp4"
+        },
+        {
+          "id": "map",
+          "title": "City Map",
+          "window": "dark",
+          "preview": "previews/map.webp",
+          "video": "previews/map.mp4"
+        },
+        {
+          "id": "rift",
+          "title": "Red Rift",
+          "window": "dark",
+          "preview": "previews/rift.webp",
+          "video": "previews/rift.mp4"
+        },
+        {
+          "id": "clinic",
+          "title": "Chrome Clinic",
+          "window": "dark",
+          "preview": "previews/clinic.webp",
+          "video": "previews/clinic.mp4"
+        },
+        {
+          "id": "phosphor",
+          "title": "Phosphor",
+          "window": "dark",
+          "preview": "previews/phosphor.webp",
+          "video": "previews/phosphor.mp4"
+        },
+        {
+          "id": "hologram",
+          "title": "Corporate Hologram",
+          "window": "dark",
+          "preview": "previews/hologram.webp",
+          "video": "previews/hologram.mp4"
+        }
+      ]
+    },
+    {
+      "name": "netrunner",
+      "path": "netrunner",
+      "themes": [
+        {
+          "id": "netrunner",
+          "title": "Netrunner",
+          "window": "dark",
+          "preview": "previews/netrunner.webp",
+          "video": "previews/netrunner.mp4"
+        }
+      ]
+    }
+  ]
+}

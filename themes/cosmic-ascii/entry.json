@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Cosmic Ascii",
+  "repo": "Zer0codestuff/cosmic-ascii",
+  "commit": "af34429b173eeb22fa31d7178cc4a41bf408b55b",
+  "author": "Zer0codestuff",
+  "license": "MIT",
+  "status": "pending",
+  "reviewed": "2026-11-16",
+  "summary": "A pure black Claude Code theme with an animated ASCII solar system",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "cosmic-ascii",
+      "themes": [
+        {
+          "id": "solar-system",
+          "title": "Cosmic Ascii",
+          "window": "dark",
+          "preview": "previews/solar-system.webp",
+          "video": "previews/solar-system.mp4"
+        }
+      ]
+    }
+  ]
+}

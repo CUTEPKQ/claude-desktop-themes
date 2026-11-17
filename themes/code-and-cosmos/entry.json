@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Code and Cosmos",
+  "repo": "sobrien032/code-and-cosmos",
+  "commit": "fe10a5d00d48aea92d9454cdb5cabe6bfb605cac",
+  "author": "sobrien032",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "Animated code rain and black hole themes for the Claude Code desktop app, plus the app's hidden limits for animated scenes.",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "code-and-cosmos",
+      "themes": [
+        {
+          "id": "cc-code-rain",
+          "title": "Code And Cosmos",
+          "window": "dark",
+          "preview": "previews/cc-code-rain.webp",
+          "video": "previews/cc-code-rain.mp4"
+        }
+      ]
+    }
+  ]
+}

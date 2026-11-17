@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Penumbra Light",
+  "repo": "choyongjoon/claude-penumbra-light",
+  "commit": "b74d2abacacda0c76ba64b834074449ad552a109",
+  "author": "choyongjoon",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "The Penumbra Light palette for the Claude desktop app.",
+  "tags": [
+    "light",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "penumbra-light",
+      "themes": [
+        {
+          "id": "penumbra",
+          "title": "Penumbra Light",
+          "window": "light",
+          "preview": "previews/penumbra.webp",
+          "video": "previews/penumbra.mp4"
+        }
+      ]
+    }
+  ]
+}

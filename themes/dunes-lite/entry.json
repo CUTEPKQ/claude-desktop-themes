@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Dunes Lite",
+  "repo": "anaCS-26/claude-themes",
+  "commit": "b726fe3376d78d28a403c58aeb5d38a81eb4a2a4",
+  "author": "anaCS-26",
+  "license": "Apache-2.0",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "A still, dithered desert night.",
+  "tags": [
+    "dark",
+    "still"
+  ],
+  "plugins": [
+    {
+      "name": "dunes-lite",
+      "path": "dunes-lite",
+      "themes": [
+        {
+          "id": "dunes-lite-nocturne",
+          "title": "Dunes Lite",
+          "window": "dark",
+          "preview": "previews/dunes-lite-nocturne.webp",
+          "video": "previews/dunes-lite-nocturne.mp4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+repo	verdict	note
+briannaworkman/looks	pass	child_process only in scripts/ (dev tooling); 95 looks are color + gradient only
+kurpsaki/stardust-tank	pass	child_process only in tools/fish-video.mjs (dev tooling)
+nocashflow/claude-cyberpunk-themes	pass	child_process/network only in scripts/test.mjs and audit.mjs (dev tooling)
+leifshen/claude-desktop-backdrops	pass	$.fs.read reads only its own plugin folder ($.plugin.root/private)
+AddDamm86/quiet-sky	pass	prompt.submit only re-syncs the chosen theme; does not read the prompt
+btahir/tessera	exclude	plays sound by default ($.audio.play: chime after long turns, optional music bed)
+alihaluk/project-scener	pass	reads a per-project scene file from the project folder (opt-in config)
+ArtemKudriaC/kindling	exclude	reads Claude's reply text to spot "merged" (same as official theme-examples fireworks)
+hsu3046/aib-claude-themes	exclude	reads the Bash command of tool calls to spot a merge; GPL-3.0
+davidYichengWei/claude-maldives-theme	pass	$.agent.list to draw subagents as boats; reads no content
+lincleejun/ashen-ruins	pass	$.session.usage (context fill) drives the scene; reads no content
+mrandika/erid-dome-claude-theme	pass	$.session.usage drives the scene; fan-made (Project Hail Mary)
+timothyouu/claude-code-themes	pass	$.session.usage drives the scene
+UNKNOWNREM/chibi-theme-for-claude-code	pass	hooks read only event kinds and whether a tool failed; fan-made
+haozhanghz/tool-flow	pass	tool.call reads only the tool name and id; README installs by git clone into ~/.claude/skills, no marketplace line
+stillgbx/voxel-drift-claude	pass	turn.start/turn.complete only
+Ryukamy/ascii-sharks-theme	pass	turn.start only
+arasarkan/claude-xp-hills	pass	prompt.submit only re-applies the theme
+Mike-AIConsultant/ai-automation-society-plus-theme	exclude	reads TodoWrite / update_plan inputs (the task list) to fire confetti

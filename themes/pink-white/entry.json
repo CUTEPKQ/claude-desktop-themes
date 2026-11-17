@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Pink White",
+  "repo": "SamDScaread/claude-pink-white",
+  "commit": "1c21a2d0752b007b3a8d6004b77d38dc7a6d35cc",
+  "author": "SamDScaread",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "A soft pink look for the Claude desktop app: a drifting pink wash behind the window and frosted white panels (Claude Code mod).",
+  "tags": [
+    "light",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "pink-white",
+      "themes": [
+        {
+          "id": "pink-white-drift",
+          "title": "Pink White",
+          "window": "light",
+          "preview": "previews/pink-white-drift.webp",
+          "video": "previews/pink-white-drift.mp4"
+        }
+      ]
+    }
+  ]
+}

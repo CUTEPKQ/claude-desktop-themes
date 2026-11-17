@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Cozy Fireside",
+  "repo": "omerFarukKazar/cozy-fireside",
+  "commit": "dfdcdc5b70399db311f5e0f241a57020fe8bdd22",
+  "author": "omerFarukKazar",
+  "license": "MIT",
+  "status": "pending",
+  "reviewed": "2026-11-16",
+  "summary": "A cozy fireside backdrop mod for the Claude desktop and mobile apps",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "cozy-fireside",
+      "themes": [
+        {
+          "id": "cozy-fireside",
+          "title": "Cozy Fireside",
+          "window": "dark",
+          "preview": "previews/cozy-fireside.webp",
+          "video": "previews/cozy-fireside.mp4"
+        }
+      ]
+    }
+  ]
+}

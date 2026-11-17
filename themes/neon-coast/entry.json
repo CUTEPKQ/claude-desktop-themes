@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Neon Coast",
+  "repo": "IsTincho/neon-coast",
+  "commit": "07eb3ff05f9b9c395974ade2050343e3d501199d",
+  "author": "IsTincho",
+  "license": "MIT",
+  "status": "pending",
+  "reviewed": "2026-11-16",
+  "summary": "Animated 80s neon-coast theme for the Claude desktop app",
+  "tags": [
+    "light",
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "neon-coast",
+      "themes": [
+        {
+          "id": "neon-sunset",
+          "title": "Neon Coast",
+          "window": "both",
+          "preview": "previews/neon-sunset-light.webp",
+          "video": "previews/neon-sunset-light.mp4"
+        }
+      ]
+    }
+  ]
+}

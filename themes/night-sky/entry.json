@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Night Sky",
+  "repo": "libaoming/night-sky",
+  "commit": "c9730143aac389ebdcc55b46402aa2a36be8ae6f",
+  "author": "libaoming",
+  "license": "MIT",
+  "status": "pending",
+  "reviewed": "2026-11-16",
+  "summary": "Animated night sky backdrop for the Claude Code Desktop app",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "night-sky",
+      "themes": [
+        {
+          "id": "night-sky",
+          "title": "Night Sky",
+          "window": "dark",
+          "preview": "previews/night-sky.webp",
+          "video": "previews/night-sky.mp4"
+        }
+      ]
+    }
+  ]
+}

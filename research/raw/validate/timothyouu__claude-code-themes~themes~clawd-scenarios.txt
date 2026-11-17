@@ -1,0 +1,28 @@
+Validating plugin manifest: /Users/fyx/Workspace/claude-desktop-themes/research/clones/timothyouu__claude-code-themes/themes/clawd-scenarios/.claude-plugin/plugin.json
+
+  ❯ types ./types/index.d.ts declares on $: nothing (no EngineInterface member)
+
+Validating hooks: /Users/fyx/Workspace/claude-desktop-themes/research/clones/timothyouu__claude-code-themes/themes/clawd-scenarios/hooks/hooks.json
+
+  ❯ ./register.tsx hooks: session.start, command.run{command=clawd-scene}, command.run{command=clawd-light}, command.run{command=clawd-dark}, ui.render{component=Backdrop}
+  ❯ ./register.tsx answers its own command: command.run{command=clawd-scene}
+  ❯ ./register.tsx answers its own command: command.run{command=clawd-light}
+  ❯ ./register.tsx answers its own command: command.run{command=clawd-dark}
+  ❯ ./register.tsx calls: $.command.register, $.store.get (via preferences), $.store.set (via runSceneCommand), $.theme.clear (via apply), $.theme.set (via apply), $.ui.resolve, $.ui.toast
+
+Plugin directory checks for /Users/fyx/Workspace/claude-desktop-themes/research/clones/timothyouu__claude-code-themes/themes/clawd-scenarios. The plugin directory is the catalog that plugins are submitted to; this is a subset of what it runs.
+
+⚠ Found 1 plugin directory warning:
+
+  ❯ .claude-plugin/plugin.json icon: No icon (ICON_MISSING). No icon found in the plugin. The validator looked for `icon` in plugin.json and for a file at .claude-plugin/icon.png or .svg, assets/icon.png or .svg, or a similar path.
+    Fix: Add a square PNG to the plugin folder at .claude-plugin/icon.png, or set `icon` in plugin.json to the path of a square PNG or JPEG in the plugin: 512 to 2048 px on each side, under 2 MB. SVG and WebP are not accepted. That file may become the listing icon only once: the first time the plugin is saved or submitted in the developer portal. Adding or changing it later does not change the icon.
+
+About these checks:
+
+  ❯ hooks/hooks.json names a hooks module (a code file listed under `modules`). The plugin directory has rules of its own for such code, and these checks apply none of them, so passing here does not mean the directory accepts the plugin. The developer portal's own validation applies those rules.
+
+These plugin directory checks do not change the result below.
+
+The directory also runs a safety scan and a policy review that this command does not.
+
+✔ Validation passed

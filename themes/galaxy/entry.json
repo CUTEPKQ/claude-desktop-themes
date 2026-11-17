@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Galaxy",
+  "repo": "AbdullahElTiby/claude-galaxy-theme",
+  "commit": "d0664964b9952901a4903f24d98c722d8fdc6e6e",
+  "author": "AbdullahElTiby",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "Galaxy: a deep-space theme for the Claude desktop app with a twinkling starfield",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "galaxy",
+      "themes": [
+        {
+          "id": "galaxy",
+          "title": "Galaxy",
+          "window": "dark",
+          "preview": "previews/galaxy.webp",
+          "video": "previews/galaxy.mp4"
+        }
+      ]
+    }
+  ]
+}

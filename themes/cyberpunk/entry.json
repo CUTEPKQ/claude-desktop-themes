@@ -1,0 +1,74 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Cyberpunk Pixel Themes",
+  "repo": "nocashflow/claude-cyberpunk-themes",
+  "commit": "97d567bc858780ebd926a5fd3553d86d57fff780",
+  "author": "nocashflow",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "Claude Code themes: 7 animated pixel-art cyberpunk themes for the Claude Code desktop app. Install once, switch with /neon.",
+  "tags": [
+    "light",
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "cyberpunk-themes",
+      "path": "plugins/cyberpunk-themes",
+      "command": "/neon",
+      "themes": [
+        {
+          "id": "rooftop",
+          "title": "Neon Rooftop",
+          "window": "dark",
+          "preview": "previews/rooftop.webp",
+          "video": "previews/rooftop.mp4"
+        },
+        {
+          "id": "alley",
+          "title": "Phosphor Alley",
+          "window": "dark",
+          "preview": "previews/alley.webp",
+          "video": "previews/alley.mp4"
+        },
+        {
+          "id": "net",
+          "title": "Deep Net",
+          "window": "dark",
+          "preview": "previews/net.webp",
+          "video": "previews/net.mp4"
+        },
+        {
+          "id": "clinic",
+          "title": "Ripperdoc",
+          "window": "dark",
+          "preview": "previews/clinic.webp",
+          "video": "previews/clinic.mp4"
+        },
+        {
+          "id": "badlands",
+          "title": "Badlands",
+          "window": "dark",
+          "preview": "previews/badlands.webp",
+          "video": "previews/badlands.mp4"
+        },
+        {
+          "id": "blackwall",
+          "title": "Blackwall",
+          "window": "dark",
+          "preview": "previews/blackwall.webp",
+          "video": "previews/blackwall.mp4"
+        },
+        {
+          "id": "corpo",
+          "title": "Corpo Plaza",
+          "window": "light",
+          "preview": "previews/corpo.webp",
+          "video": "previews/corpo.mp4"
+        }
+      ]
+    }
+  ]
+}

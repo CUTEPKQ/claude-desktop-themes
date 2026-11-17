@@ -1,0 +1,26 @@
+Validating plugin manifest: /Users/fyx/Workspace/claude-desktop-themes/research/clones/tanuu5__clawd-workroom/plugins/clawd-workroom/.claude-plugin/plugin.json
+
+Validating hooks: /Users/fyx/Workspace/claude-desktop-themes/research/clones/tanuu5__clawd-workroom/plugins/clawd-workroom/hooks/hooks.json
+
+  ❯ ./register.tsx hooks: session.start, prompt.submit, command.run{command=workroom}, ui.render{component=Backdrop}
+  ❯ ./register.tsx gating hook without .catch: prompt.submit
+  ❯ ./register.tsx gating hook without .catch: command.run{command=workroom}
+  ❯ ./register.tsx calls: $.clock.every, $.clock.now (via localHour, readLive), $.command.register, $.process.run (via localHour), $.session.usage (via readLive), $.store.get (via load), $.store.set (via run), $.theme.clear (via apply), $.theme.set (via apply), $.ui.invalidate (via apply, refreshLive), $.ui.resolve, $.ui.toast (via quietly)
+
+Plugin directory checks for /Users/fyx/Workspace/claude-desktop-themes/research/clones/tanuu5__clawd-workroom/plugins/clawd-workroom. The plugin directory is the catalog that plugins are submitted to; this is a subset of what it runs.
+
+⚠ Found 1 plugin directory warning:
+
+  ❯ .claude-plugin/plugin.json icon: No icon (ICON_MISSING). No icon found in the plugin. The validator looked for `icon` in plugin.json and for a file at .claude-plugin/icon.png or .svg, assets/icon.png or .svg, or a similar path.
+    Fix: Add a square PNG to the plugin folder at .claude-plugin/icon.png, or set `icon` in plugin.json to the path of a square PNG or JPEG in the plugin: 512 to 2048 px on each side, under 2 MB. SVG and WebP are not accepted. That file may become the listing icon only once: the first time the plugin is saved or submitted in the developer portal. Adding or changing it later does not change the icon.
+
+About these checks:
+
+  ❯ The repository root was taken to be /Users/fyx/Workspace/claude-desktop-themes/research/clones/tanuu5__clawd-workroom, the nearest parent folder with a .git folder or file. README.md was taken from it, because this plugin folder has none of its own. For a plugin submitted from a git repository, the repository root is the top folder of that repository, with only what is committed there, so check that the folder named above is that top folder.
+  ❯ hooks/hooks.json names a hooks module (a code file listed under `modules`). The plugin directory has rules of its own for such code, and these checks apply none of them, so passing here does not mean the directory accepts the plugin. The developer portal's own validation applies those rules.
+
+These plugin directory checks do not change the result below.
+
+The directory also runs a safety scan and a policy review that this command does not.
+
+✔ Validation passed

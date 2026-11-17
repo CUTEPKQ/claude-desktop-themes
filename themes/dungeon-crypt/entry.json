@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Dungeon Crypt",
+  "repo": "danieljan-design/dungeon-crypt",
+  "commit": "e5c88bc4d98622d43212a79619d48c3346a57cf6",
+  "author": "danieljan-design",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "A pixel-art dungeon crypt skin for the Claude desktop and mobile apps",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "dungeon-crypt",
+      "themes": [
+        {
+          "id": "crypt",
+          "title": "Dungeon Crypt",
+          "window": "dark",
+          "preview": "previews/crypt.webp",
+          "video": "previews/crypt.mp4"
+        }
+      ]
+    }
+  ]
+}

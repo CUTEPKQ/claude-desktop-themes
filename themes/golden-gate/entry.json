@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Claude Code Themes",
+  "repo": "timothyouu/claude-code-themes",
+  "commit": "43125a531833a0066b4a2bb4402e205046e317ab",
+  "author": "timothyouu",
+  "license": "Apache-2.0",
+  "status": "pending",
+  "reviewed": "2026-11-16",
+  "summary": "An animated Golden Gate Bridge theme for Claude Code Desktop with automatic light and dark appearance",
+  "tags": [
+    "light",
+    "dark",
+    "animated",
+    "reactive"
+  ],
+  "plugins": [
+    {
+      "name": "clawd-scenarios",
+      "path": "themes/clawd-scenarios",
+      "themes": [
+        {
+          "id": "clawd-scenarios-coffee-dark-motion",
+          "title": "Clawd Scenarios",
+          "window": "both",
+          "preview": "previews/clawd-scenarios-coffee-dark-motion-light.webp",
+          "video": "previews/clawd-scenarios-coffee-dark-motion-light.mp4"
+        }
+      ]
+    },
+    {
+      "name": "golden-gate-dither",
+      "path": "themes/golden-gate-dither",
+      "themes": [
+        {
+          "id": "golden-gate-auto",
+          "title": "Golden Gate Dither",
+          "window": "both",
+          "preview": "previews/golden-gate-auto-light.webp",
+          "video": "previews/golden-gate-auto-light.mp4"
+        }
+      ]
+    }
+  ]
+}

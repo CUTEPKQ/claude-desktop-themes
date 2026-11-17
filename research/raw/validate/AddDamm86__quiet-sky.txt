@@ -1,0 +1,30 @@
+Validating plugin manifest: /Users/fyx/Workspace/claude-desktop-themes/research/clones/AddDamm86__quiet-sky/.claude-plugin/plugin.json
+
+Validating hooks: /Users/fyx/Workspace/claude-desktop-themes/research/clones/AddDamm86__quiet-sky/hooks/hooks.json
+
+  ❯ ./register.tsx hooks: session.start, prompt.submit, command.run{command=quiet-sky}, ui.render{component=Backdrop}
+  ❯ ./register.tsx gating hook without .catch: prompt.submit
+  ❯ ./register.tsx gating hook without .catch: command.run{command=quiet-sky}
+  ❯ ./register.tsx calls: $.command.register, $.session.id (via sceneName), $.store.get (via follow), $.store.set (via run), $.theme.clear (via clearBackdrop), $.theme.set (via setBackdrop), $.ui.backdrop (via clearBackdrop, setBackdrop), $.ui.log (via quietly), $.ui.resolve, $.ui.toast
+
+Plugin directory checks for /Users/fyx/Workspace/claude-desktop-themes/research/clones/AddDamm86__quiet-sky. The plugin directory is the catalog that plugins are submitted to; this is a subset of what it runs.
+
+⚠ Found 1 plugin directory warning:
+
+  ❯ .claude-plugin/plugin.json icon: No icon (ICON_MISSING). No icon found in the plugin. The validator looked for `icon` in plugin.json and for a file at .claude-plugin/icon.png or .svg, assets/icon.png or .svg, or a similar path.
+    Fix: Add a square PNG to the plugin folder at .claude-plugin/icon.png, or set `icon` in plugin.json to the path of a square PNG or JPEG in the plugin: 512 to 2048 px on each side, under 2 MB. SVG and WebP are not accepted. That file may become the listing icon only once: the first time the plugin is saved or submitted in the developer portal. Adding or changing it later does not change the icon.
+
+About these checks:
+
+  ❯ hooks/hooks.json names a hooks module (a code file listed under `modules`). The plugin directory has rules of its own for such code, and these checks apply none of them, so passing here does not mean the directory accepts the plugin. The developer portal's own validation applies those rules.
+
+These plugin directory checks do not change the result below.
+
+The directory also runs a safety scan and a policy review that this command does not.
+
+ℹ Advice (does not change the verdict):
+
+  ❯ /Users/fyx/Workspace/claude-desktop-themes/research/clones/AddDamm86__quiet-sky/README.md: This README has no line that installs "quiet-sky" from a marketplace. Add the install line, which works in one step on Claude Code 2.1.275 or later. Validate the folder that holds its marketplace.json to have <owner>/<repo> filled in, and the name its marketplace lists it under.
+      /plugin install quiet-sky --marketplace <owner>/<repo>
+
+✔ Validation passed

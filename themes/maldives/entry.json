@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Maldives",
+  "repo": "davidYichengWei/claude-maldives-theme",
+  "commit": "7d4688912039c6f9e0853b754804145b91ad4111",
+  "author": "davidYichengWei",
+  "license": "MIT",
+  "status": "pending",
+  "reviewed": "2026-11-16",
+  "summary": "A Maldives lagoon theme for the Claude desktop app, with Clawd sailing while Claude works",
+  "tags": [
+    "light",
+    "dark",
+    "animated",
+    "reactive"
+  ],
+  "plugins": [
+    {
+      "name": "maldives",
+      "themes": [
+        {
+          "id": "maldives",
+          "title": "Maldives",
+          "window": "both",
+          "preview": "previews/maldives-light.webp",
+          "video": "previews/maldives-light.mp4"
+        }
+      ]
+    }
+  ]
+}

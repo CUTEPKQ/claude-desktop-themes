@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Indie Hacker Theme",
+  "repo": "erwancodes/claude-code-indie-hacker-theme",
+  "commit": "022ee604de29cbffad37c01d7fb6ef9dbf55c79e",
+  "author": "erwancodes",
+  "license": "MIT",
+  "status": "pending",
+  "reviewed": "2026-11-16",
+  "summary": "A flat, near-black commit-grid backdrop for the Claude Code desktop app. One orange accent, no gradients.",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "indie-hacker-theme",
+      "path": "plugins/indie-hacker-theme",
+      "themes": [
+        {
+          "id": "indie-night",
+          "title": "Indie Hacker Theme",
+          "window": "dark",
+          "preview": "previews/indie-night.webp",
+          "video": "previews/indie-night.mp4"
+        }
+      ]
+    }
+  ]
+}

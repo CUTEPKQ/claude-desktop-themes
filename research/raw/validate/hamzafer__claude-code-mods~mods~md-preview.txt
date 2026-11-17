@@ -1,0 +1,36 @@
+Validating plugin manifest: /Users/fyx/Workspace/claude-desktop-themes/research/clones/hamzafer__claude-code-mods/mods/md-preview/.claude-plugin/plugin.json
+
+  ❯ types ./types/index.d.ts declares on $: nothing (no EngineInterface member)
+  ❯ types ./types/index.d.ts declares state: md-preview.files, md-preview.shown, md-preview.pair, md-preview.compare, md-preview.frame, md-preview.view, md-preview.note
+
+Validating hooks: /Users/fyx/Workspace/claude-desktop-themes/research/clones/hamzafer__claude-code-mods/mods/md-preview/hooks/hooks.json
+
+  ❯ ./register.tsx hooks: session.start, turn.start, turn.complete, tool.call, command.run{command=md}, command.run{command=mdview}, ui.render{component=Pane, requestId=md-preview}, ui.render{component=Pane, requestId=/"^grid-"/, plugin=pane-grid}, state.set{plugin=pane-grid, key=layout}
+  ❯ ./register.tsx gating hook without .catch: tool.call
+  ❯ ./register.tsx gating hook without .catch: command.run{command=md}
+  ❯ ./register.tsx gating hook without .catch: command.run{command=mdview}
+  ❯ ./register.tsx gating hook without .catch: state.set{plugin=pane-grid, key=layout}
+  ❯ ./register.tsx calls: $.clock.after (via renderSoon, startAhead), $.clock.now (via github, renderer), $.command.register, $.env.get, $.fs.exists (via command, findChrome), $.fs.read, $.fs.write (via drawPage, openInBrowser), $.process.run (via drawPage, github, isTracked, listMarkdown, openInBrowser, opener, repoOf, tmpRoot), $.state.get (via readPlacement), $.state.set, $.ui.close (via drawPane, placeOwnPane), $.ui.open (via openPane, placeOwnPane), $.ui.panes (via openPane, paneUp, placeOwnPane), $.ui.resolve, $.ui.toast (via changed, drawPane)
+  ❯ ./register.tsx env writes: nothing
+  ❯ ./register.tsx env reads: HOME, TERM, TERM_PROGRAM, TMPDIR, TMUX
+  ❯ ./register.tsx state writes: md-preview.compare, md-preview.files, md-preview.frame, md-preview.note, md-preview.pair, md-preview.shown, md-preview.view
+  ❯ ./register.tsx state reads: md-preview.compare, md-preview.files, md-preview.frame, md-preview.note, md-preview.pair, md-preview.shown, md-preview.view, pane-grid.layout
+  ❯ ./register.tsx state of other plugins, not checked (run validate in a session with them enabled): pane-grid.layout
+
+Plugin directory checks for /Users/fyx/Workspace/claude-desktop-themes/research/clones/hamzafer__claude-code-mods/mods/md-preview. The plugin directory is the catalog that plugins are submitted to; this is a subset of what it runs.
+
+⚠ Found 1 plugin directory warning:
+
+  ❯ .claude-plugin/plugin.json icon: No icon (ICON_MISSING). No icon found in the plugin. The validator looked for `icon` in plugin.json and for a file at .claude-plugin/icon.png or .svg, assets/icon.png or .svg, or a similar path.
+    Fix: Add a square PNG to the plugin folder at .claude-plugin/icon.png, or set `icon` in plugin.json to the path of a square PNG or JPEG in the plugin: 512 to 2048 px on each side, under 2 MB. SVG and WebP are not accepted. That file may become the listing icon only once: the first time the plugin is saved or submitted in the developer portal. Adding or changing it later does not change the icon.
+
+About these checks:
+
+  ❯ The repository root was taken to be /Users/fyx/Workspace/claude-desktop-themes/research/clones/hamzafer__claude-code-mods, the nearest parent folder with a .git folder or file. README.md and LICENSE were taken from it, because this plugin folder has none of its own. For a plugin submitted from a git repository, the repository root is the top folder of that repository, with only what is committed there, so check that the folder named above is that top folder.
+  ❯ hooks/hooks.json names a hooks module (a code file listed under `modules`). The plugin directory has rules of its own for such code, and these checks apply none of them, so passing here does not mean the directory accepts the plugin. The developer portal's own validation applies those rules.
+
+These plugin directory checks do not change the result below.
+
+The directory also runs a safety scan and a policy review that this command does not.
+
+✔ Validation passed

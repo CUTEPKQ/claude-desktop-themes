@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Black Hole",
+  "repo": "kimjione1206/black-hole-theme",
+  "commit": "8e8bae62bfb9bf1a9a2b20f7b14b71f803eb4851",
+  "author": "kimjione1206",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "A black hole with a glowing accretion disk behind the chat.",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "black-hole",
+      "themes": [
+        {
+          "id": "black-hole",
+          "title": "Black Hole",
+          "window": "dark",
+          "preview": "previews/black-hole.webp",
+          "video": "previews/black-hole.mp4"
+        }
+      ]
+    }
+  ]
+}

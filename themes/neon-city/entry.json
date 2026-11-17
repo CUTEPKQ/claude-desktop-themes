@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Neon City",
+  "repo": "FlorentGru/neon-city",
+  "commit": "c63b941c974801af5ce7946ceb7ee43f83d64a47",
+  "author": "FlorentGru",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "Neon City: a cyberpunk theme for Claude (desktop & mobile) with an animated rain backdrop",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "neon-city",
+      "themes": [
+        {
+          "id": "neon-city",
+          "title": "Neon City",
+          "window": "dark",
+          "preview": "previews/neon-city.webp",
+          "video": "previews/neon-city.mp4"
+        }
+      ]
+    }
+  ]
+}

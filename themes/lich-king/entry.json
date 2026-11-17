@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Lich King",
+  "repo": "snerror/lich-king-theme",
+  "commit": "1258fc9cc835f85c7258047897d25dc08251af39",
+  "author": "snerror",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "Unofficial Wrath of the Lich King theme for Claude Code: Frostmourne-ice palette and an animated Icecrown night backdrop",
+  "tags": [
+    "dark",
+    "animated",
+    "fan-made"
+  ],
+  "plugins": [
+    {
+      "name": "lich-king",
+      "themes": [
+        {
+          "id": "lich-king-icecrown",
+          "title": "Lich King",
+          "window": "dark",
+          "preview": "previews/lich-king-icecrown.webp",
+          "video": "previews/lich-king-icecrown.mp4"
+        }
+      ]
+    }
+  ],
+  "fanMadeOf": "World of Warcraft"
+}

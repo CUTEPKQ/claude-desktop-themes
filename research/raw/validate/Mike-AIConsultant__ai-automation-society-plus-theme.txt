@@ -1,0 +1,41 @@
+Validating marketplace manifest: /Users/fyx/Workspace/claude-desktop-themes/research/clones/Mike-AIConsultant__ai-automation-society-plus-theme/.claude-plugin/marketplace.json
+
+Validating plugin: /Users/fyx/Workspace/claude-desktop-themes/research/clones/Mike-AIConsultant__ai-automation-society-plus-theme/.claude-plugin/plugin.json
+
+  ❯ types ./types/index.d.ts declares on $: nothing (no EngineInterface member)
+  ❯ types ./types/index.d.ts declares state: ai-automation-society-plus-theme.party
+
+Validating hooks: /Users/fyx/Workspace/claude-desktop-themes/research/clones/Mike-AIConsultant__ai-automation-society-plus-theme/hooks/hooks.json
+
+  ❯ ./register.tsx hooks: session.start, classic.CwdChanged, prompt.submit, command.run{command=ais-confetti}, command.run{command=ais-fireworks}, tool.call, ui.render{component=Backdrop}
+  ❯ ./register.tsx gating hook without .catch: classic.CwdChanged
+  ❯ ./register.tsx gating hook without .catch: prompt.submit
+  ❯ ./register.tsx gating hook without .catch: command.run{command=ais-confetti}
+  ❯ ./register.tsx gating hook without .catch: command.run{command=ais-fireworks}
+  ❯ ./register.tsx gating hook without .catch: tool.call
+  ❯ ./register.tsx calls: $.clock.after (via celebrate), $.clock.now, $.clock.sleep (via celebrate), $.command.register (via paint), $.session.cwd (via paint), $.session.root (via paint), $.state.get, $.state.set, $.theme.set (via paint), $.ui.resolve, $.ui.status (via paint), $.ui.toast (via paint)
+  ❯ ./register.tsx state writes: ai-automation-society-plus-theme.party
+  ❯ ./register.tsx state reads: ai-automation-society-plus-theme.party
+
+Plugin directory checks for /Users/fyx/Workspace/claude-desktop-themes/research/clones/Mike-AIConsultant__ai-automation-society-plus-theme. The plugin directory is the catalog that plugins are submitted to; this is a subset of what it runs.
+
+✘ Found 1 problem the plugin directory refuses a submission for:
+
+  ❯ LICENSE: License missing (LICENSE_MISSING). This plugin has no LICENSE file and plugin.json has no `license`. The directory requires one of them.
+    Fix: Add a LICENSE file to the plugin folder, or set `license` (an SPDX id) in plugin.json. A LICENSE at the repository root also counts for a plugin in a sub-folder.
+
+⚠ Found 1 plugin directory warning:
+
+  ❯ .claude-plugin/plugin.json icon: No icon (ICON_MISSING). No icon found in the plugin. The validator looked for `icon` in plugin.json and for a file at .claude-plugin/icon.png or .svg, assets/icon.png or .svg, or a similar path.
+    Fix: Add a square PNG to the plugin folder at .claude-plugin/icon.png, or set `icon` in plugin.json to the path of a square PNG or JPEG in the plugin: 512 to 2048 px on each side, under 2 MB. SVG and WebP are not accepted. That file may become the listing icon only once: the first time the plugin is saved or submitted in the developer portal. Adding or changing it later does not change the icon.
+
+About these checks:
+
+  ❯ This folder also holds a marketplace manifest. The plugin directory treats such a folder as a plugin, so these checks cover only the plugin in this folder. To check another plugin that the marketplace lists, run validate on that plugin's folder.
+  ❯ hooks/hooks.json names a hooks module (a code file listed under `modules`). The plugin directory has rules of its own for such code, and these checks apply none of them, so passing here does not mean the directory accepts the plugin. The developer portal's own validation applies those rules.
+
+These plugin directory checks do not change the result below. To fail on problems the directory refuses a submission for, run this command with --profile directory.
+
+The directory also runs a safety scan and a policy review that this command does not.
+
+✔ Validation passed

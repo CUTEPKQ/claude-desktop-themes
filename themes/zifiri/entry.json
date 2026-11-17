@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Zifiri",
+  "repo": "afsozer/zifiri-tema",
+  "commit": "b8a15cfcbd4eb080d8812ffd1c56c346288ec645",
+  "author": "afsozer",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "A true-black theme: pitch-black surfaces and dimmed borders, no backdrop scene.",
+  "tags": [
+    "dark",
+    "still"
+  ],
+  "plugins": [
+    {
+      "name": "zifiri",
+      "themes": [
+        {
+          "id": "zifiri",
+          "title": "Zifiri",
+          "window": "dark",
+          "preview": "previews/zifiri.webp",
+          "video": "previews/zifiri.mp4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Project Scener",
+  "repo": "alihaluk/project-scener",
+  "commit": "32d5bdfa67a10df69bda6d155028c0451a56c6ce",
+  "author": "alihaluk",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "Give every project its own look in the Claude desktop and mobile apps: a moving backdrop with matching colors. A Claude Code plugin.",
+  "tags": [
+    "light",
+    "dark",
+    "animated",
+    "reactive"
+  ],
+  "plugins": [
+    {
+      "name": "project-scener",
+      "command": "/scene",
+      "themes": [
+        {
+          "id": "tide",
+          "title": "Tide",
+          "window": "both",
+          "preview": "previews/tide-light.webp",
+          "video": "previews/tide-light.mp4"
+        },
+        {
+          "id": "night",
+          "title": "Night",
+          "window": "both",
+          "preview": "previews/night-light.webp",
+          "video": "previews/night-light.mp4"
+        },
+        {
+          "id": "circuit",
+          "title": "Circuit",
+          "window": "both",
+          "preview": "previews/circuit-light.webp",
+          "video": "previews/circuit-light.mp4"
+        },
+        {
+          "id": "terrain",
+          "title": "Terrain",
+          "window": "both",
+          "preview": "previews/terrain-light.webp",
+          "video": "previews/terrain-light.mp4"
+        },
+        {
+          "id": "route",
+          "title": "Route",
+          "window": "both",
+          "preview": "previews/route-light.webp",
+          "video": "previews/route-light.mp4"
+        }
+      ]
+    }
+  ]
+}

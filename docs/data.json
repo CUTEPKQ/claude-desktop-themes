@@ -1,0 +1,2230 @@
+{
+ "title": "Awesome Claude Desktop Themes",
+ "repo": "CUTEPKQ/claude-desktop-themes",
+ "marketplace": "desktop-themes-gallery",
+ "install": "/plugin marketplace add CUTEPKQ/claude-desktop-themes",
+ "entries": [
+  {
+   "slug": "theme-examples",
+   "title": "Theme Examples",
+   "official": true,
+   "status": "listed",
+   "repo": "anthropics/claude-plugins-official",
+   "url": "https://github.com/anthropics/claude-plugins-official/tree/b5b01ac4f889fec0c4c6bb89f27ca7c8574473f6/plugins/theme-examples",
+   "commit": "b5b01ac4f889fec0c4c6bb89f27ca7c8574473f6",
+   "author": "Anthropic",
+   "license": "Apache-2.0",
+   "summary": "Anthropic's own example plugin: twenty animated scenes behind the chat, each made for a light or a dark window.",
+   "fanMadeOf": null,
+   "tags": [
+    "light",
+    "dark",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "honu-lagoon",
+     "title": "Honu Lagoon",
+     "window": "light",
+     "preview": "previews/theme-examples/honu-lagoon.webp",
+     "video": "previews/theme-examples/honu-lagoon.mp4",
+     "install": "/plugin install theme-examples@claude-plugins-official",
+     "apply": "/custom-theme honu-lagoon"
+    },
+    {
+     "id": "koi-mosaic",
+     "title": "Koi Mosaic",
+     "window": "light",
+     "preview": "previews/theme-examples/koi-mosaic.webp",
+     "video": "previews/theme-examples/koi-mosaic.mp4",
+     "install": "/plugin install theme-examples@claude-plugins-official",
+     "apply": "/custom-theme koi-mosaic"
+    },
+    {
+     "id": "halftone-dawn",
+     "title": "Halftone Dawn",
+     "window": "light",
+     "preview": "previews/theme-examples/halftone-dawn.webp",
+     "video": "previews/theme-examples/halftone-dawn.mp4",
+     "install": "/plugin install theme-examples@claude-plugins-official",
+     "apply": "/custom-theme halftone-dawn"
+    },
+    {
+     "id": "halftone-dusk",
+     "title": "Halftone Dusk",
+     "window": "dark",
+     "preview": "previews/theme-examples/halftone-dusk.webp",
+     "video": "previews/theme-examples/halftone-dusk.mp4",
+     "install": "/plugin install theme-examples@claude-plugins-official",
+     "apply": "/custom-theme halftone-dusk"
+    },
+    {
+     "id": "plotter-tide",
+     "title": "Plotter Tide",
+     "window": "light",
+     "preview": "previews/theme-examples/plotter-tide.webp",
+     "video": "previews/theme-examples/plotter-tide.mp4",
+     "install": "/plugin install theme-examples@claude-plugins-official",
+     "apply": "/custom-theme plotter-tide"
+    },
+    {
+     "id": "plotter-tide-night",
+     "title": "Plotter Tide, Night",
+     "window": "dark",
+     "preview": "previews/theme-examples/plotter-tide-night.webp",
+     "video": "previews/theme-examples/plotter-tide-night.mp4",
+     "install": "/plugin install theme-examples@claude-plugins-official",
+     "apply": "/custom-theme plotter-tide-night"
+    },
+    {
+     "id": "dither-dunes",
+     "title": "Dither Dunes",
+     "window": "light",
+     "preview": "previews/theme-examples/dither-dunes.webp",
+     "video": "previews/theme-examples/dither-dunes.mp4",
+     "install": "/plugin install theme-examples@claude-plugins-official",
+     "apply": "/custom-theme dither-dunes"
+    },
+    {
+     "id": "dither-dunes-night",
+     "title": "Dither Dunes Night",
+     "window": "dark",
+     "preview": "previews/theme-examples/dither-dunes-night.webp",
+     "video": "previews/theme-examples/dither-dunes-night.mp4",
+     "install": "/plugin install theme-examples@claude-plugins-official",
+     "apply": "/custom-theme dither-dunes-night"
+    },
+    {
+     "id": "paper-garden",
+     "title": "Paper Garden",
+     "window": "light",
+     "preview": "previews/theme-examples/paper-garden.webp",
+     "video": "previews/theme-examples/paper-garden.mp4",
+     "install": "/plugin install theme-examples@claude-plugins-official",
+     "apply": "/custom-theme paper-garden"
+    },
+    {
+     "id": "paper-garden-kraft",
+     "title": "Paper Garden, Kraft",
+     "window": "dark",
+     "preview": "previews/theme-examples/paper-garden-kraft.webp",
+     "video": "previews/theme-examples/paper-garden-kraft.mp4",
+     "install": "/plugin install theme-examples@claude-plugins-official",
+     "apply": "/custom-theme paper-garden-kraft"
+    },
+    {
+     "id": "night-reef",
+     "title": "Night Reef",
+     "window": "dark",
+     "preview": "previews/theme-examples/night-reef.webp",
+     "video": "previews/theme-examples/night-reef.mp4",
+     "install": "/plugin install theme-examples@claude-plugins-official",
+     "apply": "/custom-theme night-reef"
+    },
+    {
+     "id": "snow-pines",
+     "title": "Snow Pines",
+     "window": "dark",
+     "preview": "previews/theme-examples/snow-pines.webp",
+     "video": "previews/theme-examples/snow-pines.mp4",
+     "install": "/plugin install theme-examples@claude-plugins-official",
+     "apply": "/custom-theme snow-pines"
+    },
+    {
+     "id": "braille-stars",
+     "title": "Braille Stars",
+     "window": "dark",
+     "preview": "previews/theme-examples/braille-stars.webp",
+     "video": "previews/theme-examples/braille-stars.mp4",
+     "install": "/plugin install theme-examples@claude-plugins-official",
+     "apply": "/custom-theme braille-stars"
+    },
+    {
+     "id": "teletext-clouds",
+     "title": "Block Clouds",
+     "window": "dark",
+     "preview": "previews/theme-examples/teletext-clouds.webp",
+     "video": "previews/theme-examples/teletext-clouds.mp4",
+     "install": "/plugin install theme-examples@claude-plugins-official",
+     "apply": "/custom-theme teletext-clouds"
+    },
+    {
+     "id": "vector-range",
+     "title": "Vector Range",
+     "window": "dark",
+     "preview": "previews/theme-examples/vector-range.webp",
+     "video": "previews/theme-examples/vector-range.mp4",
+     "install": "/plugin install theme-examples@claude-plugins-official",
+     "apply": "/custom-theme vector-range"
+    },
+    {
+     "id": "departure-board",
+     "title": "Departure Board",
+     "window": "dark",
+     "preview": "previews/theme-examples/departure-board.webp",
+     "video": "previews/theme-examples/departure-board.mp4",
+     "install": "/plugin install theme-examples@claude-plugins-official",
+     "apply": "/custom-theme departure-board"
+    },
+    {
+     "id": "blueprint",
+     "title": "Blueprint",
+     "window": "dark",
+     "preview": "previews/theme-examples/blueprint.webp",
+     "video": "previews/theme-examples/blueprint.mp4",
+     "install": "/plugin install theme-examples@claude-plugins-official",
+     "apply": "/custom-theme blueprint"
+    },
+    {
+     "id": "deep-water",
+     "title": "Deep Water",
+     "window": "dark",
+     "preview": "previews/theme-examples/deep-water.webp",
+     "video": "previews/theme-examples/deep-water.mp4",
+     "install": "/plugin install theme-examples@claude-plugins-official",
+     "apply": "/custom-theme deep-water"
+    },
+    {
+     "id": "aurora",
+     "title": "Aurora",
+     "window": "dark",
+     "preview": "previews/theme-examples/aurora.webp",
+     "video": "previews/theme-examples/aurora.mp4",
+     "install": "/plugin install theme-examples@claude-plugins-official",
+     "apply": "/custom-theme aurora"
+    },
+    {
+     "id": "ember",
+     "title": "Ember",
+     "window": "dark",
+     "preview": "previews/theme-examples/ember.webp",
+     "video": "previews/theme-examples/ember.mp4",
+     "install": "/plugin install theme-examples@claude-plugins-official",
+     "apply": "/custom-theme ember"
+    }
+   ]
+  },
+  {
+   "slug": "ashen-ruins",
+   "title": "Ashen Ruins",
+   "official": false,
+   "status": "listed",
+   "repo": "lincleejun/ashen-ruins",
+   "url": "https://github.com/lincleejun/ashen-ruins/tree/86505289c7f4e40bb0c2b5fad083462a10f6c424",
+   "commit": "86505289c7f4e40bb0c2b5fad083462a10f6c424",
+   "author": "lincleejun",
+   "license": "MIT",
+   "summary": "Ashen Ruins: an animated low-poly theme mod for the Claude Code desktop app",
+   "fanMadeOf": null,
+   "tags": [
+    "dark",
+    "animated",
+    "reactive"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "ruins",
+     "title": "Ashen Ruins",
+     "window": "dark",
+     "preview": "previews/ashen-ruins/ruins.webp",
+     "video": "previews/ashen-ruins/ruins.mp4",
+     "install": "/plugin install ashen-ruins@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "astroduck",
+   "title": "Astroduck",
+   "official": false,
+   "status": "listed",
+   "repo": "AyushChaurasia18/astroduck",
+   "url": "https://github.com/AyushChaurasia18/astroduck/tree/56615d6adf30f25af0ac7aa185ceb96abdbeedaa",
+   "commit": "56615d6adf30f25af0ac7aa185ceb96abdbeedaa",
+   "author": "AyushChaurasia18",
+   "license": "MIT",
+   "summary": "A black theme for the Claude desktop app with an animated pixel sky: planets, galaxies, black holes and astroducks",
+   "fanMadeOf": null,
+   "tags": [
+    "dark",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "astroduck-normal-animated",
+     "title": "Astroduck",
+     "window": "dark",
+     "preview": "previews/astroduck/astroduck-normal-animated.webp",
+     "video": "previews/astroduck/astroduck-normal-animated.mp4",
+     "install": "/plugin install astroduck@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "astronomy",
+   "title": "Astronomy",
+   "official": false,
+   "status": "listed",
+   "repo": "FernandoMagnoMoreira/claude-code-astronomy-themes",
+   "url": "https://github.com/FernandoMagnoMoreira/claude-code-astronomy-themes/tree/560d652ef90c1ae59f82eb9b550ac4f117c60e21",
+   "commit": "560d652ef90c1ae59f82eb9b550ac4f117c60e21",
+   "author": "FernandoMagnoMoreira",
+   "license": "MIT",
+   "summary": "Eight animated astronomy themes for the Claude Code desktop app: star trails, night vision, star atlas, Webb nebula, moon, aurora, orbits and eclipse.",
+   "fanMadeOf": null,
+   "tags": [
+    "dark",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "trails",
+     "title": "Star Trails",
+     "window": "dark",
+     "preview": "previews/astronomy/trails.webp",
+     "video": "previews/astronomy/trails.mp4",
+     "install": "/plugin install astronomy@desktop-themes-gallery",
+     "apply": "/sky trails"
+    },
+    {
+     "id": "redlight",
+     "title": "Night Vision",
+     "window": "dark",
+     "preview": "previews/astronomy/redlight.webp",
+     "video": "previews/astronomy/redlight.mp4",
+     "install": "/plugin install astronomy@desktop-themes-gallery",
+     "apply": "/sky redlight"
+    },
+    {
+     "id": "atlas",
+     "title": "Star Atlas",
+     "window": "dark",
+     "preview": "previews/astronomy/atlas.webp",
+     "video": "previews/astronomy/atlas.mp4",
+     "install": "/plugin install astronomy@desktop-themes-gallery",
+     "apply": "/sky atlas"
+    },
+    {
+     "id": "webb",
+     "title": "Webb Nebula",
+     "window": "dark",
+     "preview": "previews/astronomy/webb.webp",
+     "video": "previews/astronomy/webb.mp4",
+     "install": "/plugin install astronomy@desktop-themes-gallery",
+     "apply": "/sky webb"
+    },
+    {
+     "id": "moon",
+     "title": "Moon",
+     "window": "dark",
+     "preview": "previews/astronomy/moon.webp",
+     "video": "previews/astronomy/moon.mp4",
+     "install": "/plugin install astronomy@desktop-themes-gallery",
+     "apply": "/sky moon"
+    },
+    {
+     "id": "aurora",
+     "title": "Aurora",
+     "window": "dark",
+     "preview": "previews/astronomy/aurora.webp",
+     "video": "previews/astronomy/aurora.mp4",
+     "install": "/plugin install astronomy@desktop-themes-gallery",
+     "apply": "/sky aurora"
+    },
+    {
+     "id": "orbits",
+     "title": "Orbits",
+     "window": "dark",
+     "preview": "previews/astronomy/orbits.webp",
+     "video": "previews/astronomy/orbits.mp4",
+     "install": "/plugin install astronomy@desktop-themes-gallery",
+     "apply": "/sky orbits"
+    },
+    {
+     "id": "eclipse",
+     "title": "Eclipse",
+     "window": "dark",
+     "preview": "previews/astronomy/eclipse.webp",
+     "video": "previews/astronomy/eclipse.mp4",
+     "install": "/plugin install astronomy@desktop-themes-gallery",
+     "apply": "/sky eclipse"
+    }
+   ]
+  },
+  {
+   "slug": "black-hole",
+   "title": "Black Hole",
+   "official": false,
+   "status": "listed",
+   "repo": "kimjione1206/black-hole-theme",
+   "url": "https://github.com/kimjione1206/black-hole-theme/tree/8e8bae62bfb9bf1a9a2b20f7b14b71f803eb4851",
+   "commit": "8e8bae62bfb9bf1a9a2b20f7b14b71f803eb4851",
+   "author": "kimjione1206",
+   "license": "MIT",
+   "summary": "A black hole with a glowing accretion disk behind the chat.",
+   "fanMadeOf": null,
+   "tags": [
+    "dark",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "black-hole",
+     "title": "Black Hole",
+     "window": "dark",
+     "preview": "previews/black-hole/black-hole.webp",
+     "video": "previews/black-hole/black-hole.mp4",
+     "install": "/plugin install black-hole@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "brie-mine",
+   "title": "Brie Mine",
+   "official": false,
+   "status": "listed",
+   "repo": "JStanoeva/brie-mine",
+   "url": "https://github.com/JStanoeva/brie-mine/tree/30aba6ca6e1956381e4dad90ae0bd45bb9f0a052",
+   "commit": "30aba6ca6e1956381e4dad90ae0bd45bb9f0a052",
+   "author": "JStanoeva",
+   "license": "MIT",
+   "summary": "A buttery cheese-and-pink theme for the Claude desktop and mobile apps",
+   "fanMadeOf": null,
+   "tags": [
+    "light",
+    "dark",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "brie-mine",
+     "title": "Brie Mine",
+     "window": "both",
+     "preview": "previews/brie-mine/brie-mine-light.webp",
+     "video": "previews/brie-mine/brie-mine-light.mp4",
+     "install": "/plugin install brie-mine@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "cielo-estrellado",
+   "title": "Cielo Estrellado",
+   "official": false,
+   "status": "listed",
+   "repo": "joselito404/cielo-estrellado",
+   "url": "https://github.com/joselito404/cielo-estrellado/tree/a15d512414fd48cd6722be91d4a4e8ebd8c924de",
+   "commit": "a15d512414fd48cd6722be91d4a4e8ebd8c924de",
+   "author": "joselito404",
+   "license": "MIT",
+   "summary": "Night-blue theme for the Claude Code desktop app with a starry sky backdrop drawn as pure vectors",
+   "fanMadeOf": null,
+   "tags": [
+    "dark",
+    "still"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "cielo-fijo",
+     "title": "Cielo Estrellado",
+     "window": "dark",
+     "preview": "previews/cielo-estrellado/cielo-fijo.webp",
+     "video": "previews/cielo-estrellado/cielo-fijo.mp4",
+     "install": "/plugin install cielo-estrellado@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "code-and-cosmos",
+   "title": "Code and Cosmos",
+   "official": false,
+   "status": "listed",
+   "repo": "sobrien032/code-and-cosmos",
+   "url": "https://github.com/sobrien032/code-and-cosmos/tree/fe10a5d00d48aea92d9454cdb5cabe6bfb605cac",
+   "commit": "fe10a5d00d48aea92d9454cdb5cabe6bfb605cac",
+   "author": "sobrien032",
+   "license": "MIT",
+   "summary": "Animated code rain and black hole themes for the Claude Code desktop app, plus the app's hidden limits for animated scenes.",
+   "fanMadeOf": null,
+   "tags": [
+    "dark",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "cc-code-rain",
+     "title": "Code And Cosmos",
+     "window": "dark",
+     "preview": "previews/code-and-cosmos/cc-code-rain.webp",
+     "video": "previews/code-and-cosmos/cc-code-rain.mp4",
+     "install": "/plugin install code-and-cosmos@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "cyberpunk-hud",
+   "title": "Cyberpunk HUD",
+   "official": false,
+   "status": "listed",
+   "repo": "FernandoMagnoMoreira/claude-code-cyberpunk-hud",
+   "url": "https://github.com/FernandoMagnoMoreira/claude-code-cyberpunk-hud/tree/0a9a02cbb6f32724915e1e8511cd65c239508ed0",
+   "commit": "0a9a02cbb6f32724915e1e8511cd65c239508ed0",
+   "author": "FernandoMagnoMoreira",
+   "license": "MIT",
+   "summary": "Seven animated cyberpunk HUD themes for the Claude Code desktop app, built as mods.",
+   "fanMadeOf": null,
+   "tags": [
+    "dark",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "journal",
+     "title": "Mission Journal",
+     "window": "dark",
+     "preview": "previews/cyberpunk-hud/journal.webp",
+     "video": "previews/cyberpunk-hud/journal.mp4",
+     "install": "/plugin install hud-cyberpunk@desktop-themes-gallery",
+     "apply": "/hud journal"
+    },
+    {
+     "id": "map",
+     "title": "City Map",
+     "window": "dark",
+     "preview": "previews/cyberpunk-hud/map.webp",
+     "video": "previews/cyberpunk-hud/map.mp4",
+     "install": "/plugin install hud-cyberpunk@desktop-themes-gallery",
+     "apply": "/hud map"
+    },
+    {
+     "id": "rift",
+     "title": "Red Rift",
+     "window": "dark",
+     "preview": "previews/cyberpunk-hud/rift.webp",
+     "video": "previews/cyberpunk-hud/rift.mp4",
+     "install": "/plugin install hud-cyberpunk@desktop-themes-gallery",
+     "apply": "/hud rift"
+    },
+    {
+     "id": "clinic",
+     "title": "Chrome Clinic",
+     "window": "dark",
+     "preview": "previews/cyberpunk-hud/clinic.webp",
+     "video": "previews/cyberpunk-hud/clinic.mp4",
+     "install": "/plugin install hud-cyberpunk@desktop-themes-gallery",
+     "apply": "/hud clinic"
+    },
+    {
+     "id": "phosphor",
+     "title": "Phosphor",
+     "window": "dark",
+     "preview": "previews/cyberpunk-hud/phosphor.webp",
+     "video": "previews/cyberpunk-hud/phosphor.mp4",
+     "install": "/plugin install hud-cyberpunk@desktop-themes-gallery",
+     "apply": "/hud phosphor"
+    },
+    {
+     "id": "hologram",
+     "title": "Corporate Hologram",
+     "window": "dark",
+     "preview": "previews/cyberpunk-hud/hologram.webp",
+     "video": "previews/cyberpunk-hud/hologram.mp4",
+     "install": "/plugin install hud-cyberpunk@desktop-themes-gallery",
+     "apply": "/hud hologram"
+    },
+    {
+     "id": "netrunner",
+     "title": "Netrunner",
+     "window": "dark",
+     "preview": "previews/cyberpunk-hud/netrunner.webp",
+     "video": "previews/cyberpunk-hud/netrunner.mp4",
+     "install": "/plugin install netrunner@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "cyberpunk",
+   "title": "Cyberpunk Pixel Themes",
+   "official": false,
+   "status": "listed",
+   "repo": "nocashflow/claude-cyberpunk-themes",
+   "url": "https://github.com/nocashflow/claude-cyberpunk-themes/tree/97d567bc858780ebd926a5fd3553d86d57fff780",
+   "commit": "97d567bc858780ebd926a5fd3553d86d57fff780",
+   "author": "nocashflow",
+   "license": "MIT",
+   "summary": "Claude Code themes: 7 animated pixel-art cyberpunk themes for the Claude Code desktop app. Install once, switch with /neon.",
+   "fanMadeOf": null,
+   "tags": [
+    "light",
+    "dark",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "rooftop",
+     "title": "Neon Rooftop",
+     "window": "dark",
+     "preview": "previews/cyberpunk/rooftop.webp",
+     "video": "previews/cyberpunk/rooftop.mp4",
+     "install": "/plugin install cyberpunk-themes@desktop-themes-gallery",
+     "apply": "/neon rooftop"
+    },
+    {
+     "id": "alley",
+     "title": "Phosphor Alley",
+     "window": "dark",
+     "preview": "previews/cyberpunk/alley.webp",
+     "video": "previews/cyberpunk/alley.mp4",
+     "install": "/plugin install cyberpunk-themes@desktop-themes-gallery",
+     "apply": "/neon alley"
+    },
+    {
+     "id": "net",
+     "title": "Deep Net",
+     "window": "dark",
+     "preview": "previews/cyberpunk/net.webp",
+     "video": "previews/cyberpunk/net.mp4",
+     "install": "/plugin install cyberpunk-themes@desktop-themes-gallery",
+     "apply": "/neon net"
+    },
+    {
+     "id": "clinic",
+     "title": "Ripperdoc",
+     "window": "dark",
+     "preview": "previews/cyberpunk/clinic.webp",
+     "video": "previews/cyberpunk/clinic.mp4",
+     "install": "/plugin install cyberpunk-themes@desktop-themes-gallery",
+     "apply": "/neon clinic"
+    },
+    {
+     "id": "badlands",
+     "title": "Badlands",
+     "window": "dark",
+     "preview": "previews/cyberpunk/badlands.webp",
+     "video": "previews/cyberpunk/badlands.mp4",
+     "install": "/plugin install cyberpunk-themes@desktop-themes-gallery",
+     "apply": "/neon badlands"
+    },
+    {
+     "id": "blackwall",
+     "title": "Blackwall",
+     "window": "dark",
+     "preview": "previews/cyberpunk/blackwall.webp",
+     "video": "previews/cyberpunk/blackwall.mp4",
+     "install": "/plugin install cyberpunk-themes@desktop-themes-gallery",
+     "apply": "/neon blackwall"
+    },
+    {
+     "id": "corpo",
+     "title": "Corpo Plaza",
+     "window": "light",
+     "preview": "previews/cyberpunk/corpo.webp",
+     "video": "previews/cyberpunk/corpo.mp4",
+     "install": "/plugin install cyberpunk-themes@desktop-themes-gallery",
+     "apply": "/neon corpo"
+    }
+   ]
+  },
+  {
+   "slug": "deep-sea",
+   "title": "Deep Sea",
+   "official": false,
+   "status": "listed",
+   "repo": "breyr/claude-deep-sea-theme",
+   "url": "https://github.com/breyr/claude-deep-sea-theme/tree/c9859f1b2da5b7d7dc9ae2baed7ff17d6586a1c4",
+   "commit": "c9859f1b2da5b7d7dc9ae2baed7ff17d6586a1c4",
+   "author": "breyr",
+   "license": "MIT",
+   "summary": "Animated deep-sea theme for the Claude desktop app: dot-matrix sea animals in shades of blue on black.",
+   "fanMadeOf": null,
+   "tags": [
+    "dark",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "deep-sea",
+     "title": "Deep Sea",
+     "window": "dark",
+     "preview": "previews/deep-sea/deep-sea.webp",
+     "video": "previews/deep-sea/deep-sea.mp4",
+     "install": "/plugin install deep-sea@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "backdrops",
+   "title": "Desktop Backdrops",
+   "official": false,
+   "status": "listed",
+   "repo": "leifshen/claude-desktop-backdrops",
+   "url": "https://github.com/leifshen/claude-desktop-backdrops/tree/a7632fee7af4dce1b1db43f790137e47ed03d239",
+   "commit": "a7632fee7af4dce1b1db43f790137e47ed03d239",
+   "author": "leifshen",
+   "license": "MIT",
+   "summary": "Animated backdrops for the Claude desktop app (Code tab), plus a skill that designs new ones from your reference images. Unofficial.",
+   "fanMadeOf": null,
+   "tags": [
+    "light",
+    "dark",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "noon",
+     "title": "白晝中庭 Atrium Noon",
+     "window": "light",
+     "preview": "previews/backdrops/noon.webp",
+     "video": "previews/backdrops/noon.mp4",
+     "install": "/plugin install desktop-backdrops@desktop-themes-gallery",
+     "apply": "/backdrop noon"
+    },
+    {
+     "id": "moon",
+     "title": "月之圓窗 Moon Window",
+     "window": "dark",
+     "preview": "previews/backdrops/moon.webp",
+     "video": "previews/backdrops/moon.mp4",
+     "install": "/plugin install desktop-backdrops@desktop-themes-gallery",
+     "apply": "/backdrop moon"
+    },
+    {
+     "id": "crossing",
+     "title": "夜之平交道 Night Crossing",
+     "window": "dark",
+     "preview": "previews/backdrops/crossing.webp",
+     "video": "previews/backdrops/crossing.mp4",
+     "install": "/plugin install desktop-backdrops@desktop-themes-gallery",
+     "apply": "/backdrop crossing"
+    }
+   ]
+  },
+  {
+   "slug": "dunes-lite",
+   "title": "Dunes Lite",
+   "official": false,
+   "status": "listed",
+   "repo": "anaCS-26/claude-themes",
+   "url": "https://github.com/anaCS-26/claude-themes/tree/b726fe3376d78d28a403c58aeb5d38a81eb4a2a4",
+   "commit": "b726fe3376d78d28a403c58aeb5d38a81eb4a2a4",
+   "author": "anaCS-26",
+   "license": "Apache-2.0",
+   "summary": "A still, dithered desert night.",
+   "fanMadeOf": null,
+   "tags": [
+    "dark",
+    "still"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "dunes-lite-nocturne",
+     "title": "Dunes Lite",
+     "window": "dark",
+     "preview": "previews/dunes-lite/dunes-lite-nocturne.webp",
+     "video": "previews/dunes-lite/dunes-lite-nocturne.mp4",
+     "install": "/plugin install dunes-lite@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "dungeon-crypt",
+   "title": "Dungeon Crypt",
+   "official": false,
+   "status": "listed",
+   "repo": "danieljan-design/dungeon-crypt",
+   "url": "https://github.com/danieljan-design/dungeon-crypt/tree/e5c88bc4d98622d43212a79619d48c3346a57cf6",
+   "commit": "e5c88bc4d98622d43212a79619d48c3346a57cf6",
+   "author": "danieljan-design",
+   "license": "MIT",
+   "summary": "A pixel-art dungeon crypt skin for the Claude desktop and mobile apps",
+   "fanMadeOf": null,
+   "tags": [
+    "dark",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "crypt",
+     "title": "Dungeon Crypt",
+     "window": "dark",
+     "preview": "previews/dungeon-crypt/crypt.webp",
+     "video": "previews/dungeon-crypt/crypt.mp4",
+     "install": "/plugin install dungeon-crypt@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "end-portal",
+   "title": "End Portal",
+   "official": false,
+   "status": "listed",
+   "repo": "A-z-i-z-z/end-portal-claude-theme",
+   "url": "https://github.com/A-z-i-z-z/end-portal-claude-theme/tree/0850430ad1d7a68ae4ce7a85ff1f9b260d0ca033",
+   "commit": "0850430ad1d7a68ae4ce7a85ff1f9b260d0ca033",
+   "author": "A-z-i-z-z",
+   "license": "MIT",
+   "summary": "Square stars drift up through layers of black, after the End Portal in Minecraft.",
+   "fanMadeOf": "Minecraft",
+   "tags": [
+    "dark",
+    "animated",
+    "fan-made"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "drift-9",
+     "title": "End Portal",
+     "window": "dark",
+     "preview": "previews/end-portal/drift-9.webp",
+     "video": "previews/end-portal/drift-9.mp4",
+     "install": "/plugin install end-portal@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "galaxy",
+   "title": "Galaxy",
+   "official": false,
+   "status": "listed",
+   "repo": "AbdullahElTiby/claude-galaxy-theme",
+   "url": "https://github.com/AbdullahElTiby/claude-galaxy-theme/tree/d0664964b9952901a4903f24d98c722d8fdc6e6e",
+   "commit": "d0664964b9952901a4903f24d98c722d8fdc6e6e",
+   "author": "AbdullahElTiby",
+   "license": "MIT",
+   "summary": "Galaxy: a deep-space theme for the Claude desktop app with a twinkling starfield",
+   "fanMadeOf": null,
+   "tags": [
+    "dark",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "galaxy",
+     "title": "Galaxy",
+     "window": "dark",
+     "preview": "previews/galaxy/galaxy.webp",
+     "video": "previews/galaxy/galaxy.mp4",
+     "install": "/plugin install galaxy@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "horizon",
+   "title": "Horizon",
+   "official": false,
+   "status": "listed",
+   "repo": "Haworthiasa/horizon-claude",
+   "url": "https://github.com/Haworthiasa/horizon-claude/tree/1d1f5be9f7143c3b0f5df93f8e72dea1d265d5f5",
+   "commit": "1d1f5be9f7143c3b0f5df93f8e72dea1d265d5f5",
+   "author": "Haworthiasa",
+   "license": "MIT",
+   "summary": "A dithered planet-limb backdrop for Claude Code Desktop, lit for the time of day",
+   "fanMadeOf": null,
+   "tags": [
+    "dark",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "horizon",
+     "title": "Horizon",
+     "window": "dark",
+     "preview": "previews/horizon/horizon.webp",
+     "video": "previews/horizon/horizon.mp4",
+     "install": "/plugin install horizon@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "koi-backdrop",
+   "title": "Koi Pond",
+   "official": false,
+   "status": "listed",
+   "repo": "pursurer/claude-koi-backdrop",
+   "url": "https://github.com/pursurer/claude-koi-backdrop/tree/dcab36bcafa894421436bd8b16c31d88c17ef407",
+   "commit": "dcab36bcafa894421436bd8b16c31d88c17ef407",
+   "author": "pursurer",
+   "license": "MIT",
+   "summary": "A calm ASCII Koi pond behind your conversations in the Claude desktop app.",
+   "fanMadeOf": null,
+   "tags": [
+    "dark",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "koi",
+     "title": "Koi Backdrop",
+     "window": "dark",
+     "preview": "previews/koi-backdrop/koi.webp",
+     "video": "previews/koi-backdrop/koi.mp4",
+     "install": "/plugin install koi-backdrop@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "lich-king",
+   "title": "Lich King",
+   "official": false,
+   "status": "listed",
+   "repo": "snerror/lich-king-theme",
+   "url": "https://github.com/snerror/lich-king-theme/tree/1258fc9cc835f85c7258047897d25dc08251af39",
+   "commit": "1258fc9cc835f85c7258047897d25dc08251af39",
+   "author": "snerror",
+   "license": "MIT",
+   "summary": "Unofficial Wrath of the Lich King theme for Claude Code: Frostmourne-ice palette and an animated Icecrown night backdrop",
+   "fanMadeOf": "World of Warcraft",
+   "tags": [
+    "dark",
+    "animated",
+    "fan-made"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "lich-king-icecrown",
+     "title": "Lich King",
+     "window": "dark",
+     "preview": "previews/lich-king/lich-king-icecrown.webp",
+     "video": "previews/lich-king/lich-king-icecrown.mp4",
+     "install": "/plugin install lich-king@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "looks",
+   "title": "Looks",
+   "official": false,
+   "status": "listed",
+   "repo": "briannaworkman/looks",
+   "url": "https://github.com/briannaworkman/looks/tree/19059dff6c09f68082cfda37ba1930b51f876bb0",
+   "commit": "19059dff6c09f68082cfda37ba1930b51f876bb0",
+   "author": "briannaworkman",
+   "license": "MIT",
+   "summary": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+   "fanMadeOf": null,
+   "tags": [
+    "light",
+    "dark",
+    "still"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "look-absent-contrast-rainglow",
+     "title": "Absent Contrast Rainglow",
+     "window": "dark",
+     "preview": "previews/looks/look-absent-contrast-rainglow.webp",
+     "video": "previews/looks/look-absent-contrast-rainglow.mp4",
+     "install": "/plugin install look-absent-contrast-rainglow@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-absent-light-rainglow",
+     "title": "Absent Light Rainglow",
+     "window": "light",
+     "preview": "previews/looks/look-absent-light-rainglow.webp",
+     "video": "previews/looks/look-absent-light-rainglow.mp4",
+     "install": "/plugin install look-absent-light-rainglow@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-amber-crt",
+     "title": "Amber Crt",
+     "window": "dark",
+     "preview": "previews/looks/look-amber-crt.webp",
+     "video": "previews/looks/look-amber-crt.mp4",
+     "install": "/plugin install look-amber-crt@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-andromeda",
+     "title": "Andromeda",
+     "window": "dark",
+     "preview": "previews/looks/look-andromeda.webp",
+     "video": "previews/looks/look-andromeda.mp4",
+     "install": "/plugin install look-andromeda@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-atom-one-light",
+     "title": "Atom One Light",
+     "window": "light",
+     "preview": "previews/looks/look-atom-one-light.webp",
+     "video": "previews/looks/look-atom-one-light.mp4",
+     "install": "/plugin install look-atom-one-light@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-august-arstotzka",
+     "title": "August Arstotzka",
+     "window": "dark",
+     "preview": "previews/looks/look-august-arstotzka.webp",
+     "video": "previews/looks/look-august-arstotzka.mp4",
+     "install": "/plugin install look-august-arstotzka@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-ayu-light",
+     "title": "Ayu Light",
+     "window": "light",
+     "preview": "previews/looks/look-ayu-light.webp",
+     "video": "previews/looks/look-ayu-light.mp4",
+     "install": "/plugin install look-ayu-light@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-ayu-mirage",
+     "title": "Ayu Mirage",
+     "window": "dark",
+     "preview": "previews/looks/look-ayu-mirage.webp",
+     "video": "previews/looks/look-ayu-mirage.mp4",
+     "install": "/plugin install look-ayu-mirage@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-bear-theme",
+     "title": "Bear Theme",
+     "window": "dark",
+     "preview": "previews/looks/look-bear-theme.webp",
+     "video": "previews/looks/look-bear-theme.mp4",
+     "install": "/plugin install look-bear-theme@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-black",
+     "title": "Black",
+     "window": "dark",
+     "preview": "previews/looks/look-black.webp",
+     "video": "previews/looks/look-black.mp4",
+     "install": "/plugin install look-black@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-cobalt-next",
+     "title": "Cobalt Next",
+     "window": "dark",
+     "preview": "previews/looks/look-cobalt-next.webp",
+     "video": "previews/looks/look-cobalt-next.mp4",
+     "install": "/plugin install look-cobalt-next@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-cobalt2",
+     "title": "Cobalt2",
+     "window": "dark",
+     "preview": "previews/looks/look-cobalt2.webp",
+     "video": "previews/looks/look-cobalt2.mp4",
+     "install": "/plugin install look-cobalt2@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-code-blue",
+     "title": "Code Blue",
+     "window": "dark",
+     "preview": "previews/looks/look-code-blue.webp",
+     "video": "previews/looks/look-code-blue.mp4",
+     "install": "/plugin install look-code-blue@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-codestackr-theme",
+     "title": "Codestackr Theme",
+     "window": "dark",
+     "preview": "previews/looks/look-codestackr-theme.webp",
+     "video": "previews/looks/look-codestackr-theme.mp4",
+     "install": "/plugin install look-codestackr-theme@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-darcula",
+     "title": "Darcula",
+     "window": "dark",
+     "preview": "previews/looks/look-darcula.webp",
+     "video": "previews/looks/look-darcula.mp4",
+     "install": "/plugin install look-darcula@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-dark-low-contrast",
+     "title": "Dark Low Contrast",
+     "window": "dark",
+     "preview": "previews/looks/look-dark-low-contrast.webp",
+     "video": "previews/looks/look-dark-low-contrast.mp4",
+     "install": "/plugin install look-dark-low-contrast@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-deep-sea",
+     "title": "Deep Sea",
+     "window": "dark",
+     "preview": "previews/looks/look-deep-sea.webp",
+     "video": "previews/looks/look-deep-sea.mp4",
+     "install": "/plugin install look-deep-sea@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-dracula",
+     "title": "Dracula",
+     "window": "dark",
+     "preview": "previews/looks/look-dracula.webp",
+     "video": "previews/looks/look-dracula.mp4",
+     "install": "/plugin install look-dracula@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-electron",
+     "title": "Electron",
+     "window": "dark",
+     "preview": "previews/looks/look-electron.webp",
+     "video": "previews/looks/look-electron.mp4",
+     "install": "/plugin install look-electron@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-everforest-light",
+     "title": "Everforest Light",
+     "window": "light",
+     "preview": "previews/looks/look-everforest-light.webp",
+     "video": "previews/looks/look-everforest-light.mp4",
+     "install": "/plugin install look-everforest-light@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-everforest",
+     "title": "Everforest",
+     "window": "dark",
+     "preview": "previews/looks/look-everforest.webp",
+     "video": "previews/looks/look-everforest.mp4",
+     "install": "/plugin install look-everforest@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-field-lights",
+     "title": "Field Lights",
+     "window": "dark",
+     "preview": "previews/looks/look-field-lights.webp",
+     "video": "previews/looks/look-field-lights.mp4",
+     "install": "/plugin install look-field-lights@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-firefly-pro",
+     "title": "Firefly Pro",
+     "window": "dark",
+     "preview": "previews/looks/look-firefly-pro.webp",
+     "video": "previews/looks/look-firefly-pro.mp4",
+     "install": "/plugin install look-firefly-pro@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-firefox-dark",
+     "title": "Firefox Dark",
+     "window": "dark",
+     "preview": "previews/looks/look-firefox-dark.webp",
+     "video": "previews/looks/look-firefox-dark.mp4",
+     "install": "/plugin install look-firefox-dark@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-firefox-light",
+     "title": "Firefox Light",
+     "window": "light",
+     "preview": "previews/looks/look-firefox-light.webp",
+     "video": "previews/looks/look-firefox-light.mp4",
+     "install": "/plugin install look-firefox-light@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-frappe",
+     "title": "Frappe",
+     "window": "dark",
+     "preview": "previews/looks/look-frappe.webp",
+     "video": "previews/looks/look-frappe.mp4",
+     "install": "/plugin install look-frappe@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-github-dark",
+     "title": "Github Dark",
+     "window": "dark",
+     "preview": "previews/looks/look-github-dark.webp",
+     "video": "previews/looks/look-github-dark.mp4",
+     "install": "/plugin install look-github-dark@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-github-light",
+     "title": "Github Light",
+     "window": "light",
+     "preview": "previews/looks/look-github-light.webp",
+     "video": "previews/looks/look-github-light.mp4",
+     "install": "/plugin install look-github-light@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-gitpod-dark",
+     "title": "Gitpod Dark",
+     "window": "dark",
+     "preview": "previews/looks/look-gitpod-dark.webp",
+     "video": "previews/looks/look-gitpod-dark.mp4",
+     "install": "/plugin install look-gitpod-dark@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-gitpod-light",
+     "title": "Gitpod Light",
+     "window": "light",
+     "preview": "previews/looks/look-gitpod-light.webp",
+     "video": "previews/looks/look-gitpod-light.mp4",
+     "install": "/plugin install look-gitpod-light@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-gruvbox-light",
+     "title": "Gruvbox Light",
+     "window": "light",
+     "preview": "previews/looks/look-gruvbox-light.webp",
+     "video": "previews/looks/look-gruvbox-light.mp4",
+     "install": "/plugin install look-gruvbox-light@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-gruvbox",
+     "title": "Gruvbox",
+     "window": "dark",
+     "preview": "previews/looks/look-gruvbox.webp",
+     "video": "previews/looks/look-gruvbox.mp4",
+     "install": "/plugin install look-gruvbox@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-hack-the-box",
+     "title": "Hack The Box",
+     "window": "dark",
+     "preview": "previews/looks/look-hack-the-box.webp",
+     "video": "previews/looks/look-hack-the-box.mp4",
+     "install": "/plugin install look-hack-the-box@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-halcyon",
+     "title": "Halcyon",
+     "window": "dark",
+     "preview": "previews/looks/look-halcyon.webp",
+     "video": "previews/looks/look-halcyon.mp4",
+     "install": "/plugin install look-halcyon@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-horizon-bright",
+     "title": "Horizon Bright",
+     "window": "light",
+     "preview": "previews/looks/look-horizon-bright.webp",
+     "video": "previews/looks/look-horizon-bright.mp4",
+     "install": "/plugin install look-horizon-bright@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-horizon",
+     "title": "Horizon",
+     "window": "dark",
+     "preview": "previews/looks/look-horizon.webp",
+     "video": "previews/looks/look-horizon.mp4",
+     "install": "/plugin install look-horizon@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-jellyfish",
+     "title": "Jellyfish",
+     "window": "dark",
+     "preview": "previews/looks/look-jellyfish.webp",
+     "video": "previews/looks/look-jellyfish.mp4",
+     "install": "/plugin install look-jellyfish@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-kanagawa",
+     "title": "Kanagawa",
+     "window": "dark",
+     "preview": "previews/looks/look-kanagawa.webp",
+     "video": "previews/looks/look-kanagawa.mp4",
+     "install": "/plugin install look-kanagawa@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-latte",
+     "title": "Latte",
+     "window": "light",
+     "preview": "previews/looks/look-latte.webp",
+     "video": "previews/looks/look-latte.mp4",
+     "install": "/plugin install look-latte@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-lunar-pink",
+     "title": "Lunar Pink",
+     "window": "dark",
+     "preview": "previews/looks/look-lunar-pink.webp",
+     "video": "previews/looks/look-lunar-pink.mp4",
+     "install": "/plugin install look-lunar-pink@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-macchiato",
+     "title": "Macchiato",
+     "window": "dark",
+     "preview": "previews/looks/look-macchiato.webp",
+     "video": "previews/looks/look-macchiato.mp4",
+     "install": "/plugin install look-macchiato@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-macos-modern-dark-ventura-xcode-civic",
+     "title": "Macos Modern Dark Ventura Xcode Civic",
+     "window": "dark",
+     "preview": "previews/looks/look-macos-modern-dark-ventura-xcode-civic.webp",
+     "video": "previews/looks/look-macos-modern-dark-ventura-xcode-civic.mp4",
+     "install": "/plugin install look-macos-modern-dark-ventura-xcode-civic@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-macos-modern-light-ventura-xcode",
+     "title": "Macos Modern Light Ventura Xcode",
+     "window": "light",
+     "preview": "previews/looks/look-macos-modern-light-ventura-xcode.webp",
+     "video": "previews/looks/look-macos-modern-light-ventura-xcode.mp4",
+     "install": "/plugin install look-macos-modern-light-ventura-xcode@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-material-ocean",
+     "title": "Material Ocean",
+     "window": "dark",
+     "preview": "previews/looks/look-material-ocean.webp",
+     "video": "previews/looks/look-material-ocean.mp4",
+     "install": "/plugin install look-material-ocean@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-matrix",
+     "title": "Matrix",
+     "window": "dark",
+     "preview": "previews/looks/look-matrix.webp",
+     "video": "previews/looks/look-matrix.mp4",
+     "install": "/plugin install look-matrix@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-mayukai-mirage",
+     "title": "Mayukai Mirage",
+     "window": "dark",
+     "preview": "previews/looks/look-mayukai-mirage.webp",
+     "video": "previews/looks/look-mayukai-mirage.mp4",
+     "install": "/plugin install look-mayukai-mirage@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-min-dark",
+     "title": "Min Dark",
+     "window": "dark",
+     "preview": "previews/looks/look-min-dark.webp",
+     "video": "previews/looks/look-min-dark.mp4",
+     "install": "/plugin install look-min-dark@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-min-light",
+     "title": "Min Light",
+     "window": "light",
+     "preview": "previews/looks/look-min-light.webp",
+     "video": "previews/looks/look-min-light.mp4",
+     "install": "/plugin install look-min-light@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-mint-chocolate",
+     "title": "Mint Chocolate",
+     "window": "dark",
+     "preview": "previews/looks/look-mint-chocolate.webp",
+     "video": "previews/looks/look-mint-chocolate.mp4",
+     "install": "/plugin install look-mint-chocolate@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-mocha",
+     "title": "Mocha",
+     "window": "dark",
+     "preview": "previews/looks/look-mocha.webp",
+     "video": "previews/looks/look-mocha.mp4",
+     "install": "/plugin install look-mocha@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-monokai-vibrant",
+     "title": "Monokai Vibrant",
+     "window": "dark",
+     "preview": "previews/looks/look-monokai-vibrant.webp",
+     "video": "previews/looks/look-monokai-vibrant.mp4",
+     "install": "/plugin install look-monokai-vibrant@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-monokai",
+     "title": "Monokai",
+     "window": "dark",
+     "preview": "previews/looks/look-monokai.webp",
+     "video": "previews/looks/look-monokai.mp4",
+     "install": "/plugin install look-monokai@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-narutodark",
+     "title": "Narutodark",
+     "window": "dark",
+     "preview": "previews/looks/look-narutodark.webp",
+     "video": "previews/looks/look-narutodark.mp4",
+     "install": "/plugin install look-narutodark@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-netbeans-light-theme",
+     "title": "Netbeans Light Theme",
+     "window": "light",
+     "preview": "previews/looks/look-netbeans-light-theme.webp",
+     "video": "previews/looks/look-netbeans-light-theme.mp4",
+     "install": "/plugin install look-netbeans-light-theme@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-night-owl",
+     "title": "Night Owl",
+     "window": "dark",
+     "preview": "previews/looks/look-night-owl.webp",
+     "video": "previews/looks/look-night-owl.mp4",
+     "install": "/plugin install look-night-owl@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-night-pink",
+     "title": "Night Pink",
+     "window": "dark",
+     "preview": "previews/looks/look-night-pink.webp",
+     "video": "previews/looks/look-night-pink.mp4",
+     "install": "/plugin install look-night-pink@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-nightfox",
+     "title": "Nightfox",
+     "window": "dark",
+     "preview": "previews/looks/look-nightfox.webp",
+     "video": "previews/looks/look-nightfox.mp4",
+     "install": "/plugin install look-nightfox@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-noctis-lux",
+     "title": "Noctis Lux",
+     "window": "light",
+     "preview": "previews/looks/look-noctis-lux.webp",
+     "video": "previews/looks/look-noctis-lux.mp4",
+     "install": "/plugin install look-noctis-lux@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-noctis",
+     "title": "Noctis",
+     "window": "dark",
+     "preview": "previews/looks/look-noctis.webp",
+     "video": "previews/looks/look-noctis.mp4",
+     "install": "/plugin install look-noctis@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-nord-snow",
+     "title": "Nord Snow",
+     "window": "light",
+     "preview": "previews/looks/look-nord-snow.webp",
+     "video": "previews/looks/look-nord-snow.mp4",
+     "install": "/plugin install look-nord-snow@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-nord",
+     "title": "Nord",
+     "window": "dark",
+     "preview": "previews/looks/look-nord.webp",
+     "video": "previews/looks/look-nord.mp4",
+     "install": "/plugin install look-nord@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-one-dark",
+     "title": "One Dark",
+     "window": "dark",
+     "preview": "previews/looks/look-one-dark.webp",
+     "video": "previews/looks/look-one-dark.mp4",
+     "install": "/plugin install look-one-dark@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-one-monokai",
+     "title": "One Monokai",
+     "window": "dark",
+     "preview": "previews/looks/look-one-monokai.webp",
+     "video": "previews/looks/look-one-monokai.mp4",
+     "install": "/plugin install look-one-monokai@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-oxocarbon",
+     "title": "Oxocarbon",
+     "window": "dark",
+     "preview": "previews/looks/look-oxocarbon.webp",
+     "video": "previews/looks/look-oxocarbon.mp4",
+     "install": "/plugin install look-oxocarbon@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-palenight-theme",
+     "title": "Palenight Theme",
+     "window": "dark",
+     "preview": "previews/looks/look-palenight-theme.webp",
+     "video": "previews/looks/look-palenight-theme.mp4",
+     "install": "/plugin install look-palenight-theme@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-paper",
+     "title": "Paper",
+     "window": "light",
+     "preview": "previews/looks/look-paper.webp",
+     "video": "previews/looks/look-paper.mp4",
+     "install": "/plugin install look-paper@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-pink-cat-boo",
+     "title": "Pink Cat Boo",
+     "window": "dark",
+     "preview": "previews/looks/look-pink-cat-boo.webp",
+     "video": "previews/looks/look-pink-cat-boo.mp4",
+     "install": "/plugin install look-pink-cat-boo@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-pitch-black",
+     "title": "Pitch Black",
+     "window": "dark",
+     "preview": "previews/looks/look-pitch-black.webp",
+     "video": "previews/looks/look-pitch-black.mp4",
+     "install": "/plugin install look-pitch-black@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-plastic",
+     "title": "Plastic",
+     "window": "dark",
+     "preview": "previews/looks/look-plastic.webp",
+     "video": "previews/looks/look-plastic.mp4",
+     "install": "/plugin install look-plastic@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-poimandres",
+     "title": "Poimandres",
+     "window": "dark",
+     "preview": "previews/looks/look-poimandres.webp",
+     "video": "previews/looks/look-poimandres.mp4",
+     "install": "/plugin install look-poimandres@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-pop-n-lock-theme-by-luxcium",
+     "title": "Pop N Lock Theme By Luxcium",
+     "window": "dark",
+     "preview": "previews/looks/look-pop-n-lock-theme-by-luxcium.webp",
+     "video": "previews/looks/look-pop-n-lock-theme-by-luxcium.mp4",
+     "install": "/plugin install look-pop-n-lock-theme-by-luxcium@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-pycharm-original-theme",
+     "title": "Pycharm Original Theme",
+     "window": "dark",
+     "preview": "previews/looks/look-pycharm-original-theme.webp",
+     "video": "previews/looks/look-pycharm-original-theme.mp4",
+     "install": "/plugin install look-pycharm-original-theme@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-quiet-light-for-vsc",
+     "title": "Quiet Light For Vsc",
+     "window": "light",
+     "preview": "previews/looks/look-quiet-light-for-vsc.webp",
+     "video": "previews/looks/look-quiet-light-for-vsc.mp4",
+     "install": "/plugin install look-quiet-light-for-vsc@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-radical",
+     "title": "Radical",
+     "window": "dark",
+     "preview": "previews/looks/look-radical.webp",
+     "video": "previews/looks/look-radical.mp4",
+     "install": "/plugin install look-radical@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-rose-pine-dawn",
+     "title": "Rose Pine Dawn",
+     "window": "light",
+     "preview": "previews/looks/look-rose-pine-dawn.webp",
+     "video": "previews/looks/look-rose-pine-dawn.mp4",
+     "install": "/plugin install look-rose-pine-dawn@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-rose-pine",
+     "title": "Rose Pine",
+     "window": "dark",
+     "preview": "previews/looks/look-rose-pine.webp",
+     "video": "previews/looks/look-rose-pine.mp4",
+     "install": "/plugin install look-rose-pine@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-sakura",
+     "title": "Sakura",
+     "window": "light",
+     "preview": "previews/looks/look-sakura.webp",
+     "video": "previews/looks/look-sakura.mp4",
+     "install": "/plugin install look-sakura@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-slack-theme-aubergine-felipe-mendes",
+     "title": "Slack Theme Aubergine Felipe Mendes",
+     "window": "light",
+     "preview": "previews/looks/look-slack-theme-aubergine-felipe-mendes.webp",
+     "video": "previews/looks/look-slack-theme-aubergine-felipe-mendes.mp4",
+     "install": "/plugin install look-slack-theme-aubergine-felipe-mendes@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-slack-theme-aubergine",
+     "title": "Slack Theme Aubergine",
+     "window": "light",
+     "preview": "previews/looks/look-slack-theme-aubergine.webp",
+     "video": "previews/looks/look-slack-theme-aubergine.mp4",
+     "install": "/plugin install look-slack-theme-aubergine@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-snazzy-light",
+     "title": "Snazzy Light",
+     "window": "light",
+     "preview": "previews/looks/look-snazzy-light.webp",
+     "video": "previews/looks/look-snazzy-light.mp4",
+     "install": "/plugin install look-snazzy-light@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-snazzy-operator",
+     "title": "Snazzy Operator",
+     "window": "dark",
+     "preview": "previews/looks/look-snazzy-operator.webp",
+     "video": "previews/looks/look-snazzy-operator.mp4",
+     "install": "/plugin install look-snazzy-operator@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-solarized-dark",
+     "title": "Solarized Dark",
+     "window": "dark",
+     "preview": "previews/looks/look-solarized-dark.webp",
+     "video": "previews/looks/look-solarized-dark.mp4",
+     "install": "/plugin install look-solarized-dark@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-solarized-light",
+     "title": "Solarized Light",
+     "window": "light",
+     "preview": "previews/looks/look-solarized-light.webp",
+     "video": "previews/looks/look-solarized-light.mp4",
+     "install": "/plugin install look-solarized-light@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-synthwave",
+     "title": "Synthwave",
+     "window": "dark",
+     "preview": "previews/looks/look-synthwave.webp",
+     "video": "previews/looks/look-synthwave.mp4",
+     "install": "/plugin install look-synthwave@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-tokyo-night-storm",
+     "title": "Tokyo Night Storm",
+     "window": "dark",
+     "preview": "previews/looks/look-tokyo-night-storm.webp",
+     "video": "previews/looks/look-tokyo-night-storm.mp4",
+     "install": "/plugin install look-tokyo-night-storm@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-tokyo-night",
+     "title": "Tokyo Night",
+     "window": "dark",
+     "preview": "previews/looks/look-tokyo-night.webp",
+     "video": "previews/looks/look-tokyo-night.mp4",
+     "install": "/plugin install look-tokyo-night@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-ui-one-dark",
+     "title": "Ui One Dark",
+     "window": "dark",
+     "preview": "previews/looks/look-ui-one-dark.webp",
+     "video": "previews/looks/look-ui-one-dark.mp4",
+     "install": "/plugin install look-ui-one-dark@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-ui-one-light",
+     "title": "Ui One Light",
+     "window": "light",
+     "preview": "previews/looks/look-ui-one-light.webp",
+     "video": "previews/looks/look-ui-one-light.mp4",
+     "install": "/plugin install look-ui-one-light@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-vim-dark-medium",
+     "title": "Vim Dark Medium",
+     "window": "dark",
+     "preview": "previews/looks/look-vim-dark-medium.webp",
+     "video": "previews/looks/look-vim-dark-medium.mp4",
+     "install": "/plugin install look-vim-dark-medium@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-vim-light-medium",
+     "title": "Vim Light Medium",
+     "window": "light",
+     "preview": "previews/looks/look-vim-light-medium.webp",
+     "video": "previews/looks/look-vim-light-medium.mp4",
+     "install": "/plugin install look-vim-light-medium@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-vue-theme",
+     "title": "Vue Theme",
+     "window": "dark",
+     "preview": "previews/looks/look-vue-theme.webp",
+     "video": "previews/looks/look-vue-theme.mp4",
+     "install": "/plugin install look-vue-theme@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-winter-is-coming-dark-blue",
+     "title": "Winter Is Coming Dark Blue",
+     "window": "dark",
+     "preview": "previews/looks/look-winter-is-coming-dark-blue.webp",
+     "video": "previews/looks/look-winter-is-coming-dark-blue.mp4",
+     "install": "/plugin install look-winter-is-coming-dark-blue@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-winter-is-coming-light",
+     "title": "Winter Is Coming Light",
+     "window": "light",
+     "preview": "previews/looks/look-winter-is-coming-light.webp",
+     "video": "previews/looks/look-winter-is-coming-light.mp4",
+     "install": "/plugin install look-winter-is-coming-light@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-xcode-classic-dark",
+     "title": "Xcode Classic Dark",
+     "window": "dark",
+     "preview": "previews/looks/look-xcode-classic-dark.webp",
+     "video": "previews/looks/look-xcode-classic-dark.mp4",
+     "install": "/plugin install look-xcode-classic-dark@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "look-zenburn",
+     "title": "Zenburn",
+     "window": "dark",
+     "preview": "previews/looks/look-zenburn.webp",
+     "video": "previews/looks/look-zenburn.mp4",
+     "install": "/plugin install look-zenburn@desktop-themes-gallery",
+     "apply": null
+    },
+    {
+     "id": "looks-mocha",
+     "title": "Wardrobe",
+     "window": "dark",
+     "preview": "previews/looks/looks-mocha.webp",
+     "video": "previews/looks/looks-mocha.mp4",
+     "install": "/plugin install wardrobe@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "neon-city",
+   "title": "Neon City",
+   "official": false,
+   "status": "listed",
+   "repo": "FlorentGru/neon-city",
+   "url": "https://github.com/FlorentGru/neon-city/tree/c63b941c974801af5ce7946ceb7ee43f83d64a47",
+   "commit": "c63b941c974801af5ce7946ceb7ee43f83d64a47",
+   "author": "FlorentGru",
+   "license": "MIT",
+   "summary": "Neon City: a cyberpunk theme for Claude (desktop & mobile) with an animated rain backdrop",
+   "fanMadeOf": null,
+   "tags": [
+    "dark",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "neon-city",
+     "title": "Neon City",
+     "window": "dark",
+     "preview": "previews/neon-city/neon-city.webp",
+     "video": "previews/neon-city/neon-city.mp4",
+     "install": "/plugin install neon-city@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "night-meadow",
+   "title": "Night Meadow",
+   "official": false,
+   "status": "listed",
+   "repo": "zxmio/ClaudeTheme-Night-Meadow",
+   "url": "https://github.com/zxmio/ClaudeTheme-Night-Meadow/tree/53d603edf2202d65d0980dc662b79ed59c58c4aa",
+   "commit": "53d603edf2202d65d0980dc662b79ed59c58c4aa",
+   "author": "zxmio",
+   "license": "MIT",
+   "summary": "A pixel-art night meadow behind the chat: twinkling stars, fireflies and the odd shooting star.",
+   "fanMadeOf": null,
+   "tags": [
+    "dark",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "night-meadow",
+     "title": "Night Meadow",
+     "window": "dark",
+     "preview": "previews/night-meadow/night-meadow.webp",
+     "video": "previews/night-meadow/night-meadow.mp4",
+     "install": "/plugin install night-meadow@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "orange-kois",
+   "title": "Orange Kois",
+   "official": false,
+   "status": "listed",
+   "repo": "nabielyr/orange-kois",
+   "url": "https://github.com/nabielyr/orange-kois/tree/5b0c19a184b5c301fd15df13ef5d0e251dd6c37e",
+   "commit": "5b0c19a184b5c301fd15df13ef5d0e251dd6c37e",
+   "author": "nabielyr",
+   "license": "MIT",
+   "summary": "Orange Kois: a pixel-art koi pond theme for the Code tab of the Claude desktop app",
+   "fanMadeOf": null,
+   "tags": [
+    "dark",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "orange-kois",
+     "title": "Orange Kois",
+     "window": "dark",
+     "preview": "previews/orange-kois/orange-kois.webp",
+     "video": "previews/orange-kois/orange-kois.mp4",
+     "install": "/plugin install orange-kois@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "pamukkale",
+   "title": "Pamukkale",
+   "official": false,
+   "status": "listed",
+   "repo": "afsozer/pamukkale-tema",
+   "url": "https://github.com/afsozer/pamukkale-tema/tree/33b9ad24c02f8742a08048ad931d63ce6ef26a6d",
+   "commit": "33b9ad24c02f8742a08048ad931d63ce6ef26a6d",
+   "author": "afsozer",
+   "license": "MIT",
+   "summary": "The white travertine terraces of Pamukkale, by day in light windows and under the moon in dark ones.",
+   "fanMadeOf": null,
+   "tags": [
+    "light",
+    "dark",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "travertine",
+     "title": "Pamukkale",
+     "window": "both",
+     "preview": "previews/pamukkale/travertine-light.webp",
+     "video": "previews/pamukkale/travertine-light.mp4",
+     "install": "/plugin install pamukkale@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "penumbra-light",
+   "title": "Penumbra Light",
+   "official": false,
+   "status": "listed",
+   "repo": "choyongjoon/claude-penumbra-light",
+   "url": "https://github.com/choyongjoon/claude-penumbra-light/tree/b74d2abacacda0c76ba64b834074449ad552a109",
+   "commit": "b74d2abacacda0c76ba64b834074449ad552a109",
+   "author": "choyongjoon",
+   "license": "MIT",
+   "summary": "The Penumbra Light palette for the Claude desktop app.",
+   "fanMadeOf": null,
+   "tags": [
+    "light",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "penumbra",
+     "title": "Penumbra Light",
+     "window": "light",
+     "preview": "previews/penumbra-light/penumbra.webp",
+     "video": "previews/penumbra-light/penumbra.mp4",
+     "install": "/plugin install penumbra-light@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "pink-white",
+   "title": "Pink White",
+   "official": false,
+   "status": "listed",
+   "repo": "SamDScaread/claude-pink-white",
+   "url": "https://github.com/SamDScaread/claude-pink-white/tree/1c21a2d0752b007b3a8d6004b77d38dc7a6d35cc",
+   "commit": "1c21a2d0752b007b3a8d6004b77d38dc7a6d35cc",
+   "author": "SamDScaread",
+   "license": "MIT",
+   "summary": "A soft pink look for the Claude desktop app: a drifting pink wash behind the window and frosted white panels (Claude Code mod).",
+   "fanMadeOf": null,
+   "tags": [
+    "light",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "pink-white-drift",
+     "title": "Pink White",
+     "window": "light",
+     "preview": "previews/pink-white/pink-white-drift.webp",
+     "video": "previews/pink-white/pink-white-drift.mp4",
+     "install": "/plugin install pink-white@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "pixel-sweep-look",
+   "title": "Pixel Sweep",
+   "official": false,
+   "status": "listed",
+   "repo": "maksimTrs/pixel-sweep-look",
+   "url": "https://github.com/maksimTrs/pixel-sweep-look/tree/fa93c751246182b16ce3b09bf135d1e8facda17d",
+   "commit": "fa93c751246182b16ce3b09bf135d1e8facda17d",
+   "author": "maksimTrs",
+   "license": "MIT",
+   "summary": "A calm theme for the Claude desktop app: dim green pixel islands at night, soft blue pixels on cool paper by day.",
+   "fanMadeOf": null,
+   "tags": [
+    "light",
+    "dark",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "pixel-sweep",
+     "title": "Pixel Sweep Look",
+     "window": "both",
+     "preview": "previews/pixel-sweep-look/pixel-sweep-light.webp",
+     "video": "previews/pixel-sweep-look/pixel-sweep-light.mp4",
+     "install": "/plugin install pixel-sweep-look@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "project-scener",
+   "title": "Project Scener",
+   "official": false,
+   "status": "listed",
+   "repo": "alihaluk/project-scener",
+   "url": "https://github.com/alihaluk/project-scener/tree/32d5bdfa67a10df69bda6d155028c0451a56c6ce",
+   "commit": "32d5bdfa67a10df69bda6d155028c0451a56c6ce",
+   "author": "alihaluk",
+   "license": "MIT",
+   "summary": "Give every project its own look in the Claude desktop and mobile apps: a moving backdrop with matching colors. A Claude Code plugin.",
+   "fanMadeOf": null,
+   "tags": [
+    "light",
+    "dark",
+    "animated",
+    "reactive"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "tide",
+     "title": "Tide",
+     "window": "both",
+     "preview": "previews/project-scener/tide-light.webp",
+     "video": "previews/project-scener/tide-light.mp4",
+     "install": "/plugin install project-scener@desktop-themes-gallery",
+     "apply": "/scene tide"
+    },
+    {
+     "id": "night",
+     "title": "Night",
+     "window": "both",
+     "preview": "previews/project-scener/night-light.webp",
+     "video": "previews/project-scener/night-light.mp4",
+     "install": "/plugin install project-scener@desktop-themes-gallery",
+     "apply": "/scene night"
+    },
+    {
+     "id": "circuit",
+     "title": "Circuit",
+     "window": "both",
+     "preview": "previews/project-scener/circuit-light.webp",
+     "video": "previews/project-scener/circuit-light.mp4",
+     "install": "/plugin install project-scener@desktop-themes-gallery",
+     "apply": "/scene circuit"
+    },
+    {
+     "id": "terrain",
+     "title": "Terrain",
+     "window": "both",
+     "preview": "previews/project-scener/terrain-light.webp",
+     "video": "previews/project-scener/terrain-light.mp4",
+     "install": "/plugin install project-scener@desktop-themes-gallery",
+     "apply": "/scene terrain"
+    },
+    {
+     "id": "route",
+     "title": "Route",
+     "window": "both",
+     "preview": "previews/project-scener/route-light.webp",
+     "video": "previews/project-scener/route-light.mp4",
+     "install": "/plugin install project-scener@desktop-themes-gallery",
+     "apply": "/scene route"
+    }
+   ]
+  },
+  {
+   "slug": "quiet-sky",
+   "title": "Quiet Sky",
+   "official": false,
+   "status": "listed",
+   "repo": "AddDamm86/quiet-sky",
+   "url": "https://github.com/AddDamm86/quiet-sky/tree/08fe01319df86d1a324586aa4aae9b719bb37204",
+   "commit": "08fe01319df86d1a324586aa4aae9b719bb37204",
+   "author": "AddDamm86",
+   "license": "MIT",
+   "summary": "A deep-space backdrop for the Claude desktop app: stars, idling ASCII planets and roaming asteroids behind the chat.",
+   "fanMadeOf": null,
+   "tags": [
+    "dark",
+    "animated",
+    "reactive"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "quiet-sky-earth-venus-3-0",
+     "title": "Quiet Sky",
+     "window": "dark",
+     "preview": "previews/quiet-sky/quiet-sky-earth-venus-3-0.webp",
+     "video": "previews/quiet-sky/quiet-sky-earth-venus-3-0.mp4",
+     "install": "/plugin install quiet-sky@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "stardust-tank",
+   "title": "Stardust Tank",
+   "official": false,
+   "status": "listed",
+   "repo": "kurpsaki/stardust-tank",
+   "url": "https://github.com/kurpsaki/stardust-tank/tree/e85bae0258647c70675511ead698f6f3b6b25a47",
+   "commit": "e85bae0258647c70675511ead698f6f3b6b25a47",
+   "author": "kurpsaki",
+   "license": "MIT",
+   "summary": "A dark ASCII theme for the Claude desktop app: a tank of drifting stardust with ASCII goldfish.",
+   "fanMadeOf": null,
+   "tags": [
+    "dark",
+    "animated",
+    "reactive"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "stardust-tank",
+     "title": "Stardust Tank",
+     "window": "dark",
+     "preview": "previews/stardust-tank/stardust-tank.webp",
+     "video": "previews/stardust-tank/stardust-tank.mp4",
+     "install": "/plugin install stardust-tank@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "sunny-day-mascot",
+   "title": "Sunny Day",
+   "official": false,
+   "status": "listed",
+   "repo": "richyuen/sunny-day-mascot",
+   "url": "https://github.com/richyuen/sunny-day-mascot/tree/7685516332e4cc1128e0435843e3c4ed941e1972",
+   "commit": "7685516332e4cc1128e0435843e3c4ed941e1972",
+   "author": "richyuen",
+   "license": "MIT",
+   "summary": "A sunny-day animated theme for the Claude desktop app, with the orange mascot playing outside",
+   "fanMadeOf": null,
+   "tags": [
+    "light",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "sunny-day",
+     "title": "Sunny Day Mascot",
+     "window": "light",
+     "preview": "previews/sunny-day-mascot/sunny-day.webp",
+     "video": "previews/sunny-day-mascot/sunny-day.mp4",
+     "install": "/plugin install sunny-day-mascot@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "synthwave",
+   "title": "SynthWave '84",
+   "official": false,
+   "status": "listed",
+   "repo": "stillgbx/synthwave-claude",
+   "url": "https://github.com/stillgbx/synthwave-claude/tree/f8178cb45876c1b9dd9ebb196072ffc6dbaee759",
+   "commit": "f8178cb45876c1b9dd9ebb196072ffc6dbaee759",
+   "author": "stillgbx",
+   "license": "MIT",
+   "summary": "SynthWave '84 theme for Claude Desktop: the neon colors of the theme by Robb Owen, over an animated retro grid at sunset.",
+   "fanMadeOf": null,
+   "tags": [
+    "dark",
+    "animated"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "synthwave84-grid",
+     "title": "Synthwave84",
+     "window": "dark",
+     "preview": "previews/synthwave/synthwave84-grid.webp",
+     "video": "previews/synthwave/synthwave84-grid.mp4",
+     "install": "/plugin install synthwave84@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  },
+  {
+   "slug": "zifiri",
+   "title": "Zifiri",
+   "official": false,
+   "status": "listed",
+   "repo": "afsozer/zifiri-tema",
+   "url": "https://github.com/afsozer/zifiri-tema/tree/b8a15cfcbd4eb080d8812ffd1c56c346288ec645",
+   "commit": "b8a15cfcbd4eb080d8812ffd1c56c346288ec645",
+   "author": "afsozer",
+   "license": "MIT",
+   "summary": "A true-black theme: pitch-black surfaces and dimmed borders, no backdrop scene.",
+   "fanMadeOf": null,
+   "tags": [
+    "dark",
+    "still"
+   ],
+   "reviewed": "2026-11-16",
+   "themes": [
+    {
+     "id": "zifiri",
+     "title": "Zifiri",
+     "window": "dark",
+     "preview": "previews/zifiri/zifiri.webp",
+     "video": "previews/zifiri/zifiri.mp4",
+     "install": "/plugin install zifiri@desktop-themes-gallery",
+     "apply": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+Validating plugin manifest: /Users/fyx/Workspace/claude-desktop-themes/research/clones/briannaworkman__looks/plugins/look-kanagawa/.claude-plugin/plugin.json
+
+Validating hooks: /Users/fyx/Workspace/claude-desktop-themes/research/clones/briannaworkman__looks/plugins/look-kanagawa/hooks/hooks.json
+
+  ❯ ./register.tsx hooks: session.start, ui.render{component=Backdrop}
+  ❯ ./register.tsx calls: $.theme.set, $.ui.resolve
+
+Plugin directory checks for /Users/fyx/Workspace/claude-desktop-themes/research/clones/briannaworkman__looks/plugins/look-kanagawa. The plugin directory is the catalog that plugins are submitted to; this is a subset of what it runs.
+
+About these checks:
+
+  ❯ The repository root was taken to be /Users/fyx/Workspace/claude-desktop-themes/research/clones/briannaworkman__looks, the nearest parent folder with a .git folder or file. LICENSE was taken from it, because this plugin folder has none of its own. For a plugin submitted from a git repository, the repository root is the top folder of that repository, with only what is committed there, so check that the folder named above is that top folder.
+  ❯ hooks/hooks.json names a hooks module (a code file listed under `modules`). The plugin directory has rules of its own for such code, and these checks apply none of them, so passing here does not mean the directory accepts the plugin. The developer portal's own validation applies those rules.
+
+These checks found nothing to report in what they looked at. The notes above say what they did not look at or apply.
+
+The directory also runs a safety scan and a policy review that this command does not.
+
+✔ Validation passed

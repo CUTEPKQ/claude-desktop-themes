@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Horizon",
+  "repo": "Haworthiasa/horizon-claude",
+  "commit": "1d1f5be9f7143c3b0f5df93f8e72dea1d265d5f5",
+  "author": "Haworthiasa",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "A dithered planet-limb backdrop for Claude Code Desktop, lit for the time of day",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "horizon",
+      "themes": [
+        {
+          "id": "horizon",
+          "title": "Horizon",
+          "window": "dark",
+          "preview": "previews/horizon.webp",
+          "video": "previews/horizon.mp4"
+        }
+      ]
+    }
+  ]
+}

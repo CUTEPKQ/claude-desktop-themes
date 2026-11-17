@@ -1,0 +1,167 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Theme Examples",
+  "official": true,
+  "repo": "anthropics/claude-plugins-official",
+  "path": "plugins/theme-examples",
+  "commit": "b5b01ac4f889fec0c4c6bb89f27ca7c8574473f6",
+  "author": "Anthropic",
+  "license": "Apache-2.0",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "Anthropic's own example plugin: twenty animated scenes behind the chat, each made for a light or a dark window.",
+  "install": "/plugin install theme-examples@claude-plugins-official",
+  "tags": [
+    "light",
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "theme-examples",
+      "command": "/custom-theme",
+      "themes": [
+        {
+          "id": "honu-lagoon",
+          "title": "Honu Lagoon",
+          "window": "light",
+          "preview": "previews/honu-lagoon.webp",
+          "video": "previews/honu-lagoon.mp4"
+        },
+        {
+          "id": "koi-mosaic",
+          "title": "Koi Mosaic",
+          "window": "light",
+          "preview": "previews/koi-mosaic.webp",
+          "video": "previews/koi-mosaic.mp4"
+        },
+        {
+          "id": "halftone-dawn",
+          "title": "Halftone Dawn",
+          "window": "light",
+          "preview": "previews/halftone-dawn.webp",
+          "video": "previews/halftone-dawn.mp4"
+        },
+        {
+          "id": "halftone-dusk",
+          "title": "Halftone Dusk",
+          "window": "dark",
+          "preview": "previews/halftone-dusk.webp",
+          "video": "previews/halftone-dusk.mp4"
+        },
+        {
+          "id": "plotter-tide",
+          "title": "Plotter Tide",
+          "window": "light",
+          "preview": "previews/plotter-tide.webp",
+          "video": "previews/plotter-tide.mp4"
+        },
+        {
+          "id": "plotter-tide-night",
+          "title": "Plotter Tide, Night",
+          "window": "dark",
+          "preview": "previews/plotter-tide-night.webp",
+          "video": "previews/plotter-tide-night.mp4"
+        },
+        {
+          "id": "dither-dunes",
+          "title": "Dither Dunes",
+          "window": "light",
+          "preview": "previews/dither-dunes.webp",
+          "video": "previews/dither-dunes.mp4"
+        },
+        {
+          "id": "dither-dunes-night",
+          "title": "Dither Dunes Night",
+          "window": "dark",
+          "preview": "previews/dither-dunes-night.webp",
+          "video": "previews/dither-dunes-night.mp4"
+        },
+        {
+          "id": "paper-garden",
+          "title": "Paper Garden",
+          "window": "light",
+          "preview": "previews/paper-garden.webp",
+          "video": "previews/paper-garden.mp4"
+        },
+        {
+          "id": "paper-garden-kraft",
+          "title": "Paper Garden, Kraft",
+          "window": "dark",
+          "preview": "previews/paper-garden-kraft.webp",
+          "video": "previews/paper-garden-kraft.mp4"
+        },
+        {
+          "id": "night-reef",
+          "title": "Night Reef",
+          "window": "dark",
+          "preview": "previews/night-reef.webp",
+          "video": "previews/night-reef.mp4"
+        },
+        {
+          "id": "snow-pines",
+          "title": "Snow Pines",
+          "window": "dark",
+          "preview": "previews/snow-pines.webp",
+          "video": "previews/snow-pines.mp4"
+        },
+        {
+          "id": "braille-stars",
+          "title": "Braille Stars",
+          "window": "dark",
+          "preview": "previews/braille-stars.webp",
+          "video": "previews/braille-stars.mp4"
+        },
+        {
+          "id": "teletext-clouds",
+          "title": "Block Clouds",
+          "window": "dark",
+          "preview": "previews/teletext-clouds.webp",
+          "video": "previews/teletext-clouds.mp4"
+        },
+        {
+          "id": "vector-range",
+          "title": "Vector Range",
+          "window": "dark",
+          "preview": "previews/vector-range.webp",
+          "video": "previews/vector-range.mp4"
+        },
+        {
+          "id": "departure-board",
+          "title": "Departure Board",
+          "window": "dark",
+          "preview": "previews/departure-board.webp",
+          "video": "previews/departure-board.mp4"
+        },
+        {
+          "id": "blueprint",
+          "title": "Blueprint",
+          "window": "dark",
+          "preview": "previews/blueprint.webp",
+          "video": "previews/blueprint.mp4"
+        },
+        {
+          "id": "deep-water",
+          "title": "Deep Water",
+          "window": "dark",
+          "preview": "previews/deep-water.webp",
+          "video": "previews/deep-water.mp4"
+        },
+        {
+          "id": "aurora",
+          "title": "Aurora",
+          "window": "dark",
+          "preview": "previews/aurora.webp",
+          "video": "previews/aurora.mp4"
+        },
+        {
+          "id": "ember",
+          "title": "Ember",
+          "window": "dark",
+          "preview": "previews/ember.webp",
+          "video": "previews/ember.mp4"
+        }
+      ]
+    }
+  ]
+}

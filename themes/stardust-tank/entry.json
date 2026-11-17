@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Stardust Tank",
+  "repo": "kurpsaki/stardust-tank",
+  "commit": "e85bae0258647c70675511ead698f6f3b6b25a47",
+  "author": "kurpsaki",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "A dark ASCII theme for the Claude desktop app: a tank of drifting stardust with ASCII goldfish.",
+  "tags": [
+    "dark",
+    "animated",
+    "reactive"
+  ],
+  "plugins": [
+    {
+      "name": "stardust-tank",
+      "themes": [
+        {
+          "id": "stardust-tank",
+          "title": "Stardust Tank",
+          "window": "dark",
+          "preview": "previews/stardust-tank.webp",
+          "video": "previews/stardust-tank.mp4"
+        }
+      ]
+    }
+  ]
+}

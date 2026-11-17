@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Deep Sea",
+  "repo": "breyr/claude-deep-sea-theme",
+  "commit": "c9859f1b2da5b7d7dc9ae2baed7ff17d6586a1c4",
+  "author": "breyr",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "Animated deep-sea theme for the Claude desktop app: dot-matrix sea animals in shades of blue on black.",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "deep-sea",
+      "themes": [
+        {
+          "id": "deep-sea",
+          "title": "Deep Sea",
+          "window": "dark",
+          "preview": "previews/deep-sea.webp",
+          "video": "previews/deep-sea.mp4"
+        }
+      ]
+    }
+  ]
+}

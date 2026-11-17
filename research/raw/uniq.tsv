@@ -1,0 +1,371 @@
+449	baiblinocun1986/blender-ai-copilot-hub	2026-11-12	A multi-provider AI copilot hub for Blender—bring OpenAI, Anthropic Claude, Google Gemini, OpenRouter, OpenCode Zen, Ollama and custom endpoints into one hub of saved connections, with 27 supervised scene tools and a built-in MCP server. · blender-ai-copilot-hub · blender · blender 3d · blender addon · blender plugin · blender extension
+444	hitkeeen/blender-ai-mcp-addon	2026-11-12	AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.
+82	rohit3a/t3-clawd	2026-11-14	A Claude-inspired theme for T3 Code. One file, no fork.
+23	nineodernein/hisense-vidaa-clean-home	2026-11-12	Hisense VIDAA custom home screen: native app dock, animated wallpapers and focused DNS ad blocking. A reproducible Claude/Codex agent guide with firmware checks and rollback.
+13	ishuagrawal/claude-code-themes	2026-11-14	Animated themes for the Code tab of the Claude desktop app, built as Claude Code mods
+4	stillgbx/synthwave-claude	2026-11-14	SynthWave '84 theme for Claude Desktop: the neon colors of the theme by Robb Owen, over an animated retro grid at sunset.
+3	DorDeorz/claude-neon-city-theme	2026-11-14	Cyberpunk color theme mod for the Claude desktop app
+3	amirmushichge/interactive-poster-starter	2026-11-14	Build a four-scene interactive web poster with Codex or Claude Code. Includes the working BAD SITUATION demo and an LTX AlphaGen workflow.
+3	ball42/scruffyherdr	2026-11-13	A scene-dressed layout for Herdr that keeps your Claudes in view: urgency rail, grid, ten scenes. Unofficial fan project.
+3	nocashflow/claude-cyberpunk-themes	2026-11-14	Claude Code themes: 7 animated pixel-art cyberpunk themes for the Claude Code desktop app. Install once, switch with /neon.
+3	pursurer/claude-koi-backdrop	2026-11-14	A calm ASCII Koi pond behind your conversations in the Claude desktop app.
+2	ricozama121803/3ds-theme-studio	2026-11-13	Web app for making custom Nintendo 3DS Home Menu themes: pixel-exact preview, colours, music (incl. tab recording), sound effects, SD card install
+2	thefullctx/clodex	2026-11-12	A Hermes desktop skin — Claude warmth, Codex neutrals
+1	Django9944/antigravity-custom-themes	2026-11-14	🎨 Custom Themes for Google Antigravity IDE (macOS & Windows) — 12 Light/Dark Aurora Glassmorphism Themes, Zero-Resign ASAR Hook & Native Titlebar Sync | Google Antigravity 跨平台自定义毛玻璃主题
+1	DoctorMozg/mozg-godot-pipelines	2026-11-13	Godot 4 game-dev plugins for Claude Code and Codex: scenes, tests, assets, design, localisation, art, UI and audio.
+1	JStanoeva/brie-mine	2026-11-14	A buttery cheese-and-pink theme for the Claude desktop and mobile apps 🧀💖
+1	Javiervalenciam/cyberpunk-neon	2026-11-14	Dark cyberpunk look with neon-green accents and a slow particle backdrop for the Claude desktop app
+1	Khalilzhang0825/skill-curator	2026-11-13	Three-tier AI agent skill manager (Global Core, Project Workspace, Skill Vault with Scene Tags) for Codex, Claude Code & Antigravity
+1	LMJ-wakame/Gridea-Pro-Simpler	2026-11-12	An unofficial version of Gridea Pro customized for Super Extended Simple theme.
+1	Maria-Aleana-De-Leon/Open-Explainer	2026-11-14	Open-source toolkit for narrated explainer videos: your voice, your own mascot, word-timed scenes, lip sync, sound design and FFmpeg rendering, driven by Claude Code or Codex agent skills (public beta)
+1	Samuel871933/Prestaskill	2026-11-13	Skill pour agents IA (Claude Code, Codex, Copilot, Cursor…) : développement PrestaShop 1.6 à 9 — modules, overrides, hooks, thèmes, intégration de maquettes
+1	UNKNOWNREM/chibi-theme-for-claude-code	2026-11-14	A chibi companion for the Claude Code desktop app that changes picture with what Claude is doing. Q 版小人，依狀態自動換圖。
+1	XxRexRaptorxX/claude-second-screen	2026-11-13	Keep the chat free: the Claude desktop app's Browser pane opens in its own window, maximized on your second monitor.  When Claude starts a preview of your dev server, or you open the Browser pane yourself, this mod pops the pane out into its own window and maximizes that window on another monitor.
+1	apimodels/claude-fable-5-2-prompts	2026-11-12	145 things people made with Claude Fable 5.2 in its first week: Blender films, Three.js scenes, games, music and paintings written in code. Each credited and linked, with the prompt where the creator published it. English and 简体中文.
+1	cbeaujoin/omarchy-stuck-in-customs-theme	2026-11-13	Omarchy theme after Trey Ratcliff's Stuck in Customs portfolio - Aether-generated palette, 28 wallpapers, Temple of Heaven unlock screen
+1	cvdvs/claude-themes	2026-11-14	Animated dark themes for the Claude desktop app, one per kind of work, picked per chat.
+1	dolanexeee/kettu-max	2026-11-13	Kettu MAX — strongest Kettu-based modded Discord for iOS (Discord 353.0). Track 1: custom Serial Experiments Lain theme.
+1	erwancodes/claude-code-indie-hacker-theme	2026-11-14	A flat, near-black commit-grid backdrop for the Claude Code desktop app. One orange accent, no gradients.
+1	gdhub-io/character-forge-mcp	2026-11-12	MCP server and Claude Code plugin: characters whose every trait grows from one story — then concept art, scene, video, voice and music. For film, games, ads and books.
+1	hellobpdu/deep32	2026-11-14	A custom RAG engine that references local engineering documentation, themed like it just came out of the early '90's.
+1	jromainkrupa/claude-sidebar-status	2026-11-12	Claude Code mod: session state marks (needs answer, failed, background work) in the Claude desktop sidebar
+1	kumaranms7/Automated-Website-Modernization-Application	2026-11-12	Local portal and desktop app that redesigns existing websites with a Tailwind design kit while keeping their SEO: content, meta tags, links, forms and tracking are preserved and verified. Includes site audit, image optimisation, AI content, section customization, validation and deploy packaging.
+1	maksimTrs/pixel-sweep-look	2026-11-14	A calm theme for the Claude desktop app: dim green pixel islands at night, soft blue pixels on cool paper by day.
+1	nonamelx/morph	2026-11-12	Shape your Codex. Open-source themes, layouts, and customization tools for Codex Desktop.
+1	priyathamkat/claudemaxxing-backdrop	2026-11-14	An animated backdrop for the Claude desktop app: programming and AI words drift across the window while "Claudemaxxing..." is generated one token at a time.
+1	raymondzmc/thesis-skills	2026-11-14	Claude Code skills for turning a PhD student's published papers into a coherent LaTeX thesis: theme finding, write-critique-revise rounds with global rule memory, and consolidation.
+1	rickie-ribs/xword-plugin	2026-11-14	grid-guide: a Claude Code plugin that builds crossword grids from your theme words and prompt guidance, helps write and critique clues, and makes submission-ready PDFs.
+1	seanspfe/immortalwrt-builder	2026-11-13	Custom ImmortalWrt v25.12.2 firmware builder for x86_64 and GL.iNet GL-MT3000 with honk & vantage theme
+1	shadownrx/claude-desktop-themes	2026-11-12	Temas de color para Claude Desktop en macOS (no oficial)
+1	starryhope/omarchy-mods	2026-11-13	Unmaintained examples of Claude Code mods for the Omarchy desktop, plus a desktop app theme. For learning how to build your own; not for production use.
+1	we1jia/blue-whale-theme	2026-11-14	浅蓝海洋风 Claude Code 桌面端主题 mod：波浪、喷水鲸鱼和骑鲸少女
+1	xKrisSx/claude-aurora	2026-11-14	claude desktop aurora theme
+1	yashh1323/atelier-ui	2026-11-13	Modular frontend design skill (SKILL.md) for Antigravity, Claude Code, Codex & Cursor — adaptive intake, anti-slop theme dealing, static lint, and zero-dependency Chrome CDP QA.
+0	00015972/claude-aurora	2026-11-14	Aurora: a polar-night and arctic-dawn theme for the Claude desktop and mobile apps
+0	8pt-dev/8pt	2026-11-14	Make any AI model ship professional-grade UI: curated components, templates, themes, icons and Skills for Claude Code, Cursor, Codex and Trae via one MCP server and CLI.
+0	999mmartinn/persona-claude-themes	2026-11-14	
+0	A-z-i-z-z/end-portal-claude-theme	2026-11-15	End Portal theme mod for the Claude desktop app
+0	AG69075/claude-theme	2026-11-14	
+0	AbdullahElTiby/claude-galaxy-theme	2026-11-15	Galaxy: a deep-space theme for the Claude desktop app with a twinkling starfield
+0	AddDamm86/quiet-sky	2026-11-15	A deep-space backdrop for the Claude desktop app: stars, idling ASCII planets and roaming asteroids behind the chat.
+0	AdhamAbdElMaksoud/singularity-theme	2026-11-15	A living deep-space theme for Claude — a true-to-life Saturn, its moons, satellites, comets and rare celestial events over a calm, high-contrast dark palette.
+0	AdhamAl-Rifaie/flutter-three-page-app	2026-11-12	Flutter assignment: Home, About and Contact pages with named-route navigation, an image asset, icons, a custom theme and a BottomNavigationBar.
+0	AimarMerodo/claude-themes	2026-11-14	
+0	AkkiCode06/claude-backdrops	2026-11-14	The open-source theming kit for Claude Code: theme the desktop app without writing a mod. Pick, describe or paste colors. Community themes welcome.
+0	AlchKosac/BuddyBay	2026-11-13	Floating always-on-top island for Windows: animated buddies show your AI agents' state; chat with local Ollama or cloud models (Claude, OpenAI-compatible). Skins, autostart, auto-update.
+0	AnARCHIS12/claude-desktop-rouge-noir	2026-11-12	Thème rouge et noir libertaire pour Claude Desktop (non officiel)
+0	Aniond/duskhallow-theme	2026-11-14	A spooky moonlit theme for the Claude Code desktop app
+0	Anurag123rk/claude-grimoire-theme	2026-11-14	
+0	April423-zhu/claude-custom-themes	2026-11-14	Animated pixel-art backdrops and dark palettes for the Claude Code desktop app
+0	ArtemKudriaC/kindling	2026-11-14	Living backdrops for the Claude Code desktop app: the looks mod, nineteen themes
+0	Asmual/AS-Portfolio-Builder	2026-11-13	Choose a theme, customize your portfolio, connect your own domain, and publish your work online—without coding.
+0	Asmual/AS-Portfolio-Builder-Server	2026-11-13	Choose a theme, customize your portfolio, connect your own domain, and publish your work online—without coding.
+0	AyushChaurasia18/astroduck	2026-11-14	A black theme for the Claude desktop app with an animated pixel sky: planets, galaxies, black holes and astroducks
+0	Binimose/flutter-dynamic-theme-switcher	2026-11-14	Dynamic theme manager supporting Light, Dark, AMOLED Black, and custom user palettes.
+0	BombedByXander/voidify	2026-11-15	Voidify customizes Spotify desktop with a CLI, Marketplace, themes, and extension tools. Based on Spicetify.
+0	BraveToTheBone/Rarity_CustomPopups	2026-11-12	Standalone Addon for Rarity Collectors Edition with movable edit mode custom popups and options (dark theme)
+0	CODE-RAK/CozY-Time	2026-11-15	A beautifully designed all-in-one Clock, Stopwatch & Timer featuring 7 cozy themes, custom alarms, and automatic browser-based saving. ☕
+0	CRAN3O/craneo-3d-v4-theme	2026-11-14	CRANEO 3D v4 theme for the Claude desktop app
+0	CasketPizza/JetKVM-HDMI-Audio-Mod	2026-11-14	Custom JetKVM HDMI audio support, black theme and Fill Window mode with a modular PowerShell installer.
+0	CattywampusStudio/claude-visuals	2026-11-15	Mods that change how the Claude desktop app looks: themes, moving backgrounds and progress bars
+0	Clayton-WorK/mallcop-segway	2026-11-12	Paul Blart is on the scene. While Claude is thinking, he's on patrol. Plugin for Claude Desktop and Claude code
+0	CoolDev111/SpotifyUITweaker	2026-11-15	Custom CSS themes for Spotify, applied live with no refresh — Chrome extension + Windows/macOS launchers. Unofficial.
+0	Cozyuwu/mademoiselle-claude	2026-11-15	Mademoiselle Claude, la demoiselle qui a tout lu. A moving background theme for the Claude desktop app's Code tab.
+0	CreeperNewGamer/scratch-gui	2026-11-12	Customized TurboWarp Scratch GUI with draggable dialogs, Cat Blocks, and a steel-gray theme
+0	CristianInBits/museo-clawd	2026-11-14	Temas para la app de escritorio de Claude Code: doce escenas con su cristal y su paleta, en cuatro salas, elegidas en un Museo guiado por un Clawd pintor.
+0	Daii-Alhabibi/three_pages_app	2026-11-14	Flutter assignment with three pages, bottom navigation bar, and custom theme.
+0	Daizhdd/zcode-claude-style	2026-11-12	Claude Code Desktop look for the ZCode desktop client: warm editorial colour cards, Source Serif 4 + Noto Serif SC typography, Deepy whale, and a resident skin host.
+0	Dolcruz/claude-themes	2026-11-14	
+0	EJGCodes/snowy-village-theme	2026-11-15	A custom theme for Claude Code that includes a pixel-art night theme, a green aurora over snowy mountains, a lakeside village of log cabins, and Clawd in a beanie in a rowboat, all mirrored across a giant lake.
+0	Econut/ThunderCards	2026-11-13	Custom Cards View and EMBER theme for Thunderbird 160
+0	EdgarSantiago/dsh-theme-studio	2026-11-12	Custom HEX palettes and a theme editor for DeepSeek Harness.
+0	ElVaddy-lab/alongside-shopify-app	2026-11-13	Custom Shopify app (demo): cart add-on offers — embedded admin, theme app extension and a Discount Function in TypeScript
+0	Emodv/fosterslaw-site-code	2026-11-15	Custom WordPress theme and functionality for Fosters Law
+0	Errr0rr404/hive-night	2026-11-14	A free hexagon backdrop theme for the Claude desktop app
+0	Eshan276/demo-video-studio	2026-11-14	Claude Code skill: demo videos from your real product with burned-in subtitles, plus a local voice-over studio that re-times every scene to your voice
+0	EsscapadaBuilds/SceneDirector	2026-11-12	Conversational AI director for Blender: describe a scene, approve references, and it builds, animates and renders it. CLI, desktop app and Claude skill.
+0	FernandoMagnoMoreira/claude-code-astronomy-themes	2026-11-14	Eight animated astronomy themes for the Claude Code desktop app: star trails, night vision, star atlas, Webb nebula, moon, aurora, orbits and eclipse.
+0	FernandoMagnoMoreira/claude-code-cyberpunk-hud	2026-11-14	Seven animated cyberpunk HUD themes for the Claude Code desktop app, built as mods.
+0	FlorentGru/neon-city	2026-11-15	Neon City: a cyberpunk theme for Claude (desktop & mobile) with an animated rain backdrop
+0	Havoooc/Komari-Theme-LuminaPlus-Havoc	2026-11-13	Customized Komari-Theme-LuminaPlus isolated under short LuminaPlus-Havoc
+0	Havoooc/Komari-Theme-SAO-Havoc	2026-11-15	Customized standalone Komari-Theme-SAO with tri-carrier routes, traffic heatmap & backup sync track
+0	Haworthiasa/horizon-claude	2026-11-14	A dithered planet-limb backdrop for Claude Code Desktop, lit for the time of day
+0	HemalathaMadeswaran18/bubblegum-fizz	2026-11-14	A sweet pink Claude Code theme with iridescent bubbles
+0	Hridoy-31/arch-hridefined	2026-11-14	Minimal Arch setup with custom theming and automation.
+0	HyperTechDevelopment/opencode-claude-code-theme	2026-11-15	Tema personalizado do Claude Code, para seu Opencode
+0	Intruder9211/luxury-skate-shopify-theme	2026-11-12	password : 1234 Custom Shopify Online Store 2.0 Theme for StreetRide — featuring client-side filtering, custom account portal, video hero, and wishlist drawer.
+0	IsTincho/neon-coast	2026-11-14	Animated 80s neon-coast theme for the Claude desktop app
+0	JamesMDominguez/eztheme	2026-11-13	Themes as data: 15 app looks, 28 form looks and a Material 3 Studio theme, colour rules, contrast checks, layout tokens, and CSS custom properties. Zero dependencies.
+0	JanoAngulo/byahe-wordpress	2026-11-13	BYAHE: a fictional Philippine fintech site, designed as an HTML + Tailwind prototype and built as a custom WordPress block theme.
+0	JonasCupa/claude-theme-creation	2026-11-14	
+0	Jondude1/TableForge-Foundry	2026-11-13	TableForge for Foundry VTT v13 — a GM session-prep forge: generators, random tables, story outline, ideas bank, concepts board, sketch maps with Scene export, and a party loot sheet. Works fully offline; optional Claude/Ollama.
+0	KibbleCode/sylvumbr-grub-ventoy-theme	2026-11-13	A Pokemon Theme, Ventoy Custom Theme, Grub Custom Theme, Linux Bootloader Theme, Contact me If you want this taken down, Art by Sum
+0	KorroAi/seuil	2026-11-14	Automatic compaction for Claude Code between turns, above a threshold. Paper, bench on your own sessions, and a pixel-art campfire theme for Windows Terminal.
+0	KushagrIttan/sora-weather	2026-11-15	custom anime theme weather app for personal use
+0	Lebenoa/ROG6-Jailbreak	2026-11-14	KernelSU-root jailbreak & full customization guide for ASUS ROG Phone 6 (AI2201) — GhostLock root, patched Theme Engine, custom fonts, KernelSU module
+0	Leo-hub249/hacker-themes	2026-11-14	Hacker looks for Claude: code rain in six colors, a terminal typing by itself and a decrypting screen. Switch with /hack.
+0	LinXiaoTao/themecc	2026-11-15	Gallery and registry of Claude Code desktop and CLI themes. Unofficial.
+0	LoganMHawkins/space-coast	2026-11-14	Space Coast: a sunset, aurora and rocket-launch theme for the Claude desktop app
+0	Lord93jdiso/winlator-gsr	2026-11-12	Winlator 11.2 + Qualcomm Snapdragon GSR (SGSR1), frame generation, custom drivers, gold theme — Snapdragon 680 optimized
+0	MJony05/reels-montaj	2026-11-14	Claude Code plugin: professional Instagram Reels montaj (kinetic text, card-morph UI scenes, hook behind person, clean voice, parallel render)
+0	MagnusKos/LinuxThemes	2026-11-14	Just a bunch of reworked or custom themes and color schemes for Linux things. Mainly KDE Plasma 6 oriented.
+0	MarkoJauregui/claude-code-tokyo-night	2026-11-14	Tokyo Night colors for the Claude Code desktop app, as a mod
+0	Max028/Clarity-Custom-Edition	2026-11-15	A custom version of the Clarity theme for MyAnimeList with a more modern design. Made with Claude starting from the original Clarity code, all credit to the original project.
+0	Megumiiiiii/permawebos-custom	2026-11-13	PermawebOS node APK: LAN fallback when the tunnel is down, rose theme, version custom
+0	Mike-AIConsultant/ai-automation-society-plus-theme	2026-11-15	AI Automation Society Plus theme for the Claude desktop app: glowing moving backdrop, confetti and fireworks
+0	Misunderstood-Wookiee/Helixscreen_Themes	2026-11-15	Collection of my custom themes for Helixscreen
+0	MoemenMostafa/moshfilm	2026-11-13	Build short motion-graphics films with Claude Code: scenes, captions, narration, music and sound effects on one timeline; several aspect ratios; export to MP4/GIF.
+0	MohamedBechirMejri/claude-scene-themes	2026-11-14	Five animated dark themes for Claude Code desktop, switched with /scene
+0	MopicMP/minecraft-dev-skills	2026-11-14	Agent skills for Minecraft developers: Mojang skin upload, slim and classic arms, skin layouts and catalogues. For Claude Code, Codex and any agent that reads SKILL.md.
+0	Noschvie/tasmofleet-keycloak-theme	2026-11-13	Custom Keycloak login theme following the TasmoFleet design system. CSS-first, light/dark, responsive. Presentation only. Unofficial community project.
+0	PenicillinC3/opencode-claude-code-theme	2026-11-14	A local OpenCode Desktop plugin that adds a Claude-Code theme and Claude-style typography to OpenCode Desktop. / 一个本地 OpenCode Desktop 插件，为 OpenCode Desktop 添加 Claude-Code 主题和 Claude 风格的排版。
+0	Pfeif-Master/fox-arcana	2026-11-14	Custom AI tarot cards and web viewer with kitsune theming.
+0	Pigasor/claude-code-cyberpunk2077-theme	2026-11-14	Cyberpunk 2077 UI styled theme for Claude Code
+0	QGoos/santa_claudes	2026-11-15	Christmas Santa theme for Claude CLI.
+0	Qureshitech7/doodle-	2026-11-15	Make faceless history videos in a locked doodle style: scene-by-scene animation, 3D depth, and real-face characters. A Muse Agent Claude Code skill with a working Remotion template, prompts and character sheets.
+0	Ramdao/Claude-mod-themes	2026-11-13	Mods and themes for Claude CLI
+0	Retyung92/cozy-winter-looks	2026-11-15	Just a theme for claude i created! Nothing special🫡
+0	Rlizeify/local-scene-agent	2026-11-14	Self-configuring 'what should I do this weekend, where I live' agent for Claude: onboarding interview, taste profile, explainable event scoring, weekly digests, field notes, generated skills.
+0	RomashkaTea/claude-themes	2026-11-15	
+0	Ryukamy/ascii-sharks-theme	2026-11-14	Animated ASCII shark backdrop for the Claude Code desktop app
+0	S2km1337/monitor-theme-claude	2026-11-14	Claude 配色的 monitor 状态面板主题
+0	Sam-0712/OneCommander-Themes	2026-11-14	Custom TokyoNight theme for OneCommander
+0	SamDScaread/claude-pink-white	2026-11-15	A soft pink look for the Claude desktop app: a drifting pink wash behind the window and frosted white panels (Claude Code mod).
+0	Sanexxxx777/claude-mayak-theme	2026-11-15	Mayak: a cut-paper lighthouse theme for the Claude desktop app. Follows your system's light and dark mode.
+0	Schouwenaar/white-bengal	2026-11-14	claude code cute cat theme in pixel style
+0	SeatrrrSaturn/AbletonLiveThemeEditor	2026-11-15	Ableton Live 12 theme color editor - GUI preview, bilingual labels, custom schemes, one-file exe
+0	SimuraEpona/forest-mist	2026-11-14	A dusk pine forest theme for Claude Code, with drifting mist and fireflies
+0	SpaceMolt/claude-code-theme	2026-11-14	SpaceMolt theme for the Claude Code desktop app
+0	Sumit189/bat-cave	2026-11-14	A dark terminal theme for Claude Code: a spinning bat behind the chat with live clock, weather, map, feed and tool-call widgets
+0	Syed-AbdurRehmann/horror-serial-short	2026-11-14	Claude Code plugin: one idea → finished vertical horror serial short (script, ElevenLabs voice/SFX, three.js scene, captions, QA, delivery)
+0	T3NSA1/claude-themes	2026-11-14	
+0	TGlitch1/church-wordpress-theme	2026-11-14	Custom dark-mode WordPress theme for churches and communities: events, sermons, countdown and a contact inbox, all managed from the dashboard.
+0	TakumiKozakai/claude-custom-theme	2026-11-15	
+0	Tamara1001/claude-neon-rain	2026-11-14	Neon Rain: a dark neon theme for Claude Desktop with an animated ASCII city in the rain (mod)
+0	Tandzone/maison-rivage	2026-11-12	Fictional Madagascar boutique hotel — custom WordPress theme and booking plugin portfolio project
+0	Tanmaymaity17/discord-server-management-bot	2026-11-12	Custom Discord utility bot for Team Cobra: themed announcements, custom embeds and reusable saved templates, staff-only.
+0	Teogai/opencode-claude-theme	2026-11-15	Claude color theme for OpenCode Desktop: warm charcoal, cream text, coral accent.
+0	Tuguldurs526/liquid-glass-spicetify	2026-11-14	Premium liquid glass and chrome theme for Spotify with a live customization studio.
+0	Tushar-bioinfo/quiet-nebula	2026-11-14	A calm dark glyph-sky theme (mod) for the Claude desktop app
+0	Umbre-99/neon-koi-theme	2026-11-14	Japanese cyberpunk night look for the Claude desktop app: holographic koi over a neon city
+0	VienJunaid/pixel-scenery-studio	2026-11-14	Pixel-art live wallpapers for Omarchy, made with Claude: describe a scene, add reference images, get a seamless looping video.
+0	XdreaMs404/claude-code-empyree	2026-11-15	Empyrée: an animated, immersive theme for the Claude Code desktop app. Five living backdrops, tinted glass, and ornaments around the conversation.
+0	YanGranat/Hardcode_dark_mode	2026-11-13	Custom dark themes for websites, with whole-page or selected-block inversion, visual exceptions, and saved per-site rules.
+0	Zer0codestuff/cosmic-ascii	2026-11-15	A pure black Claude Code theme with an animated ASCII solar system
+0	aary1n/cc-blackhole	2026-11-14	Claude Desktop black hole theme
+0	adilasomaaa/webuild-skills	2026-11-15	Claude Code skills for building Webuild public-portal themes
+0	adriaansaeez/organic-story-engine	2026-11-12	Run a short-form series your audience lives in: followers become characters, comments become scenes, votes change the canon. Skills-first kit for Claude Code.
+0	adymire/CraftLayer	2026-11-12	CraftLayer — Build with taste. Engineer with precision. Open-source AI-agent skills for premium UI/UX: design intelligence, the Unslop anti-slop engine, themes, dashboards, AI chat interfaces & engineering standards. Selectively install into VS Code Copilot, OpenCode, Claude Code, Cursor & Codex
+0	afsozer/pamukkale-tema	2026-11-14	Pamukkale, a Claude Code desktop theme
+0	afsozer/zifiri-tema	2026-11-14	Zifiri, a true-black Claude Code desktop theme
+0	albatrosov/claude-theme-leonida	2026-11-14	
+0	alexzjss/clawd-companheiro	2026-11-15	Mascote em pixel art para o Claude Desktop no Windows: mod, Clawds na área de trabalho e uma central para contas, temas e skins.
+0	alhoseany/wp-pr-review	2026-11-12	Claude Code skill that reviews GitHub pull requests for WordPress plugins and themes and writes a local review.md.
+0	ali-saad-khan/shopify	2026-11-13	Four original Shopify themes (fashion, wellness, electronics, home) built on Dawn with custom Liquid sections, seeding tools and a scroll mascot.
+0	alifwebexcels-del/Quite-Amber-Theme	2026-11-12	vs code custom theme
+0	alihaluk/project-scener	2026-11-14	Give every project its own look in the Claude desktop and mobile apps: a moving backdrop with matching colors. A Claude Code plugin.
+0	amandamartin-dev/claude-mods	2026-11-14	Animated background themes for the Claude desktop app: Deep Field and Firefly Meadow.
+0	ammosu/claude-threejs-photoreal	2026-11-13	Claude Code plugin: 10 skills for procedural, photoreal three.js scenes (cloth, textures, props, trees, sky, baked GI, post, film). Adapted from room-at-dawn (MIT).
+0	anaCS-26/claude-themes	2026-11-15	Backdrop themes for the Claude Code desktop app. First up: Dunes Lite, a still dithered desert night.
+0	anand-reddi/Beatreel	2026-11-15	Make explainer reels from one prompt. A Claude Code / Codex skill that writes the script, voices it with a natural offline voice, puts every word on screen, animates each idea with 60 scene types and a presenter, and renders 9:16 or 16:9 videos. Free, open source, no API keys.
+0	andyluu93/claude-code-desktop-mods	2026-11-14	30 giao dien co hinh nen chuyen dong cho Claude Code tren Claude Desktop
+0	apimodels/gemini-4-carbon-prompts	2026-11-12	223 things people built and tested with Google's Gemini 4 Carbon: 3D scenes, games, simulations, films made in code, real bug fixes and same-prompt tests against Claude Fable 5.2 and Gemini 4 Argon. Each credited and linked, with the prompt where the creator published it. English and 简体中文.
+0	arasarkan/claude-xp-hills	2026-11-14	ASCII-art hills theme for Claude, inspired by the Windows XP wallpaper.
+0	arifbiswas/termx-cli	2026-11-15	One command terminal customizer: Oh My Zsh (mac/Linux) + Oh My Posh (Windows), auto-suggestions, theme picker, env, uninstall
+0	arjkul/vice-sunset	2026-11-14	A neon Florida-sunset theme for the Claude desktop and mobile apps, inspired by GTA VI's Vice City palette.
+0	aseeon/koicode	2026-11-14	Animated mosaic koi swimming behind the chat in the Claude Code desktop app: a Claude Code mod.
+0	ashrocket/ds2terminal	2026-11-13	Turn a design system into readable Apple Terminal themes. A Claude skill and a Python CLI.
+0	asifkhimani1111-oss/6d-themes	2026-11-12	Free 6D Mobile Themes PWA – Beautiful 3D themes, colorful icons, wallpapers, animations and custom colors for Android.
+0	banatic/marin-theme	2026-11-14	Kitagawa Marin claude code theme
+0	bassonrichard/holo-damascus	2026-11-14	A Claude theme: pearl white with prismatic Damascus contour lines, black foil in dark mode.
+0	beckhamwash/dsh-claude-workbench	2026-11-14	Claude-inspired workbench for the DeepSeek Harness Web GUI: warm editorial skin (Crimson Pro/DM Sans), 2-3 side-by-side conversations, selection-based side chat, quick light/dark switch.
+0	blackat-systems/tokyo-cyber-crab	2026-11-15	Mod para Claude Code: un panel en vivo con los pasos de Claude y un cangrejo pixelado cordobés, más un look de ciudad de neón. Español e inglés.
+0	bpet221/flex-rig	2026-11-12	Hand a Claude Code chat's coding work off to a second, always-on PC. A Claude Code desktop mod plus SSH scripts.
+0	breyr/claude-deep-sea-theme	2026-11-14	Animated deep-sea theme for the Claude desktop app: dot-matrix sea animals in shades of blue on black.
+0	briannaworkman/looks	2026-11-15	95 themes for the Claude desktop and mobile apps. Install them all and switch with /look, or install just one.
+0	btahir/tessera	2026-11-14	Rooms to read in. Twenty-five themes for the Claude Code desktop app, each one still while you read.
+0	buildwithbola/25squared-clothing	2026-11-14	25squared Clothing - Custom WordPress theme & Tailwind/Framer storefront
+0	buildwithbola/amani-wp	2026-11-14	Amani Living - Custom WordPress theme
+0	buildwithbola/daily-glow	2026-11-14	Daily Glow Skincare - Custom Shopify theme
+0	buildwithbola/daisy-chains-baroque	2026-11-14	Daisy Chains Baroque - Custom Shopify theme
+0	buildwithbola/eau	2026-11-14	EAU Decant - Custom Shopify theme
+0	buildwithbola/nardin	2026-11-14	Nardin - Custom Shopify theme
+0	buildwithbola/scent-suite	2026-11-14	Scent Suite - Custom Shopify theme
+0	byalex33/claudethemes	2026-11-15	Themes for the Claude desktop app, made by everyone. Preview, put one on with one paste, or upload your own. No accounts.
+0	carlos2024r3223rw/multilingual-wp-landing	2026-11-13	Custom multilingual WordPress landing page theme (ES/EN/FR) built with PHP, JavaScript ES6+, and CSS3
+0	carlos2024r3223rw/volcan-roasters-shopify-theme	2026-11-15	Custom Shopify Liquid theme & storefront for Volcán Roasters, a D2C specialty coffee brand from El Salvador. Built with Shopify CLI, dynamic AJAX cart drawer, and custom product metafields.
+0	cccr/claude-plugins	2026-11-13	Claude Code plugins: anti-slop, behind-the-scenes
+0	chiasabah/mesopotamia-theme	2026-11-14	A theme plugin for claude code. 
+0	chinosk6/Claude-Desktop-Bad-Apple	2026-11-15	Claude Desktop Custom Theme - Bad Apple!!
+0	choyongjoon/claude-penumbra-light	2026-11-14	Penumbra Light theme for the Claude desktop and mobile apps
+0	cjr03/GodCode	2026-11-13	A Claude Code status line with a King James Bible verse for every minute of the day, themed by the hour, alongside context, cache, usage, git state and cost.
+0	clonidine/clear-glass	2026-11-14	Claude Code mod: show theme scenes with no blur and no tinted film
+0	code-and-chaos-ai/claude-code-mods	2026-11-14	Mods for Claude Code by Code & Chaos: themes, panes and small tools that change how it looks and what it can do.
+0	codeROCK-IZZY/video-intelligence-platform	2026-11-12	Real-time video analytics on one CPU core: tracking (MOTA 0.815, IDF1 0.757 on held-out scenes), line counts, intrusion, abandoned objects, wrong-way vehicles; Claude answers questions about the alerts.
+0	crhy/spacedthemer	2026-11-13	A Theme Customization App for Spaced Linux and Compiz
+0	crimsoncrows/study-guide-frutified	2026-11-15	fruit themed customizable color coded study guide skill generator for Claude |  just for fun 
+0	cristiand395/claude-code-themes	2026-11-14	
+0	cuong404vn/claude-desktop-mods	2026-11-14	
+0	danarieel/hh-rtf2pdf	2026-11-15	Telegram bot that parses hh.ru RTF resumes and converts them into custom dark-themed PDFs. Built with Python, aiogram, and ReportLab.
+0	danieljan-design/dungeon-crypt	2026-11-14	A pixel-art dungeon crypt skin for the Claude desktop and mobile apps
+0	davidYichengWei/claude-maldives-theme	2026-11-14	A Maldives lagoon theme for the Claude desktop app, with Clawd sailing while Claude works
+0	davidwin44/sacred-theme	2026-11-15	Mary and Michael: a Catholic theme for the Claude desktop app
+0	ded-furby/starry-night	2026-11-14	Van Gogh's The Starry Night as Claude's backdrop, under frosted glass
+0	devopshelper/claude-style-deepseek	2026-11-12	Claude Code colors and transcript flow for DeepSeek Harness: warm palette, live thinking window, one-line tool calls, collapsible step summaries.
+0	dgrammatico/claude-desktop-nord	2026-11-13	Nord theme for the Claude desktop app on Windows, auto re-applied at every launch
+0	dimamingtrick/theme-picker	2026-11-14	Claude Code mod: /themes picker with Claude, Codex and VS Code themes, light and dark
+0	dmytro-khoma/portfolio	2026-11-13	Hand-written portfolio site: semantic HTML, layered CSS, vanilla JS, PHP 8 contact form, custom video player and a classic WordPress theme.
+0	dolanexeee/discord-plus	2026-11-12	Discord Plus — web-based modded Discord for iOS: WKWebView + themes + plugins + custom CSS. Sideload the unsigned .ipa with your own certificate.
+0	doublezz10/t3_themes	2026-11-15	Custom themes for T3 Code
+0	dragan0107/claude-themes	2026-11-14	
+0	edjubert/cadencr-plugin-lazygit	2026-11-12	Run official LazyGit in a CadencR custom tab, with conversation worktree context and theme synchronization.
+0	eidos-lab-fr/interview-synthesizer	2026-11-13	Turn user interview notes into themes, verbatim quotes and opportunities with Claude.
+0	elymas/claude-journey	2026-11-14	8-week Claude learning expedition with 217 scenes, 51 quizzes, and an editorial Field Notes design
+0	enuzzo/claude-looks	2026-11-14	Looks for the Claude desktop and mobile apps: themes and moving scenes, switched with /look.
+0	evillibrary/claude-scenes	2026-11-15	Animated backdrop themes for Claude Code: Mars at dusk, deep sea, rainforest. Switch with /scene.
+0	faiqhilman13/aurora-dawn	2026-11-14	A dithered pixel-art backdrop for the Claude desktop app: landscapes and city skylines that take turns, in light and dark
+0	faiqhilman13/backdrop-club	2026-11-15	Free community backdrops for the Claude desktop app: pixel-art cities and landscapes, light and dark, that keep your chat readable
+0	franksong2702/gflow-py	2026-11-13	Unofficial Python SDK, CLI, Agent Skill, and dual-mode MCP server (stdio + remote HTTP OAuth 2.1) for Google Flow (Veo 3.1, Omni 1.2 Flash, Nano Banana, Scene Builder)
+0	fredy-mederos/claude-themes	2026-11-14	
+0	furkanertrk/canli-tema	2026-11-14	Animated chat backdrops for Claude (11 themes) with a /tema picker
+0	gaiautoupload/ai-theme-map-claude	2026-11-12	
+0	gary21828/niri-waybar-mocha	2026-11-12	Custom Waybar config for niri with Catppuccin Mocha theme
+0	gg18966141298-crypt/cosmic-horizon	2026-11-14	Cosmic Horizon: an immersive deep-space theme for Claude Code
+0	gg18966141298-crypt/deep-sea	2026-11-14	A glowing deep-sea theme for Claude Code: jellyfish, coral and gentle motion
+0	gg18966141298-crypt/pixel-office	2026-11-14	Pixel-art home office theme for Claude Code: sunny day / lamp-lit night
+0	gil10101/mode	2026-11-15	A desktop command center for Claude Code: sessions, notes, Gmail, Slack and calendar, with the one thing that needs you in the MacBook notch.
+0	giulianusslourencon/herdr-config	2026-11-13	Personal Herdr config: Tomo Rubro layout and theme, wrath-* mods, Claude Code helper scripts and systemd units
+0	gr8tiwari94/Shubham-Tiwari	2026-11-14	Ecomexperts hiring test - Dawn theme with Gift Guidepage (custom banner + grid sections)
+0	hamymarnie/marnie-themes	2026-11-14	Themes for the Claude desktop and mobile apps.
+0	hamymarnie/mono-ascii	2026-11-14	Claude Code/Mobile theme.
+0	hanzlahabib/thread-film	2026-11-12	Make product videos where one line connects the screens. A Claude Code skill and a Remotion engine. Theme and colours adapt to your project.
+0	haozhanghz/tool-flow	2026-11-15	Whack-a-mole for Claude Code: a pixel-art backdrop for the Claude desktop app where Claude's crab whacks a mole for every tool call
+0	hoangkim28/omarchy-omaclaude-theme	2026-11-13	Claude Code-inspired dark theme for Omarchy
+0	hsu3046/aib-claude-themes	2026-11-15	Animated themes for the Claude Code desktop app — install in one click (EN/KO/JA)
+0	hsuhe/claude-seal-theme	2026-11-14	Claude Code 海豹主題：冰海動態背景與海豹配色
+0	iLrs9935/AEGIS	2026-11-13	Visual automation for Windows: 41 nodes, five themes, three connection styles, custom backgrounds, and English/Chinese UI. MIT licensed. Occasional maintenance.
+0	imjunseong958-droid/claude-theme-neon-city	2026-11-15	
+0	innerpulsenet/claude-innerpulse-theme	2026-11-14	The innerpulse look for Claude Code: carbon and paper palettes with animated backdrop scenes
+0	is-sam/ultra-dark	2026-11-14	Ultra dark theme mod for Claude: true-black page, near-black panels, dimmed borders.
+0	isometricfi/claude-theme	2026-11-15	
+0	jadhavnupur60-dev/theme-switcher	2026-11-12	React Theme Switcher using Context API and Custom Hooks
+0	jansengreat/hire-profile	2026-11-12	One-page WordPress theme for a developer job-seeking profile, edited in the Customizer.
+0	jentsnoek/Kaleido	2026-11-14	A Chrome extension for custom color themes on websites.
+0	jonrusso/claude-ascii-wallpapers	2026-11-15	Live block-character wallpapers for the Claude desktop app
+0	joselito404/cielo-estrellado	2026-11-15	Night-blue theme for the Claude Code desktop app with a starry sky backdrop drawn as pure vectors
+0	joshpocock/faceless-story-engine	2026-11-13	Five free Claude skills plus one that runs them all: one prompt in, a full faceless stick-figure story episode out (script, character, scenes, edit plan, thumbnail, Shorts).
+0	joshua-mike/anduril-hud	2026-11-14	Claude Code mod: black-and-lime defense-tech theme, orbital backdrop and live telemetry band
+0	jpang32/claude_summary_mod	2026-11-12	Vibe-coded Claude Desktop mod for summarizing Claude worktrees. Helping me review Claude's changes in a single view to speed up development workflow.
+0	juanchacon98/mcp-3dvista	2026-11-13	MCP 3DVista - Servidor MCP para crear skins y programar recorridos virtuales 3DVista con Claude. Sin dependencias.
+0	kamalrazzak/mhi-theme	2026-11-14	MHI Media theme mod for Claude
+0	kamioj/claude-picture-backdrop	2026-11-14	Claude Code skill: turn your own picture into a Claude Desktop backdrop mod, under the desktop's silent size limits
+0	khanhlop11/custom-your-antigravity	2026-11-15	Customize your Antigravity desktop app (Windows): themes with wallpaper and glass blur, plus external model providers. Unofficial mod.
+0	khoyga007/ClaudeSkin	2026-11-15	Live themes for the Claude desktop app: an animated koi pond under liquid glass, plus warm earth glass. Code-only, no app files touched.
+0	kienluu78/lzrc-theme	2026-11-15	LZRC Claude Code theme. Empty until Vera pushes it.
+0	kimjione1206/black-hole-theme	2026-11-14	A black hole backdrop for the Claude desktop app
+0	kleenestar-project/KleeneStar.Theme	2026-11-12	KleeneStar.Theme is a flexible theming library that provides a wide range of predefined themes for customizing the appearance and feel of an application.
+0	kumarsaarthak57-coder/Smart-Notch	2026-11-14	A sleek, Symbiote-themed dynamic desktop notch for Windows built with Python and PyQt6. Features Alt+Arrow hotkeys for an audio-reactive visualizer, instant multi-browser search, smart AI Hub window switching (Gemini, ChatGPT, Claude), RGB neon borders, and customizable UI settings.
+0	kurpsaki/stardust-tank	2026-11-15	A dark ASCII theme for the Claude desktop app: a tank of drifting stardust with ASCII goldfish.
+0	kylebfernandez/obs-theme-collection	2026-11-15	Custom OBS Studio themes for KyleAxity, Jellymisuu, and kimchivl, with manual setup and editing guides.
+0	kylewhirl/spoti-duo	2026-11-12	Duo-focused Spotify iOS customization: navigation, appearance and artwork-driven themes. GPL source only.
+0	leifshen/claude-desktop-backdrops	2026-11-14	Animated backdrops for the Claude desktop app (Code tab), plus a skill that designs new ones from your reference images. Unofficial.
+0	lennystepn-hue/atmos	2026-11-15	Five living looks for Claude Code on desktop: animated scenes that show you the session
+0	libaoming/night-sky	2026-11-14	Animated night sky backdrop for the Claude Code Desktop app
+0	lillycham/kourindou	2026-11-15	A little shop of themes for Claude Code on desktop
+0	lincleejun/ashen-ruins	2026-11-14	Ashen Ruins: an animated low-poly theme mod for the Claude Code desktop app
+0	llaonun/learninghub-theme	2026-11-14	LearningHub - custom WordPress theme for CA notes for students in Nepal.
+0	lorenzoferrante/claude-cozy-themes	2026-11-14	Chill, cozy, animated pixel-art themes for the Claude desktop and mobile apps, in light and dark.
+0	madannxd-jpg/InfernoTheme	2026-11-14	Translucent Frosted Glass Theme for Revenge with Custom Background Engine
+0	mahweep/claude-chat-themes	2026-11-15	Animated ASCII-tile themes for the Claude desktop app's Code tab
+0	maraphet/claude-dendy-theme	2026-11-14	
+0	markimoo09/claude-code-themes	2026-11-14	
+0	marknorland/the-booth	2026-11-14	A Claude Code theme in tribute to Jensen Huang: from a Denny's booth to the engine room of AI
+0	martingomezmejia-ctrl/spanwall	2026-11-14	Span one wallpaper across monitors by their physical layout, with photo calibration and a Claude Desktop extension
+0	mateomarottepro-afk/claude-saiyan-theme	2026-11-15	
+0	mheci/YourTube	2026-11-13	Client-side YouTube customization userscript: 200 themes, feed and comment filtering, playback tools and SponsorBlock, with no accounts and no telemetry.
+0	mhwtx/claude-themes	2026-11-14	
+0	miateo/claude-chat-bridge	2026-11-13	Let a normal Claude chat talk to Claude Code sessions: a Claude Code mod plus a local connector for the Claude desktop app.
+0	mileyAM/m3-original-theme	2026-11-14	MILEYM3DIA (M3) Custom Multi-Page WordPress Theme — Creative Agency, Music Production & Digital Media Production
+0	mrandika/erid-dome-claude-theme	2026-11-15	Project Hail Mary theme for Claude Code: Grace's dome on Erid as an animated pixel-art beach with day/night palettes. Rocky walks in and sings when Claude asks you a question.
+0	muchiny/cockpit-mods	2026-11-14	Mods Claude Code au thème cockpit spatial : bandeau d'instruments (status-band) et plan de vol de la session (plan-de-vol), avec leurs bancs qualité
+0	nabielyr/orange-kois	2026-11-15	Orange Kois: a pixel-art koi pond theme for the Code tab of the Claude desktop app
+0	naveengovind/claude-cinnamon	2026-11-13	Themes and extensions for the Claude desktop app on macOS, Spicetify-style
+0	nil-frontend/Work-Clock	2026-11-13	Custom Clock App with many themes also works offline
+0	nils44344/claude-code-themes	2026-11-15	81 free colour themes for the Claude Code terminal CLI, with a one-line plugin install. Unofficial, not affiliated with Anthropic.
+0	ninjaVroom/northline-elementor	2026-11-15	WordPress child theme and custom Elementor widgets for an operations advisory portfolio, with enquiries and booking.
+0	noelrohi/t3-themes	2026-11-15	Custom themes for T3 Code
+0	nogicode46/crush-themes	2026-11-14	Custom color themes for Crush
+0	normix93/voxel-animations	2026-11-14	A Claude skill for blocky voxel-style 3D scenes and animations in three.js: procedural pixel-art textures, an original builder character, block-by-block builds, explosions, day/night, and frame-exact video export (.mov with alpha, .mp4).
+0	octgiristya/Cybersecurity-FX	2026-11-15	Claude skill to edit video with cybersecurity theme.
+0	ohananaouchi-mi/ohana-iro	2026-11-15	Claude Code desktop theme: Ohana colors with falling snow and a Christmas scene
+0	oliside317-web/washi-theme	2026-11-15	A paper theme for the Claude desktop app: washi or white paper, a hemp-leaf binding, shoji window light that moves with the hour, and hand-drawn marks.
+0	omerFarukKazar/cozy-fireside	2026-11-14	A cozy fireside backdrop mod for the Claude desktop and mobile apps
+0	otavio0machado/claude-theme	2026-11-12	
+0	paraversal/mood-engine-claude	2026-11-14	Claude Code mod that paints the Claude desktop app with the active mood-engine theme
+0	pixelsunsetco/matrix-dashboard	2026-11-14	A Matrix look for Claude Code: green theme, digital rain, and a live session dashboard pane
+0	prabhakarambatkar193-commits/Theme-Switcher-Using-Sass-CSS-Custom-Properties-and-JavaScript	2026-11-14	
+0	pradnyatembhurnikar382/CODSOFT_TASKNO2	2026-11-15	Quotify – A simple and aesthetic quote app to explore daily inspiration, create, customize, and manage your own quotes with personalized themes.
+0	pravks7-ship-it/claude-2d-animation-skill	2026-11-12	Script analysis and scene breakdown. Character design and consistency. Storyboards with shot-by-shot descriptions. Character actions, expressions and lip-sync. Camera movements and transitions. Background and environment design. Animation timing and continuity. Image-generation and video-generation prompts.
+0	rahaman1721/narkk-shopify	2026-11-13	Shopify e-commerce theme development for NARKK | Liquid templates, custom sections, collection filtering, and storefront optimization
+0	rayenchatti/cinematic-3d-web	2026-11-14	A Claude skill for building cinematic, scroll-driven 3D scenes and websites that match what you picture: describe it, approve a shot-by-shot plan, get the scene.
+0	realRoc/dsh-screensaver	2026-11-15	macOS screen saver that keeps AI coding agents (Claude Code, Codex, DeepSeek Harness) running while you step away: Touch ID unlock, no sleep, lid-closed awake, live agent session themes. DeepSeek Harness plugin.
+0	reversedPF/velvet-claude-theme	2026-11-14	Velvet: a dark purple theme for the Claude app
+0	richyuen/sunny-day-mascot	2026-11-14	A sunny-day animated theme for the Claude desktop app, with the orange mascot playing outside
+0	rmd09/wallpaper-manager	2026-11-12	Made with Claude Code
+0	rooseveltrp/HarmonyThemeManager	2026-11-12	A custom UI theme manager for the Toonboom Harmony app!
+0	ruturajjena/claude-animate-pack	2026-11-13	Free Claude Code skills: redraw one scene in 10 animation styles and turn scripts into animated reels with HyperFrames. Setup guide PDF included.
+0	salahudinalyb/SalkarsaUI	2026-11-13	Mobile-first web design system with a Figma library, light and dark design tokens, a shadcn/ui and Tailwind v4 theme, and usage guides for developers and AI coding tools.
+0	salman-m-498/apex-learnsphere-theme	2026-11-15	Custom WordPress theme for Apex LearnSphere — multidisciplinary education & leadership consultancy
+0	sama045/corporate-wp-theme	2026-11-12	Custom WordPress theme for corporate websites, built with PHP, a modular structure, and responsive design.
+0	scottbaggett/herdr-mods	2026-11-12	Herdr desktop panels: agent asks inbox, MR/PR status, Claude+Codex usage, agent-bus areas
+0	sebakellner/brick-ui	2026-11-12	A component library built with Lit and TypeScript: web components shipped as plain custom elements, with a token-driven theming contract.
+0	sergbokarev95-arch/Magic-Glass-Color	2026-11-15	Custom Liquid Glass icon theme for HONOR MagicOS 11
+0	shadmanalve/notch-buddy	2026-11-13	A tiny creature that lives in your Windows notch. It shows live Claude Code status, music, a focus timer, quick launchers, and lets you ask Claude, with 9 eye styles and 10 themes.
+0	shotcowboystyle/wp-resume	2026-11-12	Resume as a WordPress block theme with custom Gutenberg blocks, shipped as a Playground blueprint
+0	shouryaz7611-source/Aura-TV-Launcher	2026-11-15	Aura TV is a smooth, modern Android TV launcher featuring a translucent liquid glass UI, a custom Control Centre for quick settings, an ambient standby clock screen, and rich wallpaper and theme customization.
+0	shuton-gif/mod-claude-desktop-code-nav	2026-11-15	nav bar UI for claude desktop code
+0	sinajason/KnightDesk	2026-11-13	Custom Windows taskbar and desktop widgets with 14 themes.
+0	sk100695-jpg/readlabel	2026-11-12	Evidence-based verdicts for food, skin care and hair care labels. A skill for Claude, ChatGPT and Codex.
+0	skadi00147/Limbus-10916-Claude	2026-11-15	《边狱公司》拇指父辈 罗佳 (10916) Claude 主题视觉替换皮肤 & 纯本地官服安装器 | Claude-themed visual skin pack & lightweight local installer for Limbus Company Rodion (10916)
+0	skadmlwls9455-pixel/Claude-chess-theme	2026-11-14	
+0	skthemaster/Claudeprojects	2026-11-15	A cinematic 3D animated rainy-night scene built with Three.js.
+0	snake393/blender-ai-deck	2026-11-13	Drive your Blender scenes from one AI chat deck. · blender · blender-addon · mcp · python · 3d-modeling · llm · model-context-protocol · 3d · blender-mcp · bpy · ai-agents · blender3d · claude-code · mcp-server · addon · ai · blender-extension · blender-python · 3d-automation · 3d-models · blender ai assistant · blender ai · ai for blender
+0	snerror/lich-king-theme	2026-11-15	Unofficial Wrath of the Lich King theme for Claude Code: Frostmourne-ice palette and an animated Icecrown night backdrop
+0	sobrien032/code-and-cosmos	2026-11-15	Animated code rain and black hole themes for the Claude Code desktop app, plus the app's hidden limits for animated scenes.
+0	ssprestigeconsultants/ssprestigeconsultants	2026-11-14	Official corporate website and custom WordPress theme for S&S PRESTIGE CONSULTANTS LLP (ssprestigeconsultants.com)
+0	stillgbx/miami26-claude	2026-11-14	Miami ‘26 color themes for Claude Desktop: Bay and Sunset palettes, each in dark and light, over an animated Miami seafront.
+0	stillgbx/voxel-drift-claude	2026-11-14	Voxel Drift for Claude Desktop: violet night and lavender dawn, over 3D voxel scenes where Pip, a small creature, follows Claude among the planets.
+0	swiftj/goelevenlabs	2026-11-14	ElevenLabs scene production as one static Go binary: multi-voice dialogue, music, ambience and SFX mixed into one file. MCP server for Claude Desktop/Code + CLI.
+0	swperb/clarity	2026-11-14	Clarity for Claude Desktop: a calm, high-legibility theme plus plugins for attention, safety, multi-session control and a live IDE pane. One-command install.
+0	syedaanoosha-36/animora	2026-11-13	An AI-powered 3D cartoon animation studio. Create characters, build cinematic scenes, animate stories, and produce cartoon videos with Claude AI.
+0	tanuu5/chindon-ad	2026-11-15	Claude Code デスクトップの会話の背景を、わざと最悪にする mod。たぬきのちんどん屋と、閉じられない広告 / A deliberately terrible backdrop mod for Claude Code Desktop: a tanuki chindon-ya parade and ads you can't close
+0	tanuu5/clawd-workroom	2026-11-14	Claude Code デスクトップの会話の背景を、高層階にある Clawd の作業部屋にする非公式ファンメイドの mod / An unofficial fan-made Claude Code desktop mod: Clawd's high-rise workroom as the backdrop behind your chat.
+0	tanuu5/jtc-mode	2026-11-15	Claude Code を、架空の「株式会社たぬき商事」（日本の伝統的な会社）にする mod。社訓・社歌・偽のキーロガー・稟議書 / A parody mod that turns Claude Code Desktop into a traditional Japanese company: precepts, a company song on every message, and a fake keylogger
+0	tasker-systems/claude-mods	2026-11-15	Claude Code mods from Tasker Systems: themes and interface changes for the desktop and mobile apps.
+0	taydevr/unity-software-documentation-skill	2026-11-12	Claude Code skill that documents Unity + web projects without opening the Editor: C4/UML, Unity-specific diagrams, prefab/scene/script cards, script reference and guides, Git history, HTML/PDF export. English or Spanish output.
+0	tedirdeja-dot/claude-SatelliteWallpaper_v4.1.7	2026-11-14	
+0	tfitton/steel-city	2026-11-14	Steel City: a black-and-gold look for the Claude desktop app (a Claude Code mod)
+0	thehydracipher/glyph-sea	2026-11-15	A light ocean theme for the Claude desktop app: a sea of code-glyph creatures behind your chat.
+0	thuongtin/awesome-claude-desktop-themes	2026-11-14	Curated list of unofficial themes, browser extensions, userstyles and tools for customizing Claude Desktop / claude.ai (not Claude Code)
+0	tiagokriok/herdr-triggers	2026-11-15	Cron, one-off and webhook triggers for any coding agent (Claude Code, Codex, Pi, OpenCode) in the Herdr desktop app. Go binary, TUI and panel mod.
+0	timothyouu/claude-code-themes	2026-11-15	An animated Golden Gate Bridge theme for Claude Code Desktop with automatic light and dark appearance
+0	tobyberry666/dsh-claude-style-skinmarket	2026-11-14	Wallpaper marketplace for DSH Desktop Claude Style: community wallpapers, local images and video.
+0	trancongtien406/flutter-fintech-ui	2026-11-14	Pixel-perfect responsive Flutter fintech/wallet UI: light & dark theme, custom-painted charts, clean architecture, phone/tablet/desktop
+0	treadingwell/claude-code-desktop-question-panel	2026-11-13	Claude Code mod: answer Claude's questions at your own pace in a panel beside the chat
+0	urviljoshi/claude-themes	2026-11-15	
+0	vanhoof/hermes-borealis-mocha	2026-11-15	Catppuccin aurora theme for Hermes Desktop: Mocha by night, Latte by day (port of claude-borealis)
+0	vbaadzhy-sys/inweb-claude-theme	2026-11-14	Тема Claude у кольорах брендбука Inweb 2026
+0	vibhu1508/claude-themes	2026-11-14	
+0	vicdotdevelop/claude-mod-icq-theme	2026-11-14	
+0	we1jia/gpt-violet-theme	2026-11-14	Claude Code 桌面端淡紫色主题：云海、弯月星光，御姐版和 Q 版两套紫龙少女可切换（纯矢量背景）
+0	williamcorsel/actual-tokyo-night	2026-11-13	Tokyo Night colour scheme as a custom theme for Actual Budget
+0	winchxyz/backdropkit	2026-11-15	Animated pixel-art themes for the Claude Code desktop app
+0	winchxyz/backlot	2026-11-14	Layered editor for Claude Code theme backdrops: pixel art, glyphs, gradients, GIFs
+0	wjlfish/dsh-claude-style	2026-11-13	DSH Claude Style 的二次开发版：基于 Nwflower/dsh-claude-style 0.20.3，定制侧栏顶栏、首页用量卡与账户用量面板
+0	wpgenius/wp-repo-standard	2026-11-14	Claude Code plugin: set up WordPress plugin and theme repos with automatic releases, a deploy switch, linked issues and a protected main.
+0	xiangerwu/claude-theme-icanfixthat	2026-11-14	
+0	yaohuangguan/claude-code-mods	2026-11-14	Sam Yao's Claude Code mods: themes, panels and more
+0	yekunsong/Moyu	2026-11-15	moyu（摸鱼）— a novel reader that hides in plain sight inside Claude Code: plain-text pages, your own theme, shared AI notes, one-key boss key.
+0	yo-l-an/claude-desktop-mods	2026-11-14	
+0	zxc1008533125/claude-themes	2026-11-15	
+0	zxmio/ClaudeTheme-Night-Meadow	2026-11-14	Claude Code 桌面版主题 mod：像素风夜空草地背景，星星闪烁、萤火虫和流星

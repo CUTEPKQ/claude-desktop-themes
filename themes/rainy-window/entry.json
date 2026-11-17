@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Rainy Window",
+  "repo": "ishuagrawal/claude-code-themes",
+  "commit": "ae7d9d6d9fb98b2409d26d405dfbc230f2be864a",
+  "author": "ishuagrawal",
+  "license": "MIT",
+  "status": "pending",
+  "reviewed": "2026-11-16",
+  "summary": "Animated themes for the Code tab of the Claude desktop app, built as Claude Code mods",
+  "tags": [
+    "light",
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "rainy-window",
+      "path": "themes/rainy-window",
+      "themes": [
+        {
+          "id": "rainy-window",
+          "title": "Rainy Window",
+          "window": "both",
+          "preview": "previews/rainy-window-light.webp",
+          "video": "previews/rainy-window-light.mp4"
+        }
+      ]
+    }
+  ]
+}

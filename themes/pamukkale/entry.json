@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Pamukkale",
+  "repo": "afsozer/pamukkale-tema",
+  "commit": "33b9ad24c02f8742a08048ad931d63ce6ef26a6d",
+  "author": "afsozer",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "The white travertine terraces of Pamukkale, by day in light windows and under the moon in dark ones.",
+  "tags": [
+    "light",
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "pamukkale",
+      "themes": [
+        {
+          "id": "travertine",
+          "title": "Pamukkale",
+          "window": "both",
+          "preview": "previews/travertine-light.webp",
+          "video": "previews/travertine-light.mp4"
+        }
+      ]
+    }
+  ]
+}

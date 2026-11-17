@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "End Portal",
+  "repo": "A-z-i-z-z/end-portal-claude-theme",
+  "commit": "0850430ad1d7a68ae4ce7a85ff1f9b260d0ca033",
+  "author": "A-z-i-z-z",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "Square stars drift up through layers of black, after the End Portal in Minecraft.",
+  "tags": [
+    "dark",
+    "animated",
+    "fan-made"
+  ],
+  "plugins": [
+    {
+      "name": "end-portal",
+      "themes": [
+        {
+          "id": "drift-9",
+          "title": "End Portal",
+          "window": "dark",
+          "preview": "previews/drift-9.webp",
+          "video": "previews/drift-9.mp4"
+        }
+      ]
+    }
+  ],
+  "fanMadeOf": "Minecraft"
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude Desktop Themes</title>
+  <meta name="description" content="Reviewed theme mods for the Code tab of the Claude desktop app, with a moving preview of each.">
+  <meta name="color-scheme" content="dark light">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>Claude Desktop Themes</h1>
+      <p class="lede">Backdrops and colors for the Code tab of the Claude desktop app. Each one is read, run and recorded before it is listed.</p>
+      <div class="install">
+        <code id="install-cmd"></code>
+        <button class="copy" data-copy-from="install-cmd" aria-label="Copy">Copy</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="bar" aria-label="Filters">
+    <div class="wrap bar-inner">
+      <div class="seg" role="radiogroup" aria-label="Window">
+        <button role="radio" aria-checked="true" data-window="all">All</button>
+        <button role="radio" aria-checked="false" data-window="dark">Dark</button>
+        <button role="radio" aria-checked="false" data-window="light">Light</button>
+      </div>
+      <button class="chip" aria-pressed="false" data-tag="reactive" title="The scene changes with what Claude is doing">Reactive</button>
+      <button class="chip" aria-pressed="false" data-tag="fan-made" title="Built on someone else's characters or artwork">Fan-made</button>
+      <input id="q" type="search" placeholder="Search" autocomplete="off" spellcheck="false">
+      <span id="count" class="count"></span>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <section id="grid" class="grid" aria-live="polite"></section>
+    <p id="empty" class="empty" hidden>Nothing matches.</p>
+  </main>
+
+  <footer class="wrap foot">
+    <a href="#" id="repo-link">GitHub</a>
+    <a href="#" id="criteria-link">What gets listed</a>
+    <a href="#" id="suggest-link">Suggest a theme</a>
+    <span>Community project, not made or endorsed by Anthropic. A mod runs with your permissions.</span>
+  </footer>
+
+  <dialog id="detail" aria-labelledby="d-title">
+    <div class="d-media">
+      <video id="d-video" muted loop playsinline autoplay></video>
+      <div class="seg d-kind" id="d-kind" role="radiogroup" aria-label="Window" hidden>
+        <button role="radio" aria-checked="true" data-kind="light">Light</button>
+        <button role="radio" aria-checked="false" data-kind="dark">Dark</button>
+      </div>
+    </div>
+    <div class="d-body">
+      <div class="d-head">
+        <div>
+          <h2 id="d-title"></h2>
+          <p id="d-by" class="muted"></p>
+        </div>
+        <button class="close" id="d-close" aria-label="Close">×</button>
+      </div>
+      <p id="d-summary"></p>
+      <div id="d-tags" class="tags"></div>
+      <div class="cmds" id="d-cmds"></div>
+      <div id="d-siblings" class="siblings"></div>
+      <p class="d-meta muted" id="d-meta"></p>
+    </div>
+  </dialog>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

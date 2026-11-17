@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Ashen Ruins",
+  "repo": "lincleejun/ashen-ruins",
+  "commit": "86505289c7f4e40bb0c2b5fad083462a10f6c424",
+  "author": "lincleejun",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "Ashen Ruins: an animated low-poly theme mod for the Claude Code desktop app",
+  "tags": [
+    "dark",
+    "animated",
+    "reactive"
+  ],
+  "plugins": [
+    {
+      "name": "ashen-ruins",
+      "themes": [
+        {
+          "id": "ruins",
+          "title": "Ashen Ruins",
+          "window": "dark",
+          "preview": "previews/ruins.webp",
+          "video": "previews/ruins.mp4"
+        }
+      ]
+    }
+  ]
+}

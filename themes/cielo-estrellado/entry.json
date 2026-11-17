@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Cielo Estrellado",
+  "repo": "joselito404/cielo-estrellado",
+  "commit": "a15d512414fd48cd6722be91d4a4e8ebd8c924de",
+  "author": "joselito404",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "Night-blue theme for the Claude Code desktop app with a starry sky backdrop drawn as pure vectors",
+  "tags": [
+    "dark",
+    "still"
+  ],
+  "plugins": [
+    {
+      "name": "cielo-estrellado",
+      "themes": [
+        {
+          "id": "cielo-fijo",
+          "title": "Cielo Estrellado",
+          "window": "dark",
+          "preview": "previews/cielo-fijo.webp",
+          "video": "previews/cielo-fijo.mp4"
+        }
+      ]
+    }
+  ]
+}

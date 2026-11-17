@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Night Meadow",
+  "repo": "zxmio/ClaudeTheme-Night-Meadow",
+  "commit": "53d603edf2202d65d0980dc662b79ed59c58c4aa",
+  "author": "zxmio",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "A pixel-art night meadow behind the chat: twinkling stars, fireflies and the odd shooting star.",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "night-meadow",
+      "themes": [
+        {
+          "id": "night-meadow",
+          "title": "Night Meadow",
+          "window": "dark",
+          "preview": "previews/night-meadow.webp",
+          "video": "previews/night-meadow.mp4"
+        }
+      ]
+    }
+  ]
+}

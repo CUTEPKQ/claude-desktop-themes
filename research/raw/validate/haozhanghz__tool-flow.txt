@@ -1,0 +1,35 @@
+Validating plugin manifest: /Users/fyx/Workspace/claude-desktop-themes/research/clones/haozhanghz__tool-flow/.claude-plugin/plugin.json
+
+  ❯ types ./types/index.d.ts declares on $: nothing (no EngineInterface member)
+  ❯ types ./types/index.d.ts declares state: tool-flow.flow, tool-flow.isOff, tool-flow.veil, tool-flow.mode, tool-flow.tick, tool-flow.demo
+
+Validating hooks: /Users/fyx/Workspace/claude-desktop-themes/research/clones/haozhanghz__tool-flow/hooks/hooks.json
+
+  ❯ ./register.tsx hooks: session.start, session.attach, command.run{command=tool-flow}, tool.call, ui.render{component=Backdrop}
+  ❯ ./register.tsx gating hook with .catch: command.run{command=tool-flow}
+  ❯ ./register.tsx gating hook with .catch: tool.call
+  ❯ ./register.tsx calls: $.clock.after (via play, settleLater), $.clock.now, $.command.register, $.session.surfaces, $.state.get, $.state.set, $.store.get (via greet, langOf), $.store.set, $.theme.clear (via hide), $.theme.set (via show), $.ui.backdrop (via hide, show), $.ui.resolve
+  ❯ ./register.tsx state writes: tool-flow.demo, tool-flow.flow, tool-flow.isOff, tool-flow.mode, tool-flow.tick, tool-flow.veil
+  ❯ ./register.tsx state reads: tool-flow.demo, tool-flow.flow, tool-flow.isOff, tool-flow.mode, tool-flow.tick, tool-flow.veil
+
+Plugin directory checks for /Users/fyx/Workspace/claude-desktop-themes/research/clones/haozhanghz__tool-flow. The plugin directory is the catalog that plugins are submitted to; this is a subset of what it runs.
+
+⚠ Found 1 plugin directory warning:
+
+  ❯ .claude-plugin/plugin.json icon: No icon (ICON_MISSING). No icon found in the plugin. The validator looked for `icon` in plugin.json and for a file at .claude-plugin/icon.png or .svg, assets/icon.png or .svg, or a similar path.
+    Fix: Add a square PNG to the plugin folder at .claude-plugin/icon.png, or set `icon` in plugin.json to the path of a square PNG or JPEG in the plugin: 512 to 2048 px on each side, under 2 MB. SVG and WebP are not accepted. That file may become the listing icon only once: the first time the plugin is saved or submitted in the developer portal. Adding or changing it later does not change the icon.
+
+About these checks:
+
+  ❯ hooks/hooks.json names a hooks module (a code file listed under `modules`). The plugin directory has rules of its own for such code, and these checks apply none of them, so passing here does not mean the directory accepts the plugin. The developer portal's own validation applies those rules.
+
+These plugin directory checks do not change the result below.
+
+The directory also runs a safety scan and a policy review that this command does not.
+
+ℹ Advice (does not change the verdict):
+
+  ❯ /Users/fyx/Workspace/claude-desktop-themes/research/clones/haozhanghz__tool-flow/README.md: This README has no line that installs "tool-flow" from a marketplace. Add the install line, which works in one step on Claude Code 2.1.275 or later. Validate the folder that holds its marketplace.json to have <owner>/<repo> filled in, and the name its marketplace lists it under.
+      /plugin install tool-flow --marketplace <owner>/<repo>
+
+✔ Validation passed

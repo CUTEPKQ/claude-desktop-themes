@@ -1,0 +1,33 @@
+name: Suggest a theme
+description: Suggest a theme mod for the list, yours or someone else's, or ask for a listed theme to be updated.
+title: "Suggest: "
+labels: [suggestion]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Repository
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: author
+    attributes:
+      label: Are you the author?
+      options: ["Yes", "No"]
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything we should know
+      description: Which themes are in it, whether it reacts to what Claude is doing, whose artwork it is built on.
+  - type: checkboxes
+    id: criteria
+    attributes:
+      label: Before you submit
+      options:
+        - label: It only changes colors, the backdrop and the glass (see CRITERIA.md).
+          required: true
+        - label: The repository has an open source license.
+          required: true

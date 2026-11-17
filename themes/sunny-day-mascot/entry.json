@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Sunny Day",
+  "repo": "richyuen/sunny-day-mascot",
+  "commit": "7685516332e4cc1128e0435843e3c4ed941e1972",
+  "author": "richyuen",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "A sunny-day animated theme for the Claude desktop app, with the orange mascot playing outside",
+  "tags": [
+    "light",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "sunny-day-mascot",
+      "themes": [
+        {
+          "id": "sunny-day",
+          "title": "Sunny Day Mascot",
+          "window": "light",
+          "preview": "previews/sunny-day.webp",
+          "video": "previews/sunny-day.mp4"
+        }
+      ]
+    }
+  ]
+}

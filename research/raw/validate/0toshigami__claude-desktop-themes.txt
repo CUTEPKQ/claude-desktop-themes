@@ -1,0 +1,39 @@
+Validating marketplace manifest: /Users/fyx/Workspace/claude-desktop-themes/research/clones/0toshigami__claude-desktop-themes/.claude-plugin/marketplace.json
+
+⚠ Found 1 warning:
+
+  ❯ plugins[0].name: Plugin name "themes-for-claude" reads as one of Anthropic's own. Name it for what it does.
+
+Validating plugin: /Users/fyx/Workspace/claude-desktop-themes/research/clones/0toshigami__claude-desktop-themes/.claude-plugin/plugin.json
+
+⚠ Found 1 warning:
+
+  ❯ name: Plugin name "themes-for-claude" reads as one of Anthropic's own. Name it for what it does. If this is one of Anthropic's own plugins, validate the marketplace that lists it.
+
+  ❯ types ./types/index.d.ts declares on $: nothing (no EngineInterface member)
+  ❯ types ./types/index.d.ts declares state: themes-for-claude.current, themes-for-claude.setup, themes-for-claude.motion, themes-for-claude.speed, themes-for-claude.cell, themes-for-claude.veil, themes-for-claude.isStripOpen, themes-for-claude.tab, themes-for-claude.confirmRemove
+
+Validating hooks: /Users/fyx/Workspace/claude-desktop-themes/research/clones/0toshigami__claude-desktop-themes/hooks/hooks.json
+
+  ❯ ./register.tsx hooks: session.start, command.run{command=themes}, ui.render{component=AbovePrompt}, turn.start, classic.PermissionRequest, tool.call, turn.complete
+  ❯ ./register.tsx answers its own command: command.run{command=themes}
+  ❯ ./register.tsx gating hook without .catch: classic.PermissionRequest
+  ❯ ./register.tsx gating hook with .catch: tool.call
+  ❯ ./register.tsx calls: $.command.register, $.env.get (via check, claudeData, hostOf), $.fs.exists (via claudeData, hostOf, install, loadMine, remove), $.fs.list (via build, claudeData, loadMine, remove), $.fs.read, $.fs.write (via install, pick, rebuild, remove, setProfile, signal), $.process.run (via clearProfile, remove, setProfile), $.prompt.fill (via makeOwn), $.prompt.read (via makeOwn), $.state.get, $.state.set, $.ui.resolve, $.ui.status, $.ui.toast (via install, makeOwn, pick, rebuild, remove)
+  ❯ ./register.tsx env writes: nothing
+  ❯ ./register.tsx env reads: APPDATA, HOME, LOCALAPPDATA, REACT_PROFILE, USERPROFILE
+  ❯ ./register.tsx state writes: themes-for-claude.cell, themes-for-claude.confirmRemove, themes-for-claude.current, themes-for-claude.isStripOpen, themes-for-claude.motion, themes-for-claude.setup, themes-for-claude.speed, themes-for-claude.tab, themes-for-claude.veil
+  ❯ ./register.tsx state reads: themes-for-claude.cell, themes-for-claude.confirmRemove, themes-for-claude.current, themes-for-claude.isStripOpen, themes-for-claude.motion, themes-for-claude.setup, themes-for-claude.speed, themes-for-claude.tab, themes-for-claude.veil
+
+Plugin directory checks for /Users/fyx/Workspace/claude-desktop-themes/research/clones/0toshigami__claude-desktop-themes. The plugin directory is the catalog that plugins are submitted to; this is a subset of what it runs.
+
+About these checks:
+
+  ❯ This folder also holds a marketplace manifest. The plugin directory treats such a folder as a plugin, so these checks cover only the plugin in this folder. To check another plugin that the marketplace lists, run validate on that plugin's folder.
+  ❯ hooks/hooks.json names a hooks module (a code file listed under `modules`). The plugin directory has rules of its own for such code, and these checks apply none of them, so passing here does not mean the directory accepts the plugin. The developer portal's own validation applies those rules.
+
+These checks found nothing to report in what they looked at. The notes above say what they did not look at or apply.
+
+The directory also runs a safety scan and a policy review that this command does not.
+
+✔ Validation passed with warnings

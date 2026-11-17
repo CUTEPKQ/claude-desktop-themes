@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Neon Rain",
+  "repo": "Tamara1001/claude-neon-rain",
+  "commit": "ef41f64f07e215d4fae4560f9379147da47c2016",
+  "author": "Tamara1001",
+  "license": "MIT",
+  "status": "pending",
+  "reviewed": "2026-11-16",
+  "summary": "Neon Rain: a dark neon theme for Claude Desktop with an animated ASCII city in the rain (mod)",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "neon-rain",
+      "themes": [
+        {
+          "id": "neon-rain",
+          "title": "Neon Rain",
+          "window": "dark",
+          "preview": "previews/neon-rain.webp",
+          "video": "previews/neon-rain.mp4"
+        }
+      ]
+    }
+  ]
+}

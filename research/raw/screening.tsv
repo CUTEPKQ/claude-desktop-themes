@@ -1,0 +1,104 @@
+repo	stars	license	plugins	reactive	flags	verdict	desc
+00015972/claude-aurora	0	-	1		NO-LICENSE	needs-license	Aurora: a polar-night and arctic-dawn theme for the Claude desktop and mobile apps
+0toshigami/claude-desktop-themes	32	MIT	1	classic.PermissionRequest|tool.call|turn.complete|turn.start	NO-THEME-API RISKY:$.fs.write|$.process.run READS:$.fs.list|$.fs.read ENV:APPDATA|HOME|LOCALAPPDATA|REACT_PROFILE|USERPROFILE SRC:injects-extension	exclude	Themes and live ASCII wallpapers for Claude Desktop
+A-z-i-z-z/end-portal-claude-theme	0	MIT	1			pass	End Portal theme mod for the Claude desktop app
+AbdullahElTiby/claude-galaxy-theme	0	MIT	1			pass	Galaxy: a deep-space theme for the Claude desktop app with a twinkling starfield
+AddDamm86/quiet-sky	0	MIT	1	prompt.submit		pass	A deep-space backdrop for the Claude desktop app: stars, idling ASCII planets and roaming asteroids behind the chat.
+Aniond/duskhallow-theme	0	-	1		NO-LICENSE	needs-license	A spooky moonlit theme for the Claude Code desktop app
+April423-zhu/claude-custom-themes	0	MIT	4			pass	Animated pixel-art backdrops and dark palettes for the Claude Code desktop app
+ArtemKudriaC/kindling	0	MIT	1	session.append|turn.complete|turn.start		pass	Living backdrops for the Claude Code desktop app: the looks mod, nineteen themes
+AyushChaurasia18/astroduck	0	MIT	1			pass	A black theme for the Claude desktop app with an animated pixel sky: planets, galaxies, black holes and astroducks
+CRAN3O/craneo-3d-v4-theme	0	-	1		NO-LICENSE	needs-license	CRANEO 3D v4 theme for the Claude desktop app
+CattywampusStudio/claude-visuals	0	MIT	1	prompt.submit|tool.call	EXTRA-UI:AssistantMessage|Pane|$.ui.open	exclude	Mods that change how the Claude desktop app looks: themes, moving backgrounds and progress bars
+Cozyuwu/mademoiselle-claude	0	MIT	1		EXTRA-UI:AssistantMessage|Spinner|UserMessage	exclude	Mademoiselle Claude, la demoiselle qui a tout lu. A moving background theme for the Claude desktop app's Code tab.
+DorDeorz/claude-neon-city-theme	3	NOASSERTION	1		NO-LICENSE	needs-license	Cyberpunk color theme mod for the Claude desktop app
+Errr0rr404/hive-night	0	MIT	1			pass	A free hexagon backdrop theme for the Claude desktop app
+FernandoMagnoMoreira/claude-code-astronomy-themes	0	MIT	1			pass	Eight animated astronomy themes for the Claude Code desktop app: star trails, night vision, star atlas, Webb nebula, moon, aurora, orbits and eclipse.
+FernandoMagnoMoreira/claude-code-cyberpunk-hud	0	MIT	2			pass	Seven animated cyberpunk HUD themes for the Claude Code desktop app, built as mods.
+FlorentGru/neon-city	0	MIT	1			pass	Neon City: a cyberpunk theme for Claude (desktop & mobile) with an animated rain backdrop
+Haworthiasa/horizon-claude	0	MIT	1			pass	A dithered planet-limb backdrop for Claude Code Desktop, lit for the time of day
+IsTincho/neon-coast	0	MIT	1			pass	Animated 80s neon-coast theme for the Claude desktop app
+JStanoeva/brie-mine	1	MIT	1			pass	A buttery cheese-and-pink theme for the Claude desktop and mobile apps 🧀💖
+Javiervalenciam/cyberpunk-neon	1	-	1		NO-LICENSE	needs-license	Dark cyberpunk look with neon-green accents and a slow particle backdrop for the Claude desktop app
+LoganMHawkins/space-coast	0	-	1		NO-LICENSE	needs-license	Space Coast: a sunset, aurora and rocket-launch theme for the Claude desktop app
+Mike-AIConsultant/ai-automation-society-plus-theme	0	-	1	classic.CwdChanged|prompt.submit|tool.call	NO-LICENSE	needs-license	AI Automation Society Plus theme for the Claude desktop app: glowing moving backdrop, confetti and fireworks
+MohamedBechirMejri/claude-scene-themes	0	-	1		NO-LICENSE	needs-license	Five animated dark themes for Claude Code desktop, switched with /scene
+Ryukamy/ascii-sharks-theme	0	NOASSERTION	1	turn.start	NO-LICENSE	needs-license	Animated ASCII shark backdrop for the Claude Code desktop app
+SamDScaread/claude-pink-white	0	MIT	1			pass	A soft pink look for the Claude desktop app: a drifting pink wash behind the window and frosted white panels (Claude Code mod).
+Sanexxxx777/claude-mayak-theme	0	MIT	1		RISKY:$.process.run	exclude	Mayak: a cut-paper lighthouse theme for the Claude desktop app. Follows your system's light and dark mode.
+SpaceMolt/claude-code-theme	0	MIT	1			pass	SpaceMolt theme for the Claude Code desktop app
+Tamara1001/claude-neon-rain	0	MIT	1			pass	Neon Rain: a dark neon theme for Claude Desktop with an animated ASCII city in the rain (mod)
+Tushar-bioinfo/quiet-nebula	0	-	1		NO-LICENSE	needs-license	A calm dark glyph-sky theme (mod) for the Claude desktop app
+UNKNOWNREM/chibi-theme-for-claude-code	1	NOASSERTION	1	prompt.submit|tool.call|turn.abort|turn.complete	NO-LICENSE	needs-license	A chibi companion for the Claude Code desktop app that changes picture with what Claude is doing. Q 版小人，依狀態自動換圖。
+Umbre-99/neon-koi-theme	0	-	1		NO-LICENSE	needs-license	Japanese cyberpunk night look for the Claude desktop app: holographic koi over a neon city
+XdreaMs404/claude-code-empyree	0	MIT	1	turn.complete|turn.start	EXTRA-UI:AssistantMessage|Pane|PromptHint|Spinner|UserMessage|$.ui.open	exclude	Empyrée: an animated, immersive theme for the Claude Code desktop app. Five living backdrops, tinted glass, and ornaments around the conversation.
+Zer0codestuff/cosmic-ascii	0	MIT	1			pass	A pure black Claude Code theme with an animated ASCII solar system
+aary1n/cc-blackhole	0	-	1		NO-LICENSE	needs-license	Claude Desktop black hole theme
+afsozer/pamukkale-tema	0	MIT	1			pass	Pamukkale, a Claude Code desktop theme
+afsozer/zifiri-tema	0	MIT	1			pass	Zifiri, a true-black Claude Code desktop theme
+alihaluk/project-scener	0	MIT	1	turn.start	READS:$.fs.read	check	Give every project its own look in the Claude desktop and mobile apps: a moving backdrop with matching colors. A Claude Code plugin.
+amandamartin-dev/claude-mods	0	MIT	2		RISKY:$.fs.write READS:$.fs.read ENV:HOME	exclude	Animated background themes for the Claude desktop app: Deep Field and Firefly Meadow.
+anaCS-26/claude-themes	0	Apache-2.0	1			pass	Backdrop themes for the Claude Code desktop app. First up: Dunes Lite, a still dithered desert night.
+arasarkan/claude-xp-hills	0	-	1	prompt.submit	NO-LICENSE	needs-license	ASCII-art hills theme for Claude, inspired by the Windows XP wallpaper.
+arjkul/vice-sunset	0	-	1		NO-LICENSE	needs-license	A neon Florida-sunset theme for the Claude desktop and mobile apps, inspired by GTA VI's Vice City palette.
+breyr/claude-deep-sea-theme	0	MIT	1			pass	Animated deep-sea theme for the Claude desktop app: dot-matrix sea animals in shades of blue on black.
+briannaworkman/looks	0	MIT	96		SRC:child-process	check	95 themes for the Claude desktop and mobile apps. Install them all and switch with /look, or install just one.
+btahir/tessera	0	MIT	26		validate-failed:26/26 SRC:network SRC:sound	check	Rooms to read in. Twenty-five themes for the Claude Code desktop app, each one still while you read.
+chinosk6/Claude-Desktop-Bad-Apple	0	MIT	1		RISKY:$.process.run|$.process.spawn READS:$.fs.read SRC:sound	exclude	Claude Desktop Custom Theme - Bad Apple!!
+choyongjoon/claude-penumbra-light	0	MIT	1			pass	Penumbra Light theme for the Claude desktop and mobile apps
+cvdvs/claude-themes	1	MIT	1	prompt.submit|turn.complete|turn.start	EXTRA-UI:AssistantMessage RISKY:$.session.messages|$.session.turns	exclude	Animated dark themes for the Claude desktop app, one per kind of work, picked per chat.
+danieljan-design/dungeon-crypt	0	MIT	1			pass	A pixel-art dungeon crypt skin for the Claude desktop and mobile apps
+davidYichengWei/claude-maldives-theme	0	MIT	1	classic.PermissionRequest|classic.Stop|prompt.submit|session.compact|tool.call|turn.complete|turn.start		pass	A Maldives lagoon theme for the Claude desktop app, with Clawd sailing while Claude works
+davidwin44/sacred-theme	0	-	1		NO-LICENSE	needs-license	Mary and Michael: a Catholic theme for the Claude desktop app
+ded-furby/starry-night	0	-	1		READS:$.fs.read NO-LICENSE	needs-license	Van Gogh's The Starry Night as Claude's backdrop, under frosted glass
+enuzzo/claude-looks	0	MIT	1		EXTRA-UI:CommandOutput SRC:child-process	exclude	Looks for the Claude desktop and mobile apps: themes and moving scenes, switched with /look.
+erwancodes/claude-code-indie-hacker-theme	1	MIT	1			pass	A flat, near-black commit-grid backdrop for the Claude Code desktop app. One orange accent, no gradients.
+evillibrary/claude-scenes	0	-	1		NO-LICENSE	needs-license	Animated backdrop themes for Claude Code: Mars at dusk, deep sea, rainforest. Switch with /scene.
+faiqhilman13/aurora-dawn	0	MIT	1	prompt.submit	RISKY:$.fs.write	exclude	A dithered pixel-art backdrop for the Claude desktop app: landscapes and city skylines that take turns, in light and dark
+furkanertrk/canli-tema	0	-	1		validate-failed:1/1 NO-LICENSE	needs-license	Animated chat backdrops for Claude (11 themes) with a /tema picker
+hamymarnie/marnie-themes	0	MIT	1			pass	Themes for the Claude desktop and mobile apps.
+hamzafer/claude-code-mods	484	MIT	27	agent.spawn|classic.SessionStart|prompt.edit|prompt.submit|session.compact|session.measure|tool.call|tool.check|turn.complete|turn.start|turn.step|ui.message	EXTRA-UI:Pane|Spinner|$.ui.ask|$.ui.blit|$.ui.close|$.ui.open|$.ui.panes RISKY:$.fs.write|$.http.fetch|$.model.complete|$.process.run|$.process.spawn|$.session.messages|$.session.turns|$.settings.read READS:$.fs.list|$.fs.read ENV:AI_GATEWAY_API_KEY|CLAUDE_AUTOCOMPACT_PCT_OVERRIDE|CLAUDE_CONFIG_DIR|HOME|OPENAI_API_KEY|OS|TEMP|TERM|TERM_PROGRAM|TMPDIR|TMUX|TYPESAFE_API_KEY SRC:child-process SRC:network	exclude	claude code mods and themes
+haozhanghz/tool-flow	0	NOASSERTION	1	tool.call	NO-LICENSE	needs-license	Whack-a-mole for Claude Code: a pixel-art backdrop for the Claude desktop app where Claude's crab whacks a mole for every tool call
+hsu3046/aib-claude-themes	0	GPL-3.0	2	tool.call		pass	Animated themes for the Claude Code desktop app — install in one click (EN/KO/JA)
+innerpulsenet/claude-innerpulse-theme	0	-	1	turn.complete	EXTRA-UI:ToolUse RISKY:$.process.run SRC:sound NO-LICENSE	exclude	The innerpulse look for Claude Code: carbon and paper palettes with animated backdrop scenes
+is-sam/ultra-dark	0	-	1		NO-LICENSE	needs-license	Ultra dark theme mod for Claude: true-black page, near-black panels, dimmed borders.
+ishuagrawal/claude-code-themes	13	MIT	1			pass	Animated themes for the Code tab of the Claude desktop app, built as Claude Code mods
+isometricfi/claude-theme	0	-	1		NO-LICENSE	needs-license	
+jonrusso/claude-ascii-wallpapers	0	-	1		NO-LICENSE	needs-license	Live block-character wallpapers for the Claude desktop app
+joselito404/cielo-estrellado	0	MIT	1			pass	Night-blue theme for the Claude Code desktop app with a starry sky backdrop drawn as pure vectors
+joshua-mike/anduril-hud	0	MIT	1	classic.PostModelSwitch|classic.SessionStart|session.measure|turn.step	RISKY:$.fs.write|$.http.fetch READS:$.fs.read ENV:HOME|USERPROFILE	exclude	Claude Code mod: black-and-lime defense-tech theme, orbital backdrop and live telemetry band
+kamalrazzak/mhi-theme	0	-	1		NO-LICENSE	needs-license	MHI Media theme mod for Claude
+khoyga007/ClaudeSkin	0	MIT	0		NOT-A-PLUGIN SRC:child-process SRC:network	exclude	Live themes for the Claude desktop app: an animated koi pond under liquid glass, plus warm earth glass. Code-only, no app files touched.
+kimjione1206/black-hole-theme	0	MIT	1			pass	A black hole backdrop for the Claude desktop app
+kurpsaki/stardust-tank	0	MIT	1	prompt.submit|turn.complete	SRC:child-process	check	A dark ASCII theme for the Claude desktop app: a tank of drifting stardust with ASCII goldfish.
+leifshen/claude-desktop-backdrops	0	MIT	1		READS:$.fs.read	check	Animated backdrops for the Claude desktop app (Code tab), plus a skill that designs new ones from your reference images. Unofficial.
+lennystepn-hue/atmos	0	MIT	5	classic.SessionStart|session.compact|tool.call|turn.complete|turn.start	EXTRA-UI:Spinner	exclude	Five living looks for Claude Code on desktop: animated scenes that show you the session
+libaoming/night-sky	0	MIT	1			pass	Animated night sky backdrop for the Claude Code Desktop app
+lillycham/kourindou	0	-	2		NO-LICENSE	needs-license	A little shop of themes for Claude Code on desktop
+lincleejun/ashen-ruins	0	MIT	1	session.measure|turn.complete		pass	Ashen Ruins: an animated low-poly theme mod for the Claude Code desktop app
+lorenzoferrante/claude-cozy-themes	0	-	7		NO-LICENSE	needs-license	Chill, cozy, animated pixel-art themes for the Claude desktop and mobile apps, in light and dark.
+mahweep/claude-chat-themes	0	-	1		NO-LICENSE	needs-license	Animated ASCII-tile themes for the Claude desktop app's Code tab
+maksimTrs/pixel-sweep-look	1	MIT	1			pass	A calm theme for the Claude desktop app: dim green pixel islands at night, soft blue pixels on cool paper by day.
+matcra587/claude-themes	26	-	14		NO-THEME-API NO-LICENSE	exclude	A marketplace of UI themes for Claude
+mrandika/erid-dome-claude-theme	0	MIT	1	agent.spawn|classic.Notification|classic.PermissionDenied|classic.PermissionRequest|classic.TaskCompleted|classic.TaskCreated|session.compact|session.measure|tool.call|turn.complete|turn.start|turn.step	SRC:child-process	check	Project Hail Mary theme for Claude Code: Grace's dome on Erid as an animated pixel-art beach with day/night palettes. Rocky walks in and sings when Claude asks you a question.
+nabielyr/orange-kois	0	MIT	1			pass	Orange Kois: a pixel-art koi pond theme for the Code tab of the Claude desktop app
+nocashflow/claude-cyberpunk-themes	3	MIT	1		SRC:child-process SRC:network	check	Claude Code themes: 7 animated pixel-art cyberpunk themes for the Claude Code desktop app. Install once, switch with /neon.
+ohananaouchi-mi/ohana-iro	0	-	1		NO-LICENSE	needs-license	Claude Code desktop theme: Ohana colors with falling snow and a Christmas scene
+oliside317-web/washi-theme	0	-	1	prompt.submit|tool.call|turn.complete|turn.step	EXTRA-UI:AssistantMessage|Pane|ToolUse|UserMessage|$.ui.open NO-LICENSE	exclude	A paper theme for the Claude desktop app: washi or white paper, a hemp-leaf binding, shoji window light that moves with the hour, and hand-drawn marks.
+omerFarukKazar/cozy-fireside	0	MIT	1			pass	A cozy fireside backdrop mod for the Claude desktop and mobile apps
+priyathamkat/claudemaxxing-backdrop	1	MIT	1			pass	"An animated backdrop for the Claude desktop app: programming and AI words drift across the window while ""Claudemaxxing..."" is generated one token at a time."
+pursurer/claude-koi-backdrop	3	MIT	1			pass	A calm ASCII Koi pond behind your conversations in the Claude desktop app.
+richyuen/sunny-day-mascot	0	MIT	1			pass	A sunny-day animated theme for the Claude desktop app, with the orange mascot playing outside
+snerror/lich-king-theme	0	MIT	1			pass	Unofficial Wrath of the Lich King theme for Claude Code: Frostmourne-ice palette and an animated Icecrown night backdrop
+sobrien032/code-and-cosmos	0	MIT	1			pass	Animated code rain and black hole themes for the Claude Code desktop app, plus the app's hidden limits for animated scenes.
+stillgbx/miami26-claude	0	NOASSERTION	1		NO-LICENSE	needs-license	Miami ‘26 color themes for Claude Desktop: Bay and Sunset palettes, each in dark and light, over an animated Miami seafront.
+stillgbx/synthwave-claude	4	MIT	1			pass	SynthWave '84 theme for Claude Desktop: the neon colors of the theme by Robb Owen, over an animated retro grid at sunset.
+stillgbx/voxel-drift-claude	0	NOASSERTION	1	turn.complete|turn.start	NO-LICENSE	needs-license	Voxel Drift for Claude Desktop: violet night and lavender dawn, over 3D voxel scenes where Pip, a small creature, follows Claude among the planets.
+tanuu5/clawd-workroom	0	NOASSERTION	1	prompt.submit	RISKY:$.process.run NO-LICENSE	exclude	Claude Code デスクトップの会話の背景を、高層階にある Clawd の作業部屋にする非公式ファンメイドの mod / An unofficial fan-made Claude Code desktop mod: Clawd's high-rise workroom as the backdrop behind your chat.
+tfitton/steel-city	0	-	1		NO-LICENSE	needs-license	Steel City: a black-and-gold look for the Claude desktop app (a Claude Code mod)
+thehydracipher/glyph-sea	0	-	1		NO-LICENSE	needs-license	A light ocean theme for the Claude desktop app: a sea of code-glyph creatures behind your chat.
+timothyouu/claude-code-themes	0	Apache-2.0	2	tool.call|turn.complete	SRC:child-process	check	An animated Golden Gate Bridge theme for Claude Code Desktop with automatic light and dark appearance
+we1jia/blue-whale-theme	1	NOASSERTION	1		NO-LICENSE	needs-license	浅蓝海洋风 Claude Code 桌面端主题 mod：波浪、喷水鲸鱼和骑鲸少女
+winchxyz/backdropkit	0	MIT	0		NOT-A-PLUGIN SRC:child-process	exclude	Animated pixel-art themes for the Claude Code desktop app
+xKrisSx/claude-aurora	1	MIT	1		EXTRA-UI:$.ui.blit	exclude	claude desktop aurora theme
+zxmio/ClaudeTheme-Night-Meadow	0	MIT	1			pass	Claude Code 桌面版主题 mod：像素风夜空草地背景，星星闪烁、萤火虫和流星

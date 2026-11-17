@@ -1,0 +1,69 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Claude Custom Themes",
+  "repo": "April423-zhu/claude-custom-themes",
+  "commit": "71827961d6cc118f867095bc08f59d775b7e2609",
+  "author": "April423-zhu",
+  "license": "MIT",
+  "status": "pending",
+  "reviewed": "2026-11-16",
+  "summary": "Animated pixel-art backdrops and dark palettes for the Claude Code desktop app",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "apricot-evening",
+      "path": "plugins/apricot-evening",
+      "themes": [
+        {
+          "id": "apricot-1r173c3",
+          "title": "Apricot Evening",
+          "window": "dark",
+          "preview": "previews/apricot-1r173c3.webp",
+          "video": "previews/apricot-1r173c3.mp4"
+        }
+      ]
+    },
+    {
+      "name": "blue-hour",
+      "path": "plugins/blue-hour",
+      "themes": [
+        {
+          "id": "bluehour-5grva3",
+          "title": "Blue Hour",
+          "window": "dark",
+          "preview": "previews/bluehour-5grva3.webp",
+          "video": "previews/bluehour-5grva3.mp4"
+        }
+      ]
+    },
+    {
+      "name": "cloudlight-sea",
+      "path": "plugins/cloudlight-sea",
+      "themes": [
+        {
+          "id": "cloudlight-16uk6ji",
+          "title": "Cloudlight Sea",
+          "window": "dark",
+          "preview": "previews/cloudlight-16uk6ji.webp",
+          "video": "previews/cloudlight-16uk6ji.mp4"
+        }
+      ]
+    },
+    {
+      "name": "lavender-waterfront",
+      "path": "plugins/lavender-waterfront",
+      "themes": [
+        {
+          "id": "lavender-k8zvh0",
+          "title": "Lavender Waterfront",
+          "window": "dark",
+          "preview": "previews/lavender-k8zvh0.webp",
+          "video": "previews/lavender-k8zvh0.mp4"
+        }
+      ]
+    }
+  ]
+}

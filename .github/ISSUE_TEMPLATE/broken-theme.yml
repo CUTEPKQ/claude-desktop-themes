@@ -1,0 +1,32 @@
+name: Broken theme
+description: A listed theme does not show or does not work.
+title: "Broken: "
+labels: [broken]
+body:
+  - type: input
+    id: theme
+    attributes:
+      label: Theme
+      placeholder: install id, e.g. koi@desktop-themes-gallery
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Claude Code version in the desktop app
+      description: Type /status in a local session of the Code tab and copy the Claude Code row.
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: System
+      options: [macOS, Windows]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+    validations:
+      required: true

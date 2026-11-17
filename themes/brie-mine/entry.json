@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Brie Mine",
+  "repo": "JStanoeva/brie-mine",
+  "commit": "30aba6ca6e1956381e4dad90ae0bd45bb9f0a052",
+  "author": "JStanoeva",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "A buttery cheese-and-pink theme for the Claude desktop and mobile apps",
+  "tags": [
+    "light",
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "brie-mine",
+      "themes": [
+        {
+          "id": "brie-mine",
+          "title": "Brie Mine",
+          "window": "both",
+          "preview": "previews/brie-mine-light.webp",
+          "video": "previews/brie-mine-light.mp4"
+        }
+      ]
+    }
+  ]
+}

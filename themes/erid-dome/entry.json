@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Erid Dome",
+  "repo": "mrandika/erid-dome-claude-theme",
+  "commit": "ded34eab6d31f62a41546b1ce9f349a3579b8f78",
+  "author": "mrandika",
+  "license": "MIT",
+  "status": "pending",
+  "reviewed": "2026-11-16",
+  "summary": "Project Hail Mary theme for Claude Code: Grace's dome on Erid as an animated pixel-art beach with day/night palettes. Rocky walks in and sings when Claude asks you a question.",
+  "tags": [
+    "dark",
+    "animated",
+    "reactive",
+    "fan-made"
+  ],
+  "plugins": [
+    {
+      "name": "erid-dome",
+      "themes": [
+        {
+          "id": "erid-dome",
+          "title": "Erid Dome",
+          "window": "dark",
+          "preview": "previews/erid-dome.webp",
+          "video": "previews/erid-dome.mp4"
+        }
+      ]
+    }
+  ],
+  "fanMadeOf": "Project Hail Mary"
+}

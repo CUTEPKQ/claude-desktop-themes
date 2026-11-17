@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "SynthWave '84",
+  "repo": "stillgbx/synthwave-claude",
+  "commit": "f8178cb45876c1b9dd9ebb196072ffc6dbaee759",
+  "author": "stillgbx",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "SynthWave '84 theme for Claude Desktop: the neon colors of the theme by Robb Owen, over an animated retro grid at sunset.",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "synthwave84",
+      "themes": [
+        {
+          "id": "synthwave84-grid",
+          "title": "Synthwave84",
+          "window": "dark",
+          "preview": "previews/synthwave84-grid.webp",
+          "video": "previews/synthwave84-grid.mp4"
+        }
+      ]
+    }
+  ]
+}

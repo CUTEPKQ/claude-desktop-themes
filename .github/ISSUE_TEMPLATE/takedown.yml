@@ -1,0 +1,18 @@
+name: Removal request
+description: For theme authors and rights holders. The entry is removed without discussion.
+title: "Remove: "
+labels: [takedown]
+body:
+  - type: input
+    id: theme
+    attributes:
+      label: Theme to remove
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: You are
+      options: [The theme's author, A rights holder of artwork it uses, Someone acting for either]
+    validations:
+      required: true

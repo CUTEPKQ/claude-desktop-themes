@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Claudemaxxing Backdrop",
+  "repo": "priyathamkat/claudemaxxing-backdrop",
+  "commit": "e398dab6023773b8f51ae6fca04ca30cab9a8a67",
+  "author": "priyathamkat",
+  "license": "MIT",
+  "status": "pending",
+  "reviewed": "2026-11-16",
+  "summary": "An animated backdrop for the Claude desktop app: programming and AI words drift across the window while \"Claudemaxxing...\" is generated one token at a time.",
+  "tags": [
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "claudemaxxing-backdrop",
+      "themes": [
+        {
+          "id": "claudemaxxing",
+          "title": "Claudemaxxing Backdrop",
+          "window": "dark",
+          "preview": "previews/claudemaxxing.webp",
+          "video": "previews/claudemaxxing.mp4"
+        }
+      ]
+    }
+  ]
+}

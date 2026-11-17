@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Quiet Sky",
+  "repo": "AddDamm86/quiet-sky",
+  "commit": "08fe01319df86d1a324586aa4aae9b719bb37204",
+  "author": "AddDamm86",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "A deep-space backdrop for the Claude desktop app: stars, idling ASCII planets and roaming asteroids behind the chat.",
+  "tags": [
+    "dark",
+    "animated",
+    "reactive"
+  ],
+  "plugins": [
+    {
+      "name": "quiet-sky",
+      "themes": [
+        {
+          "id": "quiet-sky-earth-venus-3-0",
+          "title": "Quiet Sky",
+          "window": "dark",
+          "preview": "previews/quiet-sky-earth-venus-3-0.webp",
+          "video": "previews/quiet-sky-earth-venus-3-0.mp4"
+        }
+      ]
+    }
+  ]
+}

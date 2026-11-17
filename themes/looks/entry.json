@@ -1,0 +1,1266 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Looks",
+  "repo": "briannaworkman/looks",
+  "commit": "19059dff6c09f68082cfda37ba1930b51f876bb0",
+  "author": "briannaworkman",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "95 color themes adapted from popular editor palettes (Catppuccin, Nord, Tokyo Night, Gruvbox and more), each over a soft gradient. Install one, or all of them and switch with /look.",
+  "tags": [
+    "light",
+    "dark",
+    "still"
+  ],
+  "plugins": [
+    {
+      "name": "look-absent-contrast-rainglow",
+      "path": "plugins/look-absent-contrast-rainglow",
+      "themes": [
+        {
+          "id": "look-absent-contrast-rainglow",
+          "title": "Absent Contrast Rainglow",
+          "window": "dark",
+          "preview": "previews/look-absent-contrast-rainglow.webp",
+          "video": "previews/look-absent-contrast-rainglow.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-absent-light-rainglow",
+      "path": "plugins/look-absent-light-rainglow",
+      "themes": [
+        {
+          "id": "look-absent-light-rainglow",
+          "title": "Absent Light Rainglow",
+          "window": "light",
+          "preview": "previews/look-absent-light-rainglow.webp",
+          "video": "previews/look-absent-light-rainglow.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-amber-crt",
+      "path": "plugins/look-amber-crt",
+      "themes": [
+        {
+          "id": "look-amber-crt",
+          "title": "Amber Crt",
+          "window": "dark",
+          "preview": "previews/look-amber-crt.webp",
+          "video": "previews/look-amber-crt.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-andromeda",
+      "path": "plugins/look-andromeda",
+      "themes": [
+        {
+          "id": "look-andromeda",
+          "title": "Andromeda",
+          "window": "dark",
+          "preview": "previews/look-andromeda.webp",
+          "video": "previews/look-andromeda.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-atom-one-light",
+      "path": "plugins/look-atom-one-light",
+      "themes": [
+        {
+          "id": "look-atom-one-light",
+          "title": "Atom One Light",
+          "window": "light",
+          "preview": "previews/look-atom-one-light.webp",
+          "video": "previews/look-atom-one-light.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-august-arstotzka",
+      "path": "plugins/look-august-arstotzka",
+      "themes": [
+        {
+          "id": "look-august-arstotzka",
+          "title": "August Arstotzka",
+          "window": "dark",
+          "preview": "previews/look-august-arstotzka.webp",
+          "video": "previews/look-august-arstotzka.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-ayu-light",
+      "path": "plugins/look-ayu-light",
+      "themes": [
+        {
+          "id": "look-ayu-light",
+          "title": "Ayu Light",
+          "window": "light",
+          "preview": "previews/look-ayu-light.webp",
+          "video": "previews/look-ayu-light.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-ayu-mirage",
+      "path": "plugins/look-ayu-mirage",
+      "themes": [
+        {
+          "id": "look-ayu-mirage",
+          "title": "Ayu Mirage",
+          "window": "dark",
+          "preview": "previews/look-ayu-mirage.webp",
+          "video": "previews/look-ayu-mirage.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-bear-theme",
+      "path": "plugins/look-bear-theme",
+      "themes": [
+        {
+          "id": "look-bear-theme",
+          "title": "Bear Theme",
+          "window": "dark",
+          "preview": "previews/look-bear-theme.webp",
+          "video": "previews/look-bear-theme.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-black",
+      "path": "plugins/look-black",
+      "themes": [
+        {
+          "id": "look-black",
+          "title": "Black",
+          "window": "dark",
+          "preview": "previews/look-black.webp",
+          "video": "previews/look-black.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-cobalt-next",
+      "path": "plugins/look-cobalt-next",
+      "themes": [
+        {
+          "id": "look-cobalt-next",
+          "title": "Cobalt Next",
+          "window": "dark",
+          "preview": "previews/look-cobalt-next.webp",
+          "video": "previews/look-cobalt-next.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-cobalt2",
+      "path": "plugins/look-cobalt2",
+      "themes": [
+        {
+          "id": "look-cobalt2",
+          "title": "Cobalt2",
+          "window": "dark",
+          "preview": "previews/look-cobalt2.webp",
+          "video": "previews/look-cobalt2.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-code-blue",
+      "path": "plugins/look-code-blue",
+      "themes": [
+        {
+          "id": "look-code-blue",
+          "title": "Code Blue",
+          "window": "dark",
+          "preview": "previews/look-code-blue.webp",
+          "video": "previews/look-code-blue.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-codestackr-theme",
+      "path": "plugins/look-codestackr-theme",
+      "themes": [
+        {
+          "id": "look-codestackr-theme",
+          "title": "Codestackr Theme",
+          "window": "dark",
+          "preview": "previews/look-codestackr-theme.webp",
+          "video": "previews/look-codestackr-theme.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-darcula",
+      "path": "plugins/look-darcula",
+      "themes": [
+        {
+          "id": "look-darcula",
+          "title": "Darcula",
+          "window": "dark",
+          "preview": "previews/look-darcula.webp",
+          "video": "previews/look-darcula.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-dark-low-contrast",
+      "path": "plugins/look-dark-low-contrast",
+      "themes": [
+        {
+          "id": "look-dark-low-contrast",
+          "title": "Dark Low Contrast",
+          "window": "dark",
+          "preview": "previews/look-dark-low-contrast.webp",
+          "video": "previews/look-dark-low-contrast.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-deep-sea",
+      "path": "plugins/look-deep-sea",
+      "themes": [
+        {
+          "id": "look-deep-sea",
+          "title": "Deep Sea",
+          "window": "dark",
+          "preview": "previews/look-deep-sea.webp",
+          "video": "previews/look-deep-sea.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-dracula",
+      "path": "plugins/look-dracula",
+      "themes": [
+        {
+          "id": "look-dracula",
+          "title": "Dracula",
+          "window": "dark",
+          "preview": "previews/look-dracula.webp",
+          "video": "previews/look-dracula.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-electron",
+      "path": "plugins/look-electron",
+      "themes": [
+        {
+          "id": "look-electron",
+          "title": "Electron",
+          "window": "dark",
+          "preview": "previews/look-electron.webp",
+          "video": "previews/look-electron.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-everforest-light",
+      "path": "plugins/look-everforest-light",
+      "themes": [
+        {
+          "id": "look-everforest-light",
+          "title": "Everforest Light",
+          "window": "light",
+          "preview": "previews/look-everforest-light.webp",
+          "video": "previews/look-everforest-light.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-everforest",
+      "path": "plugins/look-everforest",
+      "themes": [
+        {
+          "id": "look-everforest",
+          "title": "Everforest",
+          "window": "dark",
+          "preview": "previews/look-everforest.webp",
+          "video": "previews/look-everforest.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-field-lights",
+      "path": "plugins/look-field-lights",
+      "themes": [
+        {
+          "id": "look-field-lights",
+          "title": "Field Lights",
+          "window": "dark",
+          "preview": "previews/look-field-lights.webp",
+          "video": "previews/look-field-lights.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-firefly-pro",
+      "path": "plugins/look-firefly-pro",
+      "themes": [
+        {
+          "id": "look-firefly-pro",
+          "title": "Firefly Pro",
+          "window": "dark",
+          "preview": "previews/look-firefly-pro.webp",
+          "video": "previews/look-firefly-pro.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-firefox-dark",
+      "path": "plugins/look-firefox-dark",
+      "themes": [
+        {
+          "id": "look-firefox-dark",
+          "title": "Firefox Dark",
+          "window": "dark",
+          "preview": "previews/look-firefox-dark.webp",
+          "video": "previews/look-firefox-dark.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-firefox-light",
+      "path": "plugins/look-firefox-light",
+      "themes": [
+        {
+          "id": "look-firefox-light",
+          "title": "Firefox Light",
+          "window": "light",
+          "preview": "previews/look-firefox-light.webp",
+          "video": "previews/look-firefox-light.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-frappe",
+      "path": "plugins/look-frappe",
+      "themes": [
+        {
+          "id": "look-frappe",
+          "title": "Frappe",
+          "window": "dark",
+          "preview": "previews/look-frappe.webp",
+          "video": "previews/look-frappe.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-github-dark",
+      "path": "plugins/look-github-dark",
+      "themes": [
+        {
+          "id": "look-github-dark",
+          "title": "Github Dark",
+          "window": "dark",
+          "preview": "previews/look-github-dark.webp",
+          "video": "previews/look-github-dark.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-github-light",
+      "path": "plugins/look-github-light",
+      "themes": [
+        {
+          "id": "look-github-light",
+          "title": "Github Light",
+          "window": "light",
+          "preview": "previews/look-github-light.webp",
+          "video": "previews/look-github-light.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-gitpod-dark",
+      "path": "plugins/look-gitpod-dark",
+      "themes": [
+        {
+          "id": "look-gitpod-dark",
+          "title": "Gitpod Dark",
+          "window": "dark",
+          "preview": "previews/look-gitpod-dark.webp",
+          "video": "previews/look-gitpod-dark.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-gitpod-light",
+      "path": "plugins/look-gitpod-light",
+      "themes": [
+        {
+          "id": "look-gitpod-light",
+          "title": "Gitpod Light",
+          "window": "light",
+          "preview": "previews/look-gitpod-light.webp",
+          "video": "previews/look-gitpod-light.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-gruvbox-light",
+      "path": "plugins/look-gruvbox-light",
+      "themes": [
+        {
+          "id": "look-gruvbox-light",
+          "title": "Gruvbox Light",
+          "window": "light",
+          "preview": "previews/look-gruvbox-light.webp",
+          "video": "previews/look-gruvbox-light.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-gruvbox",
+      "path": "plugins/look-gruvbox",
+      "themes": [
+        {
+          "id": "look-gruvbox",
+          "title": "Gruvbox",
+          "window": "dark",
+          "preview": "previews/look-gruvbox.webp",
+          "video": "previews/look-gruvbox.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-hack-the-box",
+      "path": "plugins/look-hack-the-box",
+      "themes": [
+        {
+          "id": "look-hack-the-box",
+          "title": "Hack The Box",
+          "window": "dark",
+          "preview": "previews/look-hack-the-box.webp",
+          "video": "previews/look-hack-the-box.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-halcyon",
+      "path": "plugins/look-halcyon",
+      "themes": [
+        {
+          "id": "look-halcyon",
+          "title": "Halcyon",
+          "window": "dark",
+          "preview": "previews/look-halcyon.webp",
+          "video": "previews/look-halcyon.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-horizon-bright",
+      "path": "plugins/look-horizon-bright",
+      "themes": [
+        {
+          "id": "look-horizon-bright",
+          "title": "Horizon Bright",
+          "window": "light",
+          "preview": "previews/look-horizon-bright.webp",
+          "video": "previews/look-horizon-bright.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-horizon",
+      "path": "plugins/look-horizon",
+      "themes": [
+        {
+          "id": "look-horizon",
+          "title": "Horizon",
+          "window": "dark",
+          "preview": "previews/look-horizon.webp",
+          "video": "previews/look-horizon.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-jellyfish",
+      "path": "plugins/look-jellyfish",
+      "themes": [
+        {
+          "id": "look-jellyfish",
+          "title": "Jellyfish",
+          "window": "dark",
+          "preview": "previews/look-jellyfish.webp",
+          "video": "previews/look-jellyfish.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-kanagawa",
+      "path": "plugins/look-kanagawa",
+      "themes": [
+        {
+          "id": "look-kanagawa",
+          "title": "Kanagawa",
+          "window": "dark",
+          "preview": "previews/look-kanagawa.webp",
+          "video": "previews/look-kanagawa.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-latte",
+      "path": "plugins/look-latte",
+      "themes": [
+        {
+          "id": "look-latte",
+          "title": "Latte",
+          "window": "light",
+          "preview": "previews/look-latte.webp",
+          "video": "previews/look-latte.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-lunar-pink",
+      "path": "plugins/look-lunar-pink",
+      "themes": [
+        {
+          "id": "look-lunar-pink",
+          "title": "Lunar Pink",
+          "window": "dark",
+          "preview": "previews/look-lunar-pink.webp",
+          "video": "previews/look-lunar-pink.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-macchiato",
+      "path": "plugins/look-macchiato",
+      "themes": [
+        {
+          "id": "look-macchiato",
+          "title": "Macchiato",
+          "window": "dark",
+          "preview": "previews/look-macchiato.webp",
+          "video": "previews/look-macchiato.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-macos-modern-dark-ventura-xcode-civic",
+      "path": "plugins/look-macos-modern-dark-ventura-xcode-civic",
+      "themes": [
+        {
+          "id": "look-macos-modern-dark-ventura-xcode-civic",
+          "title": "Macos Modern Dark Ventura Xcode Civic",
+          "window": "dark",
+          "preview": "previews/look-macos-modern-dark-ventura-xcode-civic.webp",
+          "video": "previews/look-macos-modern-dark-ventura-xcode-civic.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-macos-modern-light-ventura-xcode",
+      "path": "plugins/look-macos-modern-light-ventura-xcode",
+      "themes": [
+        {
+          "id": "look-macos-modern-light-ventura-xcode",
+          "title": "Macos Modern Light Ventura Xcode",
+          "window": "light",
+          "preview": "previews/look-macos-modern-light-ventura-xcode.webp",
+          "video": "previews/look-macos-modern-light-ventura-xcode.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-material-ocean",
+      "path": "plugins/look-material-ocean",
+      "themes": [
+        {
+          "id": "look-material-ocean",
+          "title": "Material Ocean",
+          "window": "dark",
+          "preview": "previews/look-material-ocean.webp",
+          "video": "previews/look-material-ocean.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-matrix",
+      "path": "plugins/look-matrix",
+      "themes": [
+        {
+          "id": "look-matrix",
+          "title": "Matrix",
+          "window": "dark",
+          "preview": "previews/look-matrix.webp",
+          "video": "previews/look-matrix.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-mayukai-mirage",
+      "path": "plugins/look-mayukai-mirage",
+      "themes": [
+        {
+          "id": "look-mayukai-mirage",
+          "title": "Mayukai Mirage",
+          "window": "dark",
+          "preview": "previews/look-mayukai-mirage.webp",
+          "video": "previews/look-mayukai-mirage.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-min-dark",
+      "path": "plugins/look-min-dark",
+      "themes": [
+        {
+          "id": "look-min-dark",
+          "title": "Min Dark",
+          "window": "dark",
+          "preview": "previews/look-min-dark.webp",
+          "video": "previews/look-min-dark.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-min-light",
+      "path": "plugins/look-min-light",
+      "themes": [
+        {
+          "id": "look-min-light",
+          "title": "Min Light",
+          "window": "light",
+          "preview": "previews/look-min-light.webp",
+          "video": "previews/look-min-light.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-mint-chocolate",
+      "path": "plugins/look-mint-chocolate",
+      "themes": [
+        {
+          "id": "look-mint-chocolate",
+          "title": "Mint Chocolate",
+          "window": "dark",
+          "preview": "previews/look-mint-chocolate.webp",
+          "video": "previews/look-mint-chocolate.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-mocha",
+      "path": "plugins/look-mocha",
+      "themes": [
+        {
+          "id": "look-mocha",
+          "title": "Mocha",
+          "window": "dark",
+          "preview": "previews/look-mocha.webp",
+          "video": "previews/look-mocha.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-monokai-vibrant",
+      "path": "plugins/look-monokai-vibrant",
+      "themes": [
+        {
+          "id": "look-monokai-vibrant",
+          "title": "Monokai Vibrant",
+          "window": "dark",
+          "preview": "previews/look-monokai-vibrant.webp",
+          "video": "previews/look-monokai-vibrant.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-monokai",
+      "path": "plugins/look-monokai",
+      "themes": [
+        {
+          "id": "look-monokai",
+          "title": "Monokai",
+          "window": "dark",
+          "preview": "previews/look-monokai.webp",
+          "video": "previews/look-monokai.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-narutodark",
+      "path": "plugins/look-narutodark",
+      "themes": [
+        {
+          "id": "look-narutodark",
+          "title": "Narutodark",
+          "window": "dark",
+          "preview": "previews/look-narutodark.webp",
+          "video": "previews/look-narutodark.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-netbeans-light-theme",
+      "path": "plugins/look-netbeans-light-theme",
+      "themes": [
+        {
+          "id": "look-netbeans-light-theme",
+          "title": "Netbeans Light Theme",
+          "window": "light",
+          "preview": "previews/look-netbeans-light-theme.webp",
+          "video": "previews/look-netbeans-light-theme.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-night-owl",
+      "path": "plugins/look-night-owl",
+      "themes": [
+        {
+          "id": "look-night-owl",
+          "title": "Night Owl",
+          "window": "dark",
+          "preview": "previews/look-night-owl.webp",
+          "video": "previews/look-night-owl.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-night-pink",
+      "path": "plugins/look-night-pink",
+      "themes": [
+        {
+          "id": "look-night-pink",
+          "title": "Night Pink",
+          "window": "dark",
+          "preview": "previews/look-night-pink.webp",
+          "video": "previews/look-night-pink.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-nightfox",
+      "path": "plugins/look-nightfox",
+      "themes": [
+        {
+          "id": "look-nightfox",
+          "title": "Nightfox",
+          "window": "dark",
+          "preview": "previews/look-nightfox.webp",
+          "video": "previews/look-nightfox.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-noctis-lux",
+      "path": "plugins/look-noctis-lux",
+      "themes": [
+        {
+          "id": "look-noctis-lux",
+          "title": "Noctis Lux",
+          "window": "light",
+          "preview": "previews/look-noctis-lux.webp",
+          "video": "previews/look-noctis-lux.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-noctis",
+      "path": "plugins/look-noctis",
+      "themes": [
+        {
+          "id": "look-noctis",
+          "title": "Noctis",
+          "window": "dark",
+          "preview": "previews/look-noctis.webp",
+          "video": "previews/look-noctis.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-nord-snow",
+      "path": "plugins/look-nord-snow",
+      "themes": [
+        {
+          "id": "look-nord-snow",
+          "title": "Nord Snow",
+          "window": "light",
+          "preview": "previews/look-nord-snow.webp",
+          "video": "previews/look-nord-snow.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-nord",
+      "path": "plugins/look-nord",
+      "themes": [
+        {
+          "id": "look-nord",
+          "title": "Nord",
+          "window": "dark",
+          "preview": "previews/look-nord.webp",
+          "video": "previews/look-nord.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-one-dark",
+      "path": "plugins/look-one-dark",
+      "themes": [
+        {
+          "id": "look-one-dark",
+          "title": "One Dark",
+          "window": "dark",
+          "preview": "previews/look-one-dark.webp",
+          "video": "previews/look-one-dark.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-one-monokai",
+      "path": "plugins/look-one-monokai",
+      "themes": [
+        {
+          "id": "look-one-monokai",
+          "title": "One Monokai",
+          "window": "dark",
+          "preview": "previews/look-one-monokai.webp",
+          "video": "previews/look-one-monokai.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-oxocarbon",
+      "path": "plugins/look-oxocarbon",
+      "themes": [
+        {
+          "id": "look-oxocarbon",
+          "title": "Oxocarbon",
+          "window": "dark",
+          "preview": "previews/look-oxocarbon.webp",
+          "video": "previews/look-oxocarbon.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-palenight-theme",
+      "path": "plugins/look-palenight-theme",
+      "themes": [
+        {
+          "id": "look-palenight-theme",
+          "title": "Palenight Theme",
+          "window": "dark",
+          "preview": "previews/look-palenight-theme.webp",
+          "video": "previews/look-palenight-theme.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-paper",
+      "path": "plugins/look-paper",
+      "themes": [
+        {
+          "id": "look-paper",
+          "title": "Paper",
+          "window": "light",
+          "preview": "previews/look-paper.webp",
+          "video": "previews/look-paper.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-pink-cat-boo",
+      "path": "plugins/look-pink-cat-boo",
+      "themes": [
+        {
+          "id": "look-pink-cat-boo",
+          "title": "Pink Cat Boo",
+          "window": "dark",
+          "preview": "previews/look-pink-cat-boo.webp",
+          "video": "previews/look-pink-cat-boo.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-pitch-black",
+      "path": "plugins/look-pitch-black",
+      "themes": [
+        {
+          "id": "look-pitch-black",
+          "title": "Pitch Black",
+          "window": "dark",
+          "preview": "previews/look-pitch-black.webp",
+          "video": "previews/look-pitch-black.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-plastic",
+      "path": "plugins/look-plastic",
+      "themes": [
+        {
+          "id": "look-plastic",
+          "title": "Plastic",
+          "window": "dark",
+          "preview": "previews/look-plastic.webp",
+          "video": "previews/look-plastic.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-poimandres",
+      "path": "plugins/look-poimandres",
+      "themes": [
+        {
+          "id": "look-poimandres",
+          "title": "Poimandres",
+          "window": "dark",
+          "preview": "previews/look-poimandres.webp",
+          "video": "previews/look-poimandres.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-pop-n-lock-theme-by-luxcium",
+      "path": "plugins/look-pop-n-lock-theme-by-luxcium",
+      "themes": [
+        {
+          "id": "look-pop-n-lock-theme-by-luxcium",
+          "title": "Pop N Lock Theme By Luxcium",
+          "window": "dark",
+          "preview": "previews/look-pop-n-lock-theme-by-luxcium.webp",
+          "video": "previews/look-pop-n-lock-theme-by-luxcium.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-pycharm-original-theme",
+      "path": "plugins/look-pycharm-original-theme",
+      "themes": [
+        {
+          "id": "look-pycharm-original-theme",
+          "title": "Pycharm Original Theme",
+          "window": "dark",
+          "preview": "previews/look-pycharm-original-theme.webp",
+          "video": "previews/look-pycharm-original-theme.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-quiet-light-for-vsc",
+      "path": "plugins/look-quiet-light-for-vsc",
+      "themes": [
+        {
+          "id": "look-quiet-light-for-vsc",
+          "title": "Quiet Light For Vsc",
+          "window": "light",
+          "preview": "previews/look-quiet-light-for-vsc.webp",
+          "video": "previews/look-quiet-light-for-vsc.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-radical",
+      "path": "plugins/look-radical",
+      "themes": [
+        {
+          "id": "look-radical",
+          "title": "Radical",
+          "window": "dark",
+          "preview": "previews/look-radical.webp",
+          "video": "previews/look-radical.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-rose-pine-dawn",
+      "path": "plugins/look-rose-pine-dawn",
+      "themes": [
+        {
+          "id": "look-rose-pine-dawn",
+          "title": "Rose Pine Dawn",
+          "window": "light",
+          "preview": "previews/look-rose-pine-dawn.webp",
+          "video": "previews/look-rose-pine-dawn.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-rose-pine",
+      "path": "plugins/look-rose-pine",
+      "themes": [
+        {
+          "id": "look-rose-pine",
+          "title": "Rose Pine",
+          "window": "dark",
+          "preview": "previews/look-rose-pine.webp",
+          "video": "previews/look-rose-pine.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-sakura",
+      "path": "plugins/look-sakura",
+      "themes": [
+        {
+          "id": "look-sakura",
+          "title": "Sakura",
+          "window": "light",
+          "preview": "previews/look-sakura.webp",
+          "video": "previews/look-sakura.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-slack-theme-aubergine-felipe-mendes",
+      "path": "plugins/look-slack-theme-aubergine-felipe-mendes",
+      "themes": [
+        {
+          "id": "look-slack-theme-aubergine-felipe-mendes",
+          "title": "Slack Theme Aubergine Felipe Mendes",
+          "window": "light",
+          "preview": "previews/look-slack-theme-aubergine-felipe-mendes.webp",
+          "video": "previews/look-slack-theme-aubergine-felipe-mendes.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-slack-theme-aubergine",
+      "path": "plugins/look-slack-theme-aubergine",
+      "themes": [
+        {
+          "id": "look-slack-theme-aubergine",
+          "title": "Slack Theme Aubergine",
+          "window": "light",
+          "preview": "previews/look-slack-theme-aubergine.webp",
+          "video": "previews/look-slack-theme-aubergine.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-snazzy-light",
+      "path": "plugins/look-snazzy-light",
+      "themes": [
+        {
+          "id": "look-snazzy-light",
+          "title": "Snazzy Light",
+          "window": "light",
+          "preview": "previews/look-snazzy-light.webp",
+          "video": "previews/look-snazzy-light.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-snazzy-operator",
+      "path": "plugins/look-snazzy-operator",
+      "themes": [
+        {
+          "id": "look-snazzy-operator",
+          "title": "Snazzy Operator",
+          "window": "dark",
+          "preview": "previews/look-snazzy-operator.webp",
+          "video": "previews/look-snazzy-operator.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-solarized-dark",
+      "path": "plugins/look-solarized-dark",
+      "themes": [
+        {
+          "id": "look-solarized-dark",
+          "title": "Solarized Dark",
+          "window": "dark",
+          "preview": "previews/look-solarized-dark.webp",
+          "video": "previews/look-solarized-dark.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-solarized-light",
+      "path": "plugins/look-solarized-light",
+      "themes": [
+        {
+          "id": "look-solarized-light",
+          "title": "Solarized Light",
+          "window": "light",
+          "preview": "previews/look-solarized-light.webp",
+          "video": "previews/look-solarized-light.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-synthwave",
+      "path": "plugins/look-synthwave",
+      "themes": [
+        {
+          "id": "look-synthwave",
+          "title": "Synthwave",
+          "window": "dark",
+          "preview": "previews/look-synthwave.webp",
+          "video": "previews/look-synthwave.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-tokyo-night-storm",
+      "path": "plugins/look-tokyo-night-storm",
+      "themes": [
+        {
+          "id": "look-tokyo-night-storm",
+          "title": "Tokyo Night Storm",
+          "window": "dark",
+          "preview": "previews/look-tokyo-night-storm.webp",
+          "video": "previews/look-tokyo-night-storm.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-tokyo-night",
+      "path": "plugins/look-tokyo-night",
+      "themes": [
+        {
+          "id": "look-tokyo-night",
+          "title": "Tokyo Night",
+          "window": "dark",
+          "preview": "previews/look-tokyo-night.webp",
+          "video": "previews/look-tokyo-night.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-ui-one-dark",
+      "path": "plugins/look-ui-one-dark",
+      "themes": [
+        {
+          "id": "look-ui-one-dark",
+          "title": "Ui One Dark",
+          "window": "dark",
+          "preview": "previews/look-ui-one-dark.webp",
+          "video": "previews/look-ui-one-dark.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-ui-one-light",
+      "path": "plugins/look-ui-one-light",
+      "themes": [
+        {
+          "id": "look-ui-one-light",
+          "title": "Ui One Light",
+          "window": "light",
+          "preview": "previews/look-ui-one-light.webp",
+          "video": "previews/look-ui-one-light.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-vim-dark-medium",
+      "path": "plugins/look-vim-dark-medium",
+      "themes": [
+        {
+          "id": "look-vim-dark-medium",
+          "title": "Vim Dark Medium",
+          "window": "dark",
+          "preview": "previews/look-vim-dark-medium.webp",
+          "video": "previews/look-vim-dark-medium.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-vim-light-medium",
+      "path": "plugins/look-vim-light-medium",
+      "themes": [
+        {
+          "id": "look-vim-light-medium",
+          "title": "Vim Light Medium",
+          "window": "light",
+          "preview": "previews/look-vim-light-medium.webp",
+          "video": "previews/look-vim-light-medium.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-vue-theme",
+      "path": "plugins/look-vue-theme",
+      "themes": [
+        {
+          "id": "look-vue-theme",
+          "title": "Vue Theme",
+          "window": "dark",
+          "preview": "previews/look-vue-theme.webp",
+          "video": "previews/look-vue-theme.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-winter-is-coming-dark-blue",
+      "path": "plugins/look-winter-is-coming-dark-blue",
+      "themes": [
+        {
+          "id": "look-winter-is-coming-dark-blue",
+          "title": "Winter Is Coming Dark Blue",
+          "window": "dark",
+          "preview": "previews/look-winter-is-coming-dark-blue.webp",
+          "video": "previews/look-winter-is-coming-dark-blue.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-winter-is-coming-light",
+      "path": "plugins/look-winter-is-coming-light",
+      "themes": [
+        {
+          "id": "look-winter-is-coming-light",
+          "title": "Winter Is Coming Light",
+          "window": "light",
+          "preview": "previews/look-winter-is-coming-light.webp",
+          "video": "previews/look-winter-is-coming-light.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-xcode-classic-dark",
+      "path": "plugins/look-xcode-classic-dark",
+      "themes": [
+        {
+          "id": "look-xcode-classic-dark",
+          "title": "Xcode Classic Dark",
+          "window": "dark",
+          "preview": "previews/look-xcode-classic-dark.webp",
+          "video": "previews/look-xcode-classic-dark.mp4"
+        }
+      ]
+    },
+    {
+      "name": "look-zenburn",
+      "path": "plugins/look-zenburn",
+      "themes": [
+        {
+          "id": "look-zenburn",
+          "title": "Zenburn",
+          "window": "dark",
+          "preview": "previews/look-zenburn.webp",
+          "video": "previews/look-zenburn.mp4"
+        }
+      ]
+    },
+    {
+      "name": "wardrobe",
+      "path": "plugins/wardrobe",
+      "themes": [
+        {
+          "id": "looks-mocha",
+          "title": "Wardrobe",
+          "window": "dark",
+          "preview": "previews/looks-mocha.webp",
+          "video": "previews/looks-mocha.mp4"
+        }
+      ]
+    }
+  ]
+}

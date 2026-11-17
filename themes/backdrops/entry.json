@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Desktop Backdrops",
+  "repo": "leifshen/claude-desktop-backdrops",
+  "commit": "a7632fee7af4dce1b1db43f790137e47ed03d239",
+  "author": "leifshen",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-11-16",
+  "summary": "Animated backdrops for the Claude desktop app (Code tab), plus a skill that designs new ones from your reference images. Unofficial.",
+  "tags": [
+    "light",
+    "dark",
+    "animated"
+  ],
+  "plugins": [
+    {
+      "name": "desktop-backdrops",
+      "command": "/backdrop",
+      "themes": [
+        {
+          "id": "noon",
+          "title": "白晝中庭 Atrium Noon",
+          "window": "light",
+          "preview": "previews/noon.webp",
+          "video": "previews/noon.mp4"
+        },
+        {
+          "id": "moon",
+          "title": "月之圓窗 Moon Window",
+          "window": "dark",
+          "preview": "previews/moon.webp",
+          "video": "previews/moon.mp4"
+        },
+        {
+          "id": "crossing",
+          "title": "夜之平交道 Night Crossing",
+          "window": "dark",
+          "preview": "previews/crossing.webp",
+          "video": "previews/crossing.mp4"
+        }
+      ]
+    }
+  ]
+}
