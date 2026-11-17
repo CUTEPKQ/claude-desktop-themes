@@ -6,5 +6,13 @@
     "name": "CUTEPKQ",
     "url": "https://github.com/CUTEPKQ"
   },
-  "site": "https://cutepkq.github.io/claude-desktop-themes/"
+  "site": "https://cutepkq.github.io/claude-desktop-themes/",
+  "featured": [
+    "theme-examples/snow-pines",
+    "astronomy/trails",
+    "pamukkale/travertine",
+    "cyberpunk-hud/journal",
+    "koi-backdrop/koi",
+    "synthwave/synthwave84-grid"
+  ]
 }

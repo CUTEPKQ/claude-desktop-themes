@@ -464,7 +464,7 @@
    "themes": [
     {
      "id": "cc-code-rain",
-     "title": "Code And Cosmos",
+     "title": "Code and Cosmos",
      "window": "dark",
      "preview": "previews/code-and-cosmos/cc-code-rain.webp",
      "video": "previews/code-and-cosmos/cc-code-rain.mp4",
@@ -883,7 +883,7 @@
    "themes": [
     {
      "id": "koi",
-     "title": "Koi Backdrop",
+     "title": "Koi Pond",
      "window": "dark",
      "preview": "previews/koi-backdrop/koi.webp",
      "video": "previews/koi-backdrop/koi.mp4",
@@ -2003,7 +2003,7 @@
    "themes": [
     {
      "id": "pixel-sweep",
-     "title": "Pixel Sweep Look",
+     "title": "Pixel Sweep",
      "window": "both",
      "preview": "previews/pixel-sweep-look/pixel-sweep-light.webp",
      "video": "previews/pixel-sweep-look/pixel-sweep-light.mp4",
@@ -2159,7 +2159,7 @@
    "themes": [
     {
      "id": "sunny-day",
-     "title": "Sunny Day Mascot",
+     "title": "Sunny Day",
      "window": "light",
      "preview": "previews/sunny-day-mascot/sunny-day.webp",
      "video": "previews/sunny-day-mascot/sunny-day.mp4",
@@ -2188,7 +2188,7 @@
    "themes": [
     {
      "id": "synthwave84-grid",
-     "title": "Synthwave84",
+     "title": "SynthWave '84",
      "window": "dark",
      "preview": "previews/synthwave/synthwave84-grid.webp",
      "video": "previews/synthwave/synthwave84-grid.mp4",

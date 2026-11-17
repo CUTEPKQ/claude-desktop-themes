@@ -19,7 +19,7 @@
       "themes": [
         {
           "id": "pixel-sweep",
-          "title": "Pixel Sweep Look",
+          "title": "Pixel Sweep",
           "window": "both",
           "preview": "previews/pixel-sweep-light.webp",
           "video": "previews/pixel-sweep-light.mp4"

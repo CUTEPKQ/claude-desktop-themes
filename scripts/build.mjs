@@ -158,18 +158,56 @@ const official = entries.filter(e => e.official)
 const community = entries.filter(e => !e.official && e.status !== 'pending').sort((a, b) => a.title.localeCompare(b.title))
 const pending = entries.filter(e => !e.official && e.status === 'pending').sort((a, b) => a.title.localeCompare(b.title))
 
-const toc = ['- [Official](#official)']
-const gallery = ['## Official', '', ...official.map(renderEntry)]
-for (const [key, title] of GROUPS) {
-  const g = community.filter(e => groupOf(e) === key)
-  if (!g.length) continue
-  toc.push(`- [${title}](#${anchor(title)})`)
-  gallery.push(`## ${title}`, '', ...g.map(renderEntry))
-}
-if (!community.length) gallery.push('## Community themes', '', '_None listed yet. See [Contributing](CONTRIBUTING.md) to suggest one._', '')
+// The README stays short: badges, six featured themes, install, and a directory table.
+// Everything else (all previews, light and dark, install per theme) is on the website.
+const countThemes = list => list.reduce((n, e) => n + e.plugins.reduce((m, p) => m + p.themes.length, 0), 0)
+const listed = [...official, ...community]
+const badge = (label, value, color, href) =>
+  `[![${label}](https://img.shields.io/badge/${encodeURIComponent(label.replace(/-/g, '--'))}-${encodeURIComponent(String(value).replace(/-/g, '--'))}-${color})](${href})`
+const badges = [
+  badge('themes', countThemes(listed), 'c96442', config.site),
+  badge('repositories', listed.length, '244b67', '#all-themes'),
+  badge('reactive', countThemes(listed.filter(e => e.tags.includes('reactive'))), '2e7d32', `${config.site}`),
+  badge('license', 'CC0', '555555', 'LICENSE'),
+].join('\n')
 
-const themeCount = community.reduce((n, e) => n + e.plugins.reduce((m, p) => m + p.themes.length, 0), 0)
-const stats = `${community.length} repositories · ${themeCount} themes · plus the ${official.reduce((n, e) => n + e.plugins.reduce((m, p) => m + p.themes.length, 0), 0)} official ones`
+const findTheme = ref => {
+  const [slug, id] = ref.split('/')
+  const e = entries.find(x => x.slug === slug && x.status !== 'pending')
+  const t = e?.plugins.flatMap(p => p.themes).find(x => x.id === id)
+  return e && t?.preview ? { e, t } : null
+}
+const featured = (config.featured ?? []).map(findTheme).filter(Boolean).slice(0, 6)
+const cell = ({ e, t }) => {
+  const link = `${config.site}#${e.slug}/${t.id}`
+  const by = e.official ? 'Anthropic · official' : e.author
+  const tags = e.tags.filter(x => !['animated', 'still'].includes(x)).join(' · ')
+  return [
+    `<td width="33%" valign="top">`,
+    `<a href="${link}"><img src="${media(e, t.preview)}" alt="${t.title}" width="100%"></a><br>`,
+    `<b><a href="${link}">${t.title}</a></b><br>`,
+    `<sub>${by}${tags ? ' · ' + tags : ''}</sub>`,
+    `</td>`,
+  ].join('\n')
+}
+const featuredHtml = ['<table>']
+for (let i = 0; i < featured.length; i += 3) featuredHtml.push('<tr>', ...featured.slice(i, i + 3).map(cell), '</tr>')
+featuredHtml.push('</table>')
+
+const kinds = e => {
+  const w = windowsOf(e)
+  return w.has('light') && w.has('dark') ? 'light + dark' : w.has('light') ? 'light' : 'dark'
+}
+const directory = [
+  '| Theme | Author | Themes | Window | Tags |',
+  '|---|---|---:|---|---|',
+  ...listed.map(e => {
+    const n = e.plugins.reduce((m, p) => m + p.themes.length, 0)
+    const tags = e.tags.filter(x => !['light', 'dark'].includes(x)).map(x => `\`${x}\``).join(' ')
+    const name = `[${e.title}](${config.site}#${e.slug})${e.official ? ' · official' : ''}${e.status === 'broken' ? ' ⚠️' : ''}`
+    return `| ${name} | [${e.official ? 'Anthropic' : e.author}](https://github.com/${e.repo}) | ${n} | ${kinds(e)} | ${tags} |`
+  }),
+].join('\n')
 
 function replaceBlock(text, name, body) {
   const re = new RegExp(`(<!-- BEGIN ${name} -->)[\\s\\S]*?(<!-- END ${name} -->)`)
@@ -179,10 +217,10 @@ function replaceBlock(text, name, body) {
 
 const readmePath = join(ROOT, 'README.md')
 let readme = readFileSync(readmePath, 'utf8')
-readme = replaceBlock(readme, 'STATS', `**[Browse the gallery with moving previews →](${config.site})**\n\n${stats}`)
-readme = replaceBlock(readme, 'INSTALL', ['```', `/plugin marketplace add ${config.repo}`, '```'].join('\n'))
-readme = replaceBlock(readme, 'TOC', toc.join('\n'))
-readme = replaceBlock(readme, 'GALLERY', gallery.join('\n').trimEnd())
+readme = replaceBlock(readme, 'BADGES', badges)
+readme = replaceBlock(readme, 'FEATURED', featuredHtml.join('\n'))
+readme = replaceBlock(readme, 'INSTALL', ['```', `/plugin marketplace add ${config.repo}`, '```', '', `Then pick a theme on the [website](${config.site}) and copy its install command.`].join('\n'))
+readme = replaceBlock(readme, 'DIRECTORY', directory)
 
 // ---------- write or check ----------
 
