@@ -1,8 +1,8 @@
 # Awesome Claude Desktop Themes
 
 <!-- BEGIN BADGES -->
-[![themes](https://img.shields.io/badge/themes-172-c96442)](https://cutepkq.github.io/claude-desktop-themes/)
-[![repositories](https://img.shields.io/badge/repositories-33-244b67)](#all-themes)
+[![themes](https://img.shields.io/badge/themes-189-c96442)](https://cutepkq.github.io/claude-desktop-themes/)
+[![repositories](https://img.shields.io/badge/repositories-34-244b67)](#all-themes)
 [![reactive](https://img.shields.io/badge/reactive-8-2e7d32)](https://cutepkq.github.io/claude-desktop-themes/)
 [![license](https://img.shields.io/badge/license-CC0-555555)](LICENSE)
 <!-- END BADGES -->
@@ -106,6 +106,7 @@ Themes run in local sessions of the Code tab, one theme at a time. In the deskto
 | [Pixel Sweep](https://cutepkq.github.io/claude-desktop-themes/#pixel-sweep-look) | [maksimTrs](https://github.com/maksimTrs/pixel-sweep-look) | 1 | light + dark | `animated` |
 | [Project Scener](https://cutepkq.github.io/claude-desktop-themes/#project-scener) | [alihaluk](https://github.com/alihaluk/project-scener) | 5 | light + dark | `animated` `reactive` |
 | [Quiet Sky](https://cutepkq.github.io/claude-desktop-themes/#quiet-sky) | [AddDamm86](https://github.com/AddDamm86/quiet-sky) | 1 | dark | `animated` `reactive` |
+| [Reskin Light](https://cutepkq.github.io/claude-desktop-themes/#reskin-light) | [gregts](https://github.com/gregts/reskin-for-claude) | 17 | light + dark | `still` |
 | [Stardust Tank](https://cutepkq.github.io/claude-desktop-themes/#stardust-tank) | [kurpsaki](https://github.com/kurpsaki/stardust-tank) | 1 | dark | `animated` `reactive` |
 | [Sunny Day](https://cutepkq.github.io/claude-desktop-themes/#sunny-day-mascot) | [richyuen](https://github.com/richyuen/sunny-day-mascot) | 1 | light | `animated` |
 | [SynthWave '84](https://cutepkq.github.io/claude-desktop-themes/#synthwave) | [stillgbx](https://github.com/stillgbx/synthwave-claude) | 1 | dark | `animated` |

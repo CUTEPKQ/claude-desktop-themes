@@ -1,0 +1,145 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "title": "Reskin Light",
+  "repo": "gregts/reskin-for-claude",
+  "commit": "fb529f603e2866c08b54505c74aa8d4edd3ff170",
+  "path": "reskin-light",
+  "author": "gregts",
+  "license": "MIT",
+  "status": "listed",
+  "reviewed": "2026-12-10",
+  "summary": "17 editor-inspired color palettes (Dracula, Nord, Catppuccin, Tokyo Night, Solarized, Gruvbox, Rosé Pine, Kanagawa, OLED and more) in light and dark via /skin.",
+  "tags": [
+    "light",
+    "dark",
+    "still"
+  ],
+  "plugins": [
+    {
+      "name": "reskin-light",
+      "path": "reskin-light",
+      "command": "/skin",
+      "themes": [
+        {
+          "id": "absolutely",
+          "title": "Absolutely",
+          "window": "both",
+          "preview": "previews/absolutely-light.webp",
+          "video": "previews/absolutely-light.mp4"
+        },
+        {
+          "id": "ayu",
+          "title": "Ayu",
+          "window": "both",
+          "preview": "previews/ayu-light.webp",
+          "video": "previews/ayu-light.mp4"
+        },
+        {
+          "id": "catppuccin",
+          "title": "Catppuccin",
+          "window": "both",
+          "preview": "previews/catppuccin-light.webp",
+          "video": "previews/catppuccin-light.mp4"
+        },
+        {
+          "id": "classic",
+          "title": "Classic",
+          "window": "both",
+          "preview": "previews/classic-light.webp",
+          "video": "previews/classic-light.mp4"
+        },
+        {
+          "id": "dracula",
+          "title": "Dracula",
+          "window": "both",
+          "preview": "previews/dracula-light.webp",
+          "video": "previews/dracula-light.mp4"
+        },
+        {
+          "id": "github",
+          "title": "GitHub",
+          "window": "both",
+          "preview": "previews/github-light.webp",
+          "video": "previews/github-light.mp4"
+        },
+        {
+          "id": "gruvbox",
+          "title": "Gruvbox",
+          "window": "both",
+          "preview": "previews/gruvbox-light.webp",
+          "video": "previews/gruvbox-light.mp4"
+        },
+        {
+          "id": "kanagawa",
+          "title": "Kanagawa",
+          "window": "both",
+          "preview": "previews/kanagawa-light.webp",
+          "video": "previews/kanagawa-light.mp4"
+        },
+        {
+          "id": "linea",
+          "title": "Linea",
+          "window": "both",
+          "preview": "previews/linea-light.webp",
+          "video": "previews/linea-light.mp4"
+        },
+        {
+          "id": "night-owl",
+          "title": "Night Owl",
+          "window": "both",
+          "preview": "previews/night-owl-light.webp",
+          "video": "previews/night-owl-light.mp4"
+        },
+        {
+          "id": "nord",
+          "title": "Nord",
+          "window": "both",
+          "preview": "previews/nord-light.webp",
+          "video": "previews/nord-light.mp4"
+        },
+        {
+          "id": "oled",
+          "title": "OLED",
+          "window": "both",
+          "preview": "previews/oled-light.webp",
+          "video": "previews/oled-light.mp4"
+        },
+        {
+          "id": "one",
+          "title": "One",
+          "window": "both",
+          "preview": "previews/one-light.webp",
+          "video": "previews/one-light.mp4"
+        },
+        {
+          "id": "rose-pine",
+          "title": "Rosé Pine",
+          "window": "both",
+          "preview": "previews/rose-pine-light.webp",
+          "video": "previews/rose-pine-light.mp4"
+        },
+        {
+          "id": "solarized",
+          "title": "Solarized",
+          "window": "both",
+          "preview": "previews/solarized-light.webp",
+          "video": "previews/solarized-light.mp4"
+        },
+        {
+          "id": "tokyo-night",
+          "title": "Tokyo Night",
+          "window": "both",
+          "preview": "previews/tokyo-night-light.webp",
+          "video": "previews/tokyo-night-light.mp4"
+        },
+        {
+          "id": "vs",
+          "title": "VS",
+          "window": "both",
+          "preview": "previews/vs-light.webp",
+          "video": "previews/vs-light.mp4"
+        }
+      ]
+    }
+  ]
+}

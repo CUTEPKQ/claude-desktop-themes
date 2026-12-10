@@ -1338,6 +1338,17 @@
       "homepage": "https://github.com/AddDamm86/quiet-sky"
     },
     {
+      "name": "reskin-light",
+      "description": "17 editor-inspired color palettes (Dracula, Nord, Catppuccin, Tokyo Night, Solarized, Gruvbox, Rosé Pine, Kanagawa, OLED and more) in light and dark via /skin.",
+      "source": {
+        "source": "git-subdir",
+        "url": "gregts/reskin-for-claude",
+        "path": "reskin-light",
+        "sha": "fb529f603e2866c08b54505c74aa8d4edd3ff170"
+      },
+      "homepage": "https://github.com/gregts/reskin-for-claude"
+    },
+    {
       "name": "stardust-tank",
       "description": "A dark ASCII theme for the Claude desktop app: a tank of drifting stardust with ASCII goldfish.",
       "source": {

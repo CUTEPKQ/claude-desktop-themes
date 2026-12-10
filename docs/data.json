@@ -2110,6 +2110,180 @@
    ]
   },
   {
+   "slug": "reskin-light",
+   "title": "Reskin Light",
+   "official": false,
+   "status": "listed",
+   "repo": "gregts/reskin-for-claude",
+   "url": "https://github.com/gregts/reskin-for-claude/tree/fb529f603e2866c08b54505c74aa8d4edd3ff170/reskin-light",
+   "commit": "fb529f603e2866c08b54505c74aa8d4edd3ff170",
+   "author": "gregts",
+   "license": "MIT",
+   "summary": "17 editor-inspired color palettes (Dracula, Nord, Catppuccin, Tokyo Night, Solarized, Gruvbox, Rosé Pine, Kanagawa, OLED and more) in light and dark via /skin.",
+   "fanMadeOf": null,
+   "tags": [
+    "light",
+    "dark",
+    "still"
+   ],
+   "reviewed": "2026-12-10",
+   "themes": [
+    {
+     "id": "absolutely",
+     "title": "Absolutely",
+     "window": "both",
+     "preview": "previews/reskin-light/absolutely-light.webp",
+     "video": "previews/reskin-light/absolutely-light.mp4",
+     "install": "/plugin install reskin-light@desktop-themes-gallery",
+     "apply": "/skin absolutely"
+    },
+    {
+     "id": "ayu",
+     "title": "Ayu",
+     "window": "both",
+     "preview": "previews/reskin-light/ayu-light.webp",
+     "video": "previews/reskin-light/ayu-light.mp4",
+     "install": "/plugin install reskin-light@desktop-themes-gallery",
+     "apply": "/skin ayu"
+    },
+    {
+     "id": "catppuccin",
+     "title": "Catppuccin",
+     "window": "both",
+     "preview": "previews/reskin-light/catppuccin-light.webp",
+     "video": "previews/reskin-light/catppuccin-light.mp4",
+     "install": "/plugin install reskin-light@desktop-themes-gallery",
+     "apply": "/skin catppuccin"
+    },
+    {
+     "id": "classic",
+     "title": "Classic",
+     "window": "both",
+     "preview": "previews/reskin-light/classic-light.webp",
+     "video": "previews/reskin-light/classic-light.mp4",
+     "install": "/plugin install reskin-light@desktop-themes-gallery",
+     "apply": "/skin classic"
+    },
+    {
+     "id": "dracula",
+     "title": "Dracula",
+     "window": "both",
+     "preview": "previews/reskin-light/dracula-light.webp",
+     "video": "previews/reskin-light/dracula-light.mp4",
+     "install": "/plugin install reskin-light@desktop-themes-gallery",
+     "apply": "/skin dracula"
+    },
+    {
+     "id": "github",
+     "title": "GitHub",
+     "window": "both",
+     "preview": "previews/reskin-light/github-light.webp",
+     "video": "previews/reskin-light/github-light.mp4",
+     "install": "/plugin install reskin-light@desktop-themes-gallery",
+     "apply": "/skin github"
+    },
+    {
+     "id": "gruvbox",
+     "title": "Gruvbox",
+     "window": "both",
+     "preview": "previews/reskin-light/gruvbox-light.webp",
+     "video": "previews/reskin-light/gruvbox-light.mp4",
+     "install": "/plugin install reskin-light@desktop-themes-gallery",
+     "apply": "/skin gruvbox"
+    },
+    {
+     "id": "kanagawa",
+     "title": "Kanagawa",
+     "window": "both",
+     "preview": "previews/reskin-light/kanagawa-light.webp",
+     "video": "previews/reskin-light/kanagawa-light.mp4",
+     "install": "/plugin install reskin-light@desktop-themes-gallery",
+     "apply": "/skin kanagawa"
+    },
+    {
+     "id": "linea",
+     "title": "Linea",
+     "window": "both",
+     "preview": "previews/reskin-light/linea-light.webp",
+     "video": "previews/reskin-light/linea-light.mp4",
+     "install": "/plugin install reskin-light@desktop-themes-gallery",
+     "apply": "/skin linea"
+    },
+    {
+     "id": "night-owl",
+     "title": "Night Owl",
+     "window": "both",
+     "preview": "previews/reskin-light/night-owl-light.webp",
+     "video": "previews/reskin-light/night-owl-light.mp4",
+     "install": "/plugin install reskin-light@desktop-themes-gallery",
+     "apply": "/skin night-owl"
+    },
+    {
+     "id": "nord",
+     "title": "Nord",
+     "window": "both",
+     "preview": "previews/reskin-light/nord-light.webp",
+     "video": "previews/reskin-light/nord-light.mp4",
+     "install": "/plugin install reskin-light@desktop-themes-gallery",
+     "apply": "/skin nord"
+    },
+    {
+     "id": "oled",
+     "title": "OLED",
+     "window": "both",
+     "preview": "previews/reskin-light/oled-light.webp",
+     "video": "previews/reskin-light/oled-light.mp4",
+     "install": "/plugin install reskin-light@desktop-themes-gallery",
+     "apply": "/skin oled"
+    },
+    {
+     "id": "one",
+     "title": "One",
+     "window": "both",
+     "preview": "previews/reskin-light/one-light.webp",
+     "video": "previews/reskin-light/one-light.mp4",
+     "install": "/plugin install reskin-light@desktop-themes-gallery",
+     "apply": "/skin one"
+    },
+    {
+     "id": "rose-pine",
+     "title": "Rosé Pine",
+     "window": "both",
+     "preview": "previews/reskin-light/rose-pine-light.webp",
+     "video": "previews/reskin-light/rose-pine-light.mp4",
+     "install": "/plugin install reskin-light@desktop-themes-gallery",
+     "apply": "/skin rose-pine"
+    },
+    {
+     "id": "solarized",
+     "title": "Solarized",
+     "window": "both",
+     "preview": "previews/reskin-light/solarized-light.webp",
+     "video": "previews/reskin-light/solarized-light.mp4",
+     "install": "/plugin install reskin-light@desktop-themes-gallery",
+     "apply": "/skin solarized"
+    },
+    {
+     "id": "tokyo-night",
+     "title": "Tokyo Night",
+     "window": "both",
+     "preview": "previews/reskin-light/tokyo-night-light.webp",
+     "video": "previews/reskin-light/tokyo-night-light.mp4",
+     "install": "/plugin install reskin-light@desktop-themes-gallery",
+     "apply": "/skin tokyo-night"
+    },
+    {
+     "id": "vs",
+     "title": "VS",
+     "window": "both",
+     "preview": "previews/reskin-light/vs-light.webp",
+     "video": "previews/reskin-light/vs-light.mp4",
+     "install": "/plugin install reskin-light@desktop-themes-gallery",
+     "apply": "/skin vs"
+    }
+   ]
+  },
+  {
    "slug": "stardust-tank",
    "title": "Stardust Tank",
    "official": false,

@@ -32,6 +32,8 @@ def rgba(hex_, a):
 
 inputs = ((last.get('colors') or {}).get('inputs') or {})
 pal = inputs.get(scheme)
+svg = cap.get('svg') or ''
+accent = None
 if pal:
     g = lambda k, d: pal.get(k) or d
     if scheme == 'dark':
@@ -41,8 +43,23 @@ if pal:
         C.update(text=g('gray-850', C['text']), muted=g('gray-500', C['muted']), prompt=g('gray-20', C['prompt']),
                  bubble=rgba(g('gray-50', '#ffffff'), .65), border=rgba(g('gray-300', '#999999'), .45))
     C['added'] = pal.get('role-success-400') or pal.get('role-accent-400') or C['added']
+    accent = pal.get('role-accent-fill') or pal.get('role-accent-400')
+    # Palette-only themes (no backdrop SVG and no glass tint): paint the window with the theme's own surfaces.
+    if not svg and not glass.get('tint'):
+        opacity = 0.0
+        if scheme == 'dark':
+            tint = g('gray-850', g('gray-900', tint))
+            C.update(prompt=g('gray-830', g('gray-800', C['prompt'])),
+                     bubble=rgba(g('gray-800', '#202030'), .85),
+                     border=rgba(g('gray-500', '#888888'), .35))
+        else:
+            tint = g('gray-10', g('gray-0', tint))
+            C.update(text=g('gray-900', C['text']),
+                     prompt=g('gray-0', C['prompt']),
+                     bubble=rgba(g('gray-20', '#eaeaea'), .85),
+                     border=rgba(g('gray-300', '#999999'), .45))
 
-svg = cap.get('svg') or ''
+plus_color = accent if (not svg and accent) else C['text']
 page = f"""<!doctype html>
 <html><head><meta charset="utf-8"><style>
   html,body{{margin:0;width:100%;height:100%;overflow:hidden;background:{tint}}}
@@ -61,7 +78,7 @@ page = f"""<!doctype html>
   .tool{{color:{C['muted']}}} .tool b{{color:{C['text']};font-weight:500}} .tool i{{color:{C['added']};font-style:normal}}
   .prompt{{width:min(880px,80%);margin:0 0 18px;background:{C['prompt']};border:1px solid {C['border']};border-radius:16px;
            padding:13px 18px;color:{C['muted']};display:flex;gap:14px;align-items:center}}
-  .prompt span{{font-size:20px;line-height:1;color:{C['text']}}}
+  .prompt span{{font-size:20px;line-height:1;color:{plus_color}}}
 </style></head><body>
 <div id="backdrop">{svg}</div>
 <div id="glass"></div>
